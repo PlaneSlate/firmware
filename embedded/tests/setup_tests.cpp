@@ -46,12 +46,14 @@ public:
     bool online=false, start_ok=true, connect_ok=true, scan_fail=false, scanning=false, phone=false;
     bool setup_client_active() const override {return phone;}
     Millis delay_ms=60000;
+    bool station_only=false;std::string order;
+    bool station_only_recovery() const override {return station_only;}
     Millis retry_delay() override {return delay_ms;}
     unsigned starts=0,stops=0,connects=0,scans=0,cancels=0;
     WifiScan scan(bool start) override { if(start)++scans;if(scanning)return {"scanning",{}};if(scan_fail)return {"failed",{},"Network list read failed"};return {"complete",{{"Home Wi-Fi",-70,true},{"Home Wi-Fi",-40,true},{"Guest",-60,false},{"",-10,false},{setup_ssid,-20,false},{"<test> \" &",-80,true}}}; }
     bool start_ap() override {++starts;return start_ok;}
-    void stop_ap() override {++stops;}
-    bool connect(const Settings&) override {++connects;online=false;return connect_ok;}
+    void stop_ap() override {++stops;order+='S';}
+    bool connect(const Settings&) override {order+='C';++connects;online=false;return connect_ok;}
     void cancel_connect() override {++cancels;online=false;}
     bool connected() const override {return online;}
     std::string address() const override {return online?"192.168.1.42":"";}
@@ -538,6 +540,42 @@ void mesh_retry_continuity_cases() {
     low.tick(saved,45000);low.tick(saved,45999);CHECK(bounded.connects==1);
     low.tick(saved,46000);low.tick(saved,46001);CHECK(bounded.connects==2);
 }
+void station_only_recovery_cases() {
+    Settings saved;saved.ssid="Saved mesh";
+    Network radio;radio.station_only=true;radio.delay_ms=3000;Provisioning flow(radio);
+    flow.begin(saved,ReadStatus::ok,0);CHECK(radio.stops==0&&radio.connects==1);
+    flow.tick(saved,45000);CHECK(flow.ap_active()&&radio.starts==1);
+    flow.tick(saved,48000);radio.order.clear();flow.tick(saved,48001);
+    CHECK(radio.order=="SC"&&radio.stops==1&&radio.connects==2&&!flow.ap_active());
+    flow.tick(saved,93001);CHECK(flow.ap_active()&&radio.starts==2);
+    radio.phone=true;flow.tick(saved,96001);flow.tick(saved,97000);
+    CHECK(radio.stops==1&&radio.connects==2&&flow.ap_active());
+    // Explicit Save keeps the phone's setup session available.
+    flow.queue_connect(98000);flow.tick(saved,98750);
+    CHECK(radio.stops==1&&radio.connects==3&&flow.ap_active());
+    radio.online=true;flow.tick(saved,99000);flow.tick(saved,100000);
+    CHECK(radio.stops==1&&flow.phase()=="online");
+    // A scan-triggered recovery must be marked automatic, not an explicit Save.
+    Network background;background.station_only=true;Provisioning automatic(background);
+    automatic.begin(saved,ReadStatus::ok,0);automatic.tick(saved,45000);
+    automatic.queue_connect(46000,false);background.order.clear();automatic.tick(saved,46750);
+    CHECK(background.order=="SC"&&!automatic.ap_active());
+    Network protected_radio;protected_radio.station_only=true;Provisioning protected_flow(protected_radio);
+    protected_flow.begin(saved,ReadStatus::ok,0);protected_flow.tick(saved,45000);
+    protected_radio.phone=true;protected_flow.queue_connect(46000,false);protected_flow.tick(saved,46750);
+    CHECK(protected_radio.stops==0&&protected_radio.connects==1&&protected_flow.ap_active());
+    // Other platforms retain AP+STA retries by default.
+    Network legacy;legacy.delay_ms=3000;Provisioning normal(legacy);
+    normal.begin(saved,ReadStatus::ok,0);normal.tick(saved,45000);
+    normal.tick(saved,48000);normal.tick(saved,48001);
+    CHECK(legacy.stops==0&&legacy.connects==2&&normal.ap_active());
+    // Immediate failure after suspending the AP must restore setup access.
+    Network failing;failing.station_only=true;failing.delay_ms=3000;Provisioning retry(failing);
+    retry.begin(saved,ReadStatus::ok,0);retry.tick(saved,45000);retry.tick(saved,48000);
+    failing.connect_ok=false;retry.tick(saved,48001);
+    CHECK(failing.stops==1&&failing.starts==2&&retry.ap_active());
+    CHECK(saved.ssid=="Saved mesh");
+}
 void phone_provisioning_cases() {
     Settings settings;settings.ssid="Saved WiFi";Network network;Provisioning setup(network);
     setup.begin(settings,ReadStatus::ok,0);
@@ -942,5 +980,5 @@ int main(int argc,char** argv) {
     if(argc==6&&std::string(argv[1])=="--simulate"&&(std::string(argv[3])=="micro_360"||std::string(argv[3])=="mini_800"||std::string(argv[3])=="plus_1280"))return simulator(argv[2],std::string(argv[3])=="plus_1280"?plus:std::string(argv[3])=="mini_800"?mini:micro,argv[4],argv[5]);
     if(argc>=4&&std::string(argv[1])=="--places-assets")place_search_cases(argv[2],argv[3]);
     if(argc==6&&std::string(argv[4])=="--place-index")place_index_cases(argv[2],argv[3],argv[5]);
-    airport_category_settings_cases();status_memory_cases();health_cases();carto_api_cases();saved_map_preview_cases();place_api_cases();api_cases();interaction_settings_cases();preference_cases();delayed_wifi_cases();provisioning_cases();phone_provisioning_cases();mesh_retry_continuity_cases();parser_cases();timezone_cases();network_identity_cases();std::cout<<checks<<" setup checks passed\n";
+    airport_category_settings_cases();status_memory_cases();health_cases();carto_api_cases();saved_map_preview_cases();place_api_cases();api_cases();interaction_settings_cases();preference_cases();delayed_wifi_cases();provisioning_cases();station_only_recovery_cases();phone_provisioning_cases();mesh_retry_continuity_cases();parser_cases();timezone_cases();network_identity_cases();std::cout<<checks<<" setup checks passed\n";
 }

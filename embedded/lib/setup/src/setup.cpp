@@ -59,7 +59,7 @@ void Provisioning::begin(const Settings& settings, ReadStatus status, Millis now
         phase_ = storage_error_ ? "storage_error" : "setup"; ensure_ap(now);
     } else { pending_ = now; tick(settings, now); }
 }
-void Provisioning::queue_connect(Millis now) { pending_ = now + 750; storage_error_ = false; user_connect_ = true; }
+void Provisioning::queue_connect(Millis now,bool user) { pending_ = now + 750; storage_error_ = false; user_connect_ = user; }
 WifiScan Provisioning::scan(bool start, Millis now) {
     if (start && !network_.connected()) {
         // A user-requested search takes priority over an offline connection retry.
@@ -85,6 +85,13 @@ void Provisioning::tick(const Settings& settings, Millis now) {
         return;
     }
     if (pending_ && now >= *pending_) {
+        // After repeated association failures, Mini may need a pure station
+        // attempt. Never tear down an active setup session or an explicit Save.
+        // stop_ap precedes connect on the serialized radio FIFO. Restore the
+        // fallback AP through the existing timeout/failure path if this fails.
+        if(ap_&&!setup_client&&!user_connect_&&!network_.connected()&&network_.station_only_recovery()){
+            network_.stop_ap();ap_=false;ap_retry_=now;
+        }
         pending_.reset(); online_since_.reset(); lost_since_.reset();
         connecting_ = true; attempt_ = now; phase_ = "connecting";
         if (!network_.connect(settings)) { connecting_ = false; user_connect_ = false; phase_ = "network_error"; retry_ = now + std::clamp<Millis>(network_.retry_delay(),1000,60000); ensure_ap(now); }

@@ -130,6 +130,9 @@ public:
     std::string diagnostic_ssid;
     std::atomic<bool> ap{false};
     std::atomic<unsigned> attempts{0};
+#if defined(PLANESLATE_MINI)
+    WifiRadioRestart radio_restart;
+#endif
     std::atomic<unsigned> ap_clients{0}, ap_leases{0};
     unsigned long ap_checked=0;
 #if defined(PLANESLATE_MINI) || defined(PLANESLATE_MICRO) || defined(PLANESLATE_PLUS)
@@ -324,6 +327,9 @@ public:
         ap = true; ap_health(true); return true;
     }
     void stop_ap_direct() {
+#if defined(PLANESLATE_MINI)
+        if(ap.load()&&attempts.load()>=3)Serial.println("[wifi-recovery] suspending unused setup AP for station-only retry");
+#endif
 #if defined(PLANESLATE_MICRO)
         dns.stop();
 #endif
@@ -335,10 +341,23 @@ public:
         if(settings.ssid!=diagnostic_ssid)preferred_radio=false;
         diagnostic_ssid=settings.ssid;peer_failed.store(false);
         if (!WiFi.mode(ap ? WIFI_AP_STA : WIFI_STA)) return false;
-        // Recover a stuck station after three unsuccessful attempts; keep setup AP available.
+        // A mode toggle alone leaves the driver running when the setup AP is
+        // up. After repeated failures, restart the radio too, without rebooting
+        // the device or interrupting a phone that is configuring it.
         if (attempts.load() >= 3) {
-            Serial.println("[wifi-recovery] restarting station after repeated failures");
-            if (!WiFi.enableSTA(false) || !WiFi.enableSTA(true)) return false;
+#if defined(PLANESLATE_MINI)
+            if(radio_restart.due(millis(),connected(),setup_client_active(),attempts.load())){
+                const auto stopped=esp_wifi_stop();
+                const auto started=stopped==ESP_OK?esp_wifi_start():stopped;
+                Serial.printf("[wifi-recovery] full_radio_restart stop=%s start=%s\n",esp_err_to_name(stopped),esp_err_to_name(started));
+                if(stopped!=ESP_OK||started!=ESP_OK)return false;
+                WiFi.setSleep(false);
+            }else
+#endif
+            {
+                Serial.println("[wifi-recovery] restarting station after repeated failures");
+                if (!WiFi.enableSTA(false) || !WiFi.enableSTA(true)) return false;
+            }
             attempts.store(0);
         }
         ++attempts;
@@ -376,6 +395,13 @@ public:
         if(!health_connected_at.load())mesh_timeout();
 #endif
         WiFi.disconnect(false, false);
+    }
+    bool station_only_recovery() const override {
+#if defined(PLANESLATE_MINI)
+        return attempts.load()>=3;
+#else
+        return false;
+#endif
     }
     Millis retry_delay() override {
         // This reads bounded local state only; never issue a Hosted RPC here.
@@ -992,7 +1018,7 @@ void tick_setup(Millis now) {
     }
     provisioning.tick(*saved_settings, now);
     const auto connection_phase=provisioning.phase();
-    if(network.maintain_roaming(now,installing||place_pending||client.connected(),connection_phase=="setup"||connection_phase=="network_error"))provisioning.queue_connect(now);
+    if(network.maintain_roaming(now,installing||place_pending||client.connected(),connection_phase=="setup"||connection_phase=="network_error"))provisioning.queue_connect(now,false);
     if(network.ap&&millis()-network.ap_checked>=5000){network.ap_checked=millis();network.ap_health();}
     // Settings and Wi-Fi controls stay on their original owner task. The USB
     // receive task only queues them and continues draining the hardware FIFO.

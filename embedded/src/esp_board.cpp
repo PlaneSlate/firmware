@@ -60,15 +60,7 @@ class Panel final: public ports::Display {
     esp_ldo_channel_handle_t power_=nullptr;
 #if defined(PLANESLATE_PLUS)
     std::uint16_t* portrait_=nullptr;
-#elif defined(PLANESLATE_MINI)
-    void* scanout_[2]{};
-    SemaphoreHandle_t frame_complete_=nullptr;
-    unsigned next_scanout_=1;
-    static bool IRAM_ATTR frame_complete(esp_lcd_panel_handle_t,esp_lcd_dpi_panel_event_data_t*,void* context){
-        BaseType_t wake=pdFALSE;
-        xSemaphoreGiveFromISR(static_cast<Panel*>(context)->frame_complete_,&wake);
-        return wake==pdTRUE;
-    }
+
 #endif
 #endif
     bool fail(const char* message){panel_status=message;failed_=true;ready_=false;if(pwm_)ledcWrite(backlight,backlight_duty(0));
@@ -151,9 +143,7 @@ public:
         dpi.pixel_format=LCD_COLOR_PIXEL_FORMAT_RGB565;dpi.num_fbs=1;
         dpi.video_timing.h_size=800;dpi.video_timing.v_size=800;dpi.video_timing.hsync_pulse_width=20;dpi.video_timing.hsync_back_porch=20;dpi.video_timing.hsync_front_porch=40;
         dpi.video_timing.vsync_pulse_width=4;dpi.video_timing.vsync_back_porch=12;dpi.video_timing.vsync_front_porch=24;
-#if defined(PLANESLATE_MINI)
-        dpi.num_fbs=2;
-#endif
+
 #if defined(PLANESLATE_PLUS)
         dpi.dpi_clock_freq_mhz=58;
         dpi.video_timing.h_size=720;dpi.video_timing.v_size=1280;
@@ -166,12 +156,9 @@ public:
         dpi.flags.use_dma2d=false;
         if(esp_lcd_new_panel_dpi(bus_,&dpi,&panel_)!=ESP_OK)return fail("DSI framebuffer unavailable");
 #if defined(PLANESLATE_MINI)
-        frame_complete_=xSemaphoreCreateBinary();
-        esp_lcd_dpi_panel_event_callbacks_t events{};
-        events.on_frame_buf_complete=frame_complete;
-        if(!frame_complete_||esp_lcd_dpi_panel_get_frame_buffer(panel_,2,&scanout_[0],&scanout_[1])!=ESP_OK||
-           esp_lcd_dpi_panel_register_event_callbacks(panel_,&events,this)!=ESP_OK)return fail("Mini display buffer setup failed");
+        Serial.println("[mini-display] dpi_clock_mhz=80 buffers=1 synchronous_cpu_copy=1");
 #endif
+
 #if defined(PLANESLATE_PLUS)
         Serial.println("[plus-panel] DPI created; sending HX8394 commands");Serial.flush();
         for(const auto& c:plus_panel::commands){
@@ -206,15 +193,8 @@ public:
         if(esp_lcd_panel_draw_bitmap(panel_,0,0,720,1280,portrait_)!=ESP_OK)return fail("Plus display transfer failed");
 #elif defined(PLANESLATE_MINI)
         if(x||y||w!=product.width||h!=product.height)return false;
-        auto* next=scanout_[next_scanout_];
-        std::memcpy(next,pixels,w*h*sizeof(*pixels));
-        if(esp_lcd_panel_draw_bitmap(panel_,0,0,w,h,next)!=ESP_OK)return fail("Mini display buffer swap failed");
-        // Discard a queued completion, then allow any in-flight scanout to finish
-        // before the old buffer can be reused by a later flush.
-        xSemaphoreTake(frame_complete_,0);
-        for(unsigned i=0;i<2;++i)if(xSemaphoreTake(frame_complete_,pdMS_TO_TICKS(100))!=pdTRUE)
-            return fail("Mini display refresh timed out");
-        next_scanout_^=1;
+        // Same synchronous CPU-copy transfer contract as the working Plus.
+        if(esp_lcd_panel_draw_bitmap(panel_,0,0,w,h,pixels)!=ESP_OK)return fail("Mini display transfer failed");
 #else
         if(esp_lcd_panel_draw_bitmap(panel_,x,y,x+w,y+h,pixels)!=ESP_OK)return fail("Display transfer failed; restart required");
 #endif

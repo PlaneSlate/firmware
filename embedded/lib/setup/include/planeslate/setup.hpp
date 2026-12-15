@@ -19,6 +19,7 @@ public:
     virtual bool connect(const Settings&) = 0;
     virtual void cancel_connect() = 0;
     virtual Millis retry_delay() { return 60000; }
+    virtual bool station_only_recovery() const { return false; }
     virtual bool connected() const = 0;
     virtual bool setup_client_active() const { return false; }
     virtual std::string address() const = 0;
@@ -27,7 +28,7 @@ class Provisioning {
 public:
     explicit Provisioning(SetupNetwork& network) : network_(network) {}
     void begin(const Settings&, ReadStatus, Millis);
-    void queue_connect(Millis now);
+    void queue_connect(Millis now,bool user=true);
     void tick(const Settings&, Millis);
     const std::string& phase() const { return phase_; }
     bool ap_active() const { return ap_; }

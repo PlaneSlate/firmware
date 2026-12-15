@@ -76,6 +76,18 @@ private:
 };
 // A failed association may keep retrying a distant mesh radio. Search only
 // between attempts, with the existing long cooldown and no active setup client.
+// A station-mode toggle does not stop the shared radio while the setup AP
+// remains enabled. Bound full radio stop/start recovery to repeated failures,
+// never a working link or an active setup session. No host reboot or NVS write.
+class WifiRadioRestart {
+public:
+    bool due(std::uint64_t now,bool connected,bool protected_session,unsigned attempts){
+        if(connected||protected_session||attempts<3||(last_&&now-*last_<300000))return false;
+        last_=now;return true;
+    }
+private:
+    std::optional<std::uint64_t> last_;
+};
 class WifiRecoveryScan {
 public:
     bool due(std::uint64_t now,bool connected,bool idle,bool paused,unsigned attempts,unsigned required=2){

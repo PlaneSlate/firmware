@@ -45,5 +45,16 @@ int main(){
     for(unsigned run=0;run<100;++run){p.reset();p.begin_scan(100);p.add(a,1,-36);p.add(b,1,-74);p.add(c,1,-82);p.add(d,1,-93);
         for(const auto& radio:{a,b,c,d}){auto next=p.best(1000);CHECK(next&&next->radio==radio);p.failed(radio,15,1000);}
         CHECK(!p.best(1001));}
+    // Full radio restart is bounded and never interrupts working Wi-Fi or setup.
+    planeslate::WifiRadioRestart restart;
+    CHECK(!restart.due(0,false,false,2));
+    CHECK(!restart.due(100,true,false,3));
+    CHECK(!restart.due(200,false,true,3));
+    CHECK(restart.due(300,false,false,3));
+    CHECK(!restart.due(300299,false,false,99));
+    CHECK(restart.due(300300,false,false,3));
+    CHECK(!restart.due(700000,true,false,99));
+    CHECK(!restart.due(700000,false,true,99));
+    CHECK(restart.due(700000,false,false,3));
     std::cout<<checks<<" mesh recovery checks passed\n";
 }

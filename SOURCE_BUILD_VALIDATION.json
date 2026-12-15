@@ -2,33 +2,27 @@
   "build": {
     "passed": true,
     "targets": {
-      "micro_360": {
-        "version": "1.1.9",
-        "sequence": 92,
-        "bytes": 4523632,
-        "sha256": "0c3a963ee8c653df5145f9dcead5087d79ecff070aa269bdf180ba6c68ab184a"
+      "mini_800": {
+        "version": "1.1.10",
+        "sequence": 93,
+        "bytes": 5428976,
+        "sha256": "6c617660ca32b2304b06d78242f3047dc2ce09a5364b059b95f7a8c70107e0fc"
       },
-      "plus_1280": {
-        "version": "1.0.6",
-        "sequence": 132,
-        "bytes": 5778656,
-        "sha256": "cd4c9a8372e7be84fc4ffa2ee4dcf6dd3ea29f87c3a4e7a98c187e718e68f9e5"
-      },
-      "plus_1280_v13": {
-        "version": "1.0.6",
-        "sequence": 132,
-        "bytes": 5776624,
-        "sha256": "2e8cb2e68f77214bfd1740ed0b53cebfc6370d9fbfedcff42ee02d16db9d629d"
+      "mini_800_v13": {
+        "version": "1.1.10",
+        "sequence": 93,
+        "bytes": 5426944,
+        "sha256": "4405da7666cc9c4019c59ff233805dbc45581ee2986e3cdea9804f3831780c5c"
       }
     }
   },
   "native": {
     "status": "passed",
-    "checks": 148762,
+    "checks": 148774,
     "suites": {
       "domain": 22570,
       "services": 14509,
-      "setup": 9883,
+      "setup": 9895,
       "wifi": 1,
       "startup": 100015,
       "free_rotation": 1784
@@ -39,7 +33,7 @@
   "source_scope": {
     "passed": true,
     "files": 754,
-    "bytes": 23692399,
+    "bytes": 23697040,
     "released_embedded_files_verified": 704,
     "livery_artwork": 0,
     "airline_logos": 0,

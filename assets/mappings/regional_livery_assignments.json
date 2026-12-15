@@ -1,0 +1,378 @@
+{
+  "description": "Exact registration to painted partner brand, grouped by operating ICAO code.",
+  "registration_overrides": {
+    "HB-AZA": {
+      "icao": "OAW",
+      "name": "Helvetic Airways"
+    },
+    "HB-AZB": {
+      "icao": "OAW",
+      "name": "Helvetic Airways"
+    },
+    "HB-AZF": {
+      "icao": "OAW",
+      "name": "Helvetic Airways"
+    },
+    "HB-AZJ": {
+      "icao": "OAW",
+      "name": "Helvetic Airways"
+    },
+    "HB-AZK": {
+      "icao": "OAW",
+      "name": "Helvetic Airways"
+    },
+    "HB-AZT": {
+      "icao": "OAW",
+      "name": "Helvetic Airways"
+    },
+    "HB-JFW": {
+      "icao": "OAW",
+      "name": "Helvetic Airways"
+    },
+    "HB-JVJ": {
+      "icao": "OAW",
+      "name": "Helvetic Airways"
+    },
+    "N19WE": {
+      "airline_id": "private_owner"
+    },
+    "N207MH": {
+      "airline_id": "flynyon"
+    },
+    "N217MH": {
+      "airline_id": "private_owner"
+    },
+    "N246JC": {
+      "airline_id": "private_owner"
+    },
+    "N248PZ": {
+      "airline_id": "private_owner"
+    },
+    "N27DX": {
+      "airline_id": "private_owner"
+    },
+    "N298MC": {
+      "airline_id": "private_owner"
+    },
+    "N32SB": {
+      "airline_id": "private_owner"
+    },
+    "N331SM": {
+      "airline_id": "private_owner"
+    },
+    "N347MT": {
+      "airline_id": "skyhealth"
+    },
+    "N34HF": {
+      "airline_id": "heliflite"
+    },
+    "N36EN": {
+      "airline_id": "private_owner"
+    },
+    "N38BL": {
+      "airline_id": "helicopters_inc"
+    },
+    "N39HF": {
+      "airline_id": "private_owner"
+    },
+    "N403TD": {
+      "airline_id": "heliny"
+    },
+    "N404TD": {
+      "airline_id": "heliny"
+    },
+    "N405LP": {
+      "airline_id": "private_owner"
+    },
+    "N408GG": {
+      "airline_id": "heliny"
+    },
+    "N410CK": {
+      "airline_id": "charm_aviation"
+    },
+    "N4372E": {
+      "airline_id": "private_owner"
+    },
+    "N4846": {
+      "airline_id": "private_owner"
+    },
+    "N48ZA": {
+      "airline_id": "zip_aviation"
+    },
+    "N551HY": {
+      "airline_id": "private_owner"
+    },
+    "N555ZA": {
+      "airline_id": "zip_aviation"
+    },
+    "N55QC": {
+      "airline_id": "private_owner"
+    },
+    "N569MK": {
+      "airline_id": "private_owner"
+    },
+    "N62ZA": {
+      "airline_id": "private_owner"
+    },
+    "N65DJ": {
+      "airline_id": "private_owner"
+    },
+    "N69F": {
+      "airline_id": "private_owner"
+    },
+    "N723LP": {
+      "airline_id": "private_owner"
+    },
+    "N7681Y": {
+      "airline_id": "private_owner"
+    },
+    "N77NY": {
+      "airline_id": "private_owner"
+    },
+    "N821SS": {
+      "airline_id": "private_owner"
+    },
+    "N82829": {
+      "airline_id": "private_owner"
+    },
+    "N8363N": {
+      "airline_id": "private_owner"
+    },
+    "N85FS": {
+      "airline_id": "private_owner"
+    },
+    "N8664C": {
+      "airline_id": "private_owner"
+    },
+    "N918CW": {
+      "airline_id": "private_owner"
+    },
+    "N92N": {
+      "airline_id": "blade_air_mobility"
+    },
+    "N95RS": {
+      "airline_id": "private_owner"
+    },
+    "N95TV": {
+      "airline_id": "private_owner"
+    },
+    "N98EG": {
+      "airline_id": "private_owner"
+    },
+    "N99DQ": {
+      "airline_id": "duquesne_aviation"
+    },
+    "PP-BEP": {
+      "airline_id": "private_owner"
+    },
+    "PP-CMF": {
+      "airline_id": "private_owner"
+    },
+    "PR-GJR": {
+      "airline_id": "aero_rio_taxi_aereo"
+    },
+    "PR-MAT": {
+      "airline_id": "private_owner"
+    },
+    "PS-AVT": {
+      "airline_id": "private_owner"
+    },
+    "PS-CEM": {
+      "airline_id": "private_owner"
+    },
+    "PS-EKR": {
+      "airline_id": "private_owner"
+    }
+  },
+  "allowed_partners": [
+    "alaska",
+    "american",
+    "delta",
+    "united",
+    "air_canada",
+    "republic"
+  ],
+  "registrations": {
+    "SKW": {},
+    "RPA": {
+      "N101HQ": "american",
+      "N103HQ": "american",
+      "N104HQ": "american",
+      "N106HQ": "american",
+      "N107HQ": "american",
+      "N108HQ": "american",
+      "N109HQ": "american",
+      "N111HQ": "american",
+      "N112HQ": "american",
+      "N114HQ": "american",
+      "N117HQ": "american",
+      "N119HQ": "american",
+      "N120HQ": "american",
+      "N121HQ": "american",
+      "N124HQ": "american",
+      "N125HQ": "american",
+      "N126HQ": "american",
+      "N127HQ": "american",
+      "N128HQ": "american",
+      "N130HQ": "american",
+      "N131HQ": "american",
+      "N134HQ": "american",
+      "N135HQ": "american",
+      "N137HQ": "american",
+      "N138HQ": "american",
+      "N202JQ": "delta",
+      "N203JQ": "delta",
+      "N204JQ": "delta",
+      "N205JQ": "delta",
+      "N206JQ": "delta",
+      "N207JQ": "delta",
+      "N208JQ": "delta",
+      "N209JQ": "delta",
+      "N210JQ": "delta",
+      "N211JQ": "delta",
+      "N212JQ": "delta",
+      "N213JQ": "delta",
+      "N214JQ": "delta",
+      "N216JQ": "delta",
+      "N217JQ": "delta",
+      "N218JQ": "delta",
+      "N219YX": "delta",
+      "N221JQ": "delta",
+      "N222JQ": "delta",
+      "N223JQ": "delta",
+      "N225JQ": "delta",
+      "N227JQ": "delta",
+      "N229JQ": "delta",
+      "N231JQ": "delta",
+      "N232JQ": "delta",
+      "N233JQ": "delta",
+      "N234JQ": "delta",
+      "N235JQ": "delta",
+      "N236JQ": "delta",
+      "N237JQ": "delta",
+      "N239JQ": "delta",
+      "N240JQ": "delta",
+      "N243JQ": "delta",
+      "N244JQ": "delta",
+      "N246JQ": "delta",
+      "N401YX": "american",
+      "N405YX": "american",
+      "N406YX": "american",
+      "N408YX": "american",
+      "N412YX": "american",
+      "N413YX": "american",
+      "N414YX": "american",
+      "N416YX": "american",
+      "N417YX": "american",
+      "N418YX": "american",
+      "N419YX": "american",
+      "N421YX": "american",
+      "N422YX": "american",
+      "N424YX": "american",
+      "N425YX": "american",
+      "N426YX": "american",
+      "N427YX": "american",
+      "N428YX": "american",
+      "N429YX": "american",
+      "N431YX": "american",
+      "N432YX": "american",
+      "N434YX": "american",
+      "N435YX": "american",
+      "N437YX": "american",
+      "N439YX": "american",
+      "N440YX": "american",
+      "N445YX": "american",
+      "N640RW": "republic",
+      "N648RW": "american",
+      "N653RW": "american",
+      "N654RW": "american",
+      "N655RW": "american",
+      "N721YX": "united",
+      "N722YX": "united",
+      "N725YX": "united",
+      "N726YX": "united",
+      "N728YX": "united",
+      "N729YX": "united",
+      "N731YX": "united",
+      "N732YX": "united",
+      "N733YX": "united",
+      "N736YX": "united",
+      "N739YX": "united",
+      "N740YX": "united",
+      "N742YX": "united",
+      "N743YX": "united",
+      "N744YX": "united",
+      "N745YX": "united",
+      "N746YX": "united",
+      "N747YX": "united",
+      "N748YX": "united",
+      "N749YX": "united",
+      "N750YX": "united",
+      "N752YX": "united",
+      "N753YX": "united",
+      "N754YX": "united",
+      "N755YX": "united",
+      "N756YX": "united",
+      "N757YX": "united",
+      "N758YX": "united",
+      "N760YX": "united",
+      "N762YX": "united",
+      "N763YX": "united",
+      "N764YX": "united",
+      "N765YX": "united",
+      "N767YX": "united",
+      "N769YX": "united",
+      "N770YX": "united",
+      "N771YX": "united",
+      "N772YX": "united",
+      "N773YX": "united",
+      "N774YX": "united",
+      "N775YX": "united",
+      "N776YX": "united",
+      "N778YX": "united",
+      "N780YX": "united",
+      "N781YX": "united",
+      "N782YX": "united",
+      "N783YX": "united",
+      "N784YX": "united",
+      "N785YX": "united",
+      "N786YX": "delta",
+      "N788YX": "united",
+      "N789YX": "united",
+      "N790YX": "united",
+      "N791YX": "united",
+      "N792YX": "united",
+      "N810MD": "delta",
+      "N815MD": "delta",
+      "N818MD": "delta",
+      "N823MD": "delta",
+      "N824MD": "delta",
+      "N855RW": "american",
+      "N857RW": "american",
+      "N860RW": "delta",
+      "N861RW": "american",
+      "N863RW": "american",
+      "N864RW": "american",
+      "N865RW": "american",
+      "N875RW": "delta",
+      "N878RW": "delta",
+      "N879RW": "delta",
+      "N880RW": "delta",
+      "N882RW": "delta",
+      "N979RP": "american"
+    },
+    "ENY": {},
+    "ASH": {},
+    "QXE": {},
+    "JZA": {},
+    "SKV": {}
+  },
+  "verification": {
+    "RPA": {
+      "source": "Flightradar24",
+      "verified_by": "user",
+      "source_workbook": "Republic_Registrierungen_zum_Ausfuellen.xlsx",
+      "note": "User confirmed all 154 entries were verified on Flightradar24. Republic Airways is an explicit operator-brand override; do not infer a partner for it."
+    }
+  }
+}

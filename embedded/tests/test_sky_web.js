@@ -1,0 +1,25 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const nodes=new Map(),events={};
+function $(id){if(!nodes.has(id))nodes.set(id,{value:'',checked:false,attributes:{},setAttribute(k,v){this.attributes[k]=v;},addEventListener(k,f){events[id+':'+k]=f;},dispatchEvent(){}});return nodes.get(id);}
+const context=vm.createContext({$,t:s=>s,displayProduct:'plus_1280',document:{querySelectorAll:()=>[]},Event:class{}});
+const html=fs.readFileSync(require('node:path').join(__dirname,'../web/index.html'),'utf8');assert.match(html,/id="look-settings" hidden/);$('look-settings').hidden=true;
+const app=fs.readFileSync(require('node:path').join(__dirname,'../web/app.js'),'utf8');vm.runInContext(app.slice(app.indexOf('const extendedScreenFields=')),context);
+const run=s=>vm.runInContext(s,context);
+run('loadExtendedScreens({product_id:"plus_1280",sky_enabled:true,sky_bearing:225,sky_fov:120},true)');
+assert.equal($('statistics-logo-style').value,'tail');assert.equal($('statistics-logo-options').hidden,false);assert.equal($('radar-label-options').hidden,false);assert.equal($('sky-elevation-options').hidden,false);
+$('radar-label-mode').value='detailed';$('sky-elevation').value='30';assert.equal(run('extendedScreenBody()').radar_label_mode,'detailed');assert.equal(run('extendedScreenBody()').sky_elevation,30);
+run('loadExtendedScreens({product_id:"plus_1280",statistics_logo_style:"standard",sky_enabled:true,sky_bearing:225,sky_fov:120},true)');assert.equal(run('extendedScreenBody()').statistics_logo_style,'standard');
+assert.match($('sky-direction').textContent,/SW.*225.*165.*285/);assert.equal($('sky-settings').hidden,false);
+run('setSkyBearing(136)');assert.equal(run('extendedScreenBody()').sky_bearing,136);assert.match($('sky-direction').textContent,/SE.*136/);
+run("var language='de';updateSkyCompass()");assert.match($('sky-direction').textContent,/SO.*136/);run("language='en'");
+run('setSkyBearing(359.9)');assert.equal($('sky-bearing').value,'0');run('setSkyBearing(-721)');assert.equal($('sky-bearing').value,'359');
+run('setSkyBearing(359)');assert.match($('sky-direction').textContent,/299.*59/);
+run('setSkyBearing(361)');assert.equal($('sky-bearing').value,'1');
+$('sky-fov').value='90';events['sky-fov:change']();assert.match($('sky-direction').textContent,/316.*46/);
+const body=run('extendedScreenBody()');assert.equal(body.sky_fov,90);assert.equal(body.sky_distance_km,30);assert.equal($('look-settings').hidden,true);assert.equal(body.observer_elevation_m,null);assert.equal(body.weather_api_key,undefined);
+$('observer-elevation').value='515';$('weather-api-key').value='test-key';assert.equal(run('extendedScreenBody()').observer_elevation_m,515);$('weather-clear-key').checked=true;assert.equal(run('extendedScreenBody()').weather_api_key,'');
+context.displayProduct='mini_800';run('loadExtendedScreens({product_id:"mini_800",sky_bearing:180},false)');assert.equal($('sky-settings').hidden,false);assert.equal($('radar-label-options').hidden,true);assert.equal($('sky-elevation-options').hidden,true);assert.equal($('weather-settings').hidden,false);assert.equal($('sky-fov').value,'120');
+run('loadExtendedScreens({product_id:"mini_800",imperial:true,sky_distance_km:20},false)');assert.ok(Math.abs(run('extendedScreenBody()').sky_distance_km-20)<.00001);
+context.displayProduct='micro_360';run('loadExtendedScreens({product_id:"micro_360"},false)');assert.equal($('sky-settings').hidden,true);assert.equal($('look-settings').hidden,true);
+console.log('Sky WebUI passed: direction, North wrap, FOV sector, device visibility, automatic elevation and private key retention.');

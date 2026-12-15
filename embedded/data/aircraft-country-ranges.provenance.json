@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/wiedehopf/tar1090/blob/master/html/flags.js",
+  "source_sha256": "60fc11da3bec083bf1f12d863d23ad89de223a14ce9543a8bb6d77e66fb1937f",
+  "retrieved": "2026-11-02",
+  "content": "Factual ICAO address allocations only; no JavaScript implementation copied.",
+  "upstream_reference": "ICAO Annex 10 Vol III chapter 9 allocation appendix; upstream includes later exceptions."
+}

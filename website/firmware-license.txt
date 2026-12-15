@@ -1,0 +1,38 @@
+PlaneSlate Firmware License
+Version 1.0
+Private, noncommercial use only
+
+1. Scope
+
+These terms apply to the original PlaneSlate firmware code and its
+compiled forms, to the extent the PlaneSlate rights holders may license
+them. All rights not expressly granted are reserved.
+
+2. Permission
+
+By accepting these terms, you may download, install and run the firmware
+free of charge on compatible devices you own or control solely for your
+personal, private, noncommercial use. You may keep a backup copy for
+that purpose.
+
+3. Restrictions
+
+You may not use the firmware for any business, professional or other
+commercial purpose, including internal business use and paid services.
+You may not sell, sublicense or redistribute the firmware, offer it for
+download, bundle it with a commercial product or service, or supply
+devices with it preinstalled without prior written permission from the
+relevant rights holders.
+
+4. Third-party rights
+
+Third-party software, data, artwork and fonts are governed by their
+respective terms. This license does not restrict rights granted under
+those terms, including rights in the GPL-licensed aircraft silhouettes
+distributed with the separate catalog. Airline logos, liveries, photos
+and trademarks are outside this license.
+
+5. Mandatory rights
+
+Nothing in these terms limits rights that applicable law does not allow
+the rights holders to restrict.

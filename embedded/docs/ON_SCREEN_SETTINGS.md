@@ -1,0 +1,21 @@
+# Settings on PlaneSlate Mini and Plus
+
+On Mini, touch and hold the display to open **Settings**. Mini shows up to four rows at a time. On Plus, open **Settings** from the three-dot menu. The categories stay visible on Plus while the right-hand list scrolls. Both gestures work from the setup screen before Wi-Fi is configured.
+
+| WebUI section | On-device path | Settings |
+| --- | --- | --- |
+| Display → Units, Brightness, Display theme | Display & Clock | Brightness, orientation, theme, distance/altitude units, temperature, speed. Plus offers 0° and 180°. Mini also offers 90° and 270°. |
+| Display → Screen Rotation | Display & Clock → Screen Rotation | Auto Rotate and the enabled screens and durations for the active mode. Local mode includes Aircraft, Radar, Statistics, Sky View, Clock and Weather. Track a Flight includes Flight, Route and Destination Weather. |
+| Display → Night Mode and Clock | Display & Clock → Night Mode / Clock | Start, end, behaviour and brightness for the night schedule. Clock design, permanent clock, 24-hour format, date and weekday. Analog and Show Seconds are Mini options. Show Seconds is visible with Analog. |
+| Display → Sky View and Statistics | Display & Clock → Sky View / Statistics | Bearing, horizontal field of view, maximum distance, interaction, compass, aircraft labels, elevation guides, background and observer elevation. Plus also has an elevation-range selector. Both can exclude the nearest airport from statistics. Mini has a logo switch. Plus has a logo-style selector and its own Traffic Timeline settings for period, chart and retention. The Sky View, Clock and Statistics groups follow their visibility in Screen Rotation. |
+| Location → Home radar radius. Display → Radar. Aircraft → Altitude filter | Radar & Maps | Home radius, basemap and CARTO key, radar symbols, optional runway lines when zoomed in, airport symbols and seven airport categories, trails and altitude-based trail colours. Plus adds label styles, labels and altitude, distance rings and the selected card layout. The altitude filter includes both limits. |
+| Mode. Connection → Flight data | Reception & Data → Mode / Flight data sources | Local or Track a Flight with flight number, radius and other traffic. ADS-B and FLARM selection, external/own/hybrid receivers, receiver URL, FLARM protocol and endpoint, FLARM radius and types, duplicate merging and preferred source. Source fields follow the selected providers. |
+| Aircraft → My Interests, My Watchlist, Special Aircraft | Watchlist & Specials | Interest weights, individual Watchlist rules, Special Aircraft categories and radar highlights. Device Watchlist rules use an exact callsign, registration, airline key or aircraft type and an optional display label. |
+| Location. Display → Weather / Current Location and Weather and terrain data | Airport & Weather | Place or airport search using the local dataset, manual coordinates and timezone search. Weather interval, hourly forecast, sun details and optional Open-Meteo key. The WebUI has no independent Airport Mode, default-airport or METAR setting in this revision. |
+| System → Liveries & Catalogs | Liveries & Storage | SD/livery status, shared content versions, check/install updates and opt-in missing reports. The device shows where to start a manual USB installation. |
+| Connection → Wi-Fi and Local access | Wi-Fi & WebUI → Wi-Fi connection / Local access | Scan or enter the SSID, set network security and password, device name, local and permanent NFC addresses, and IP address. |
+| Language. System → Firmware and Device status & maintenance | System | Language, firmware version/check/install, local traffic and daily storage diagnostics, system checks, restart and factory reset. |
+
+Brightness, theme and other individual settings apply when selected or confirmed in their editor. Multi-field editors write together on **Save**. The Wi-Fi screen confirms before applying network changes. A newly entered password or key starts masked. Firmware installation and factory reset confirm that the device will restart. The menu and WebUI share the existing on-device configuration storage.
+
+Sending a file from a computer, downloading diagnostic JSON or a display PNG and previewing map tiles in a browser use the WebUI or Web Installer.

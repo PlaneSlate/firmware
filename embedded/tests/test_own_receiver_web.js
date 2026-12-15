@@ -1,0 +1,21 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const app=fs.readFileSync(path.join(__dirname,'../web/app.js'),'utf8');
+const html=fs.readFileSync(path.join(__dirname,'../web/index.html'),'utf8');
+const nodes=new Map(),listeners={};
+const $=id=>{if(!nodes.has(id))nodes.set(id,{value:'',hidden:false,disabled:false,required:false,addEventListener:(type,fn)=>listeners[id+':'+type]=fn});return nodes.get(id);};
+vm.runInNewContext(app.slice(app.indexOf('function receiverVisibility()'),app.indexOf('function displayVisibility()')),{$,t:text=>text});
+$('receiver-url').value='http://pi.local/skyaware/data/aircraft.json';
+$('receiver-mode').value='external';listeners['receiver-mode:change']();
+assert.equal($('receiver-fields').hidden,true);assert.equal($('receiver-url').disabled,true);assert.equal($('receiver-url').required,false);
+for(const mode of ['only','hybrid']){$('receiver-mode').value=mode;listeners['receiver-mode:change']();assert.equal($('receiver-fields').hidden,false);assert.equal($('receiver-url').required,true);assert.equal($('receiver-url').disabled,false);assert.equal($('receiver-url').value,'http://pi.local/skyaware/data/aircraft.json');assert.ok(html.includes('value="'+mode+'"'));}
+assert.ok(app.includes("body.receiver_mode=$('receiver-mode').value;body.receiver_url=$('receiver-url').value.trim()"));
+$('flight-data-mode').value='flarm';$('ogn-source').value='only';$('ogn-protocol').value='nmea_udp';listeners['flight-data-mode:change']();
+assert.equal($('adsb-source-box').hidden,true);assert.equal($('flarm-source-box').hidden,false);
+assert.equal($('receiver-url').required,false);assert.equal($('ogn-receiver').required,true);
+assert.equal($('ogn-receiver').placeholder,'4353');
+$('flight-data-mode').value='both';$('ogn-merge').checked=true;listeners['flight-data-mode:change']();
+assert.equal($('flight-data-combination').hidden,false);assert.equal($('flight-data-priority').disabled,false);
+$('ogn-merge').checked=false;listeners['ogn-merge:change']();
+assert.equal($('flight-data-priority').disabled,true);
+console.log('Own receiver WebUI passed: modes, address preservation, visibility, required fields and submitted values.');

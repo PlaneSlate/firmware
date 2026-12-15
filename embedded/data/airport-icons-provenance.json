@@ -1,0 +1,20 @@
+{
+  "files": [
+    "planeslate-large-airport-filled-64.png",
+    "planeslate-medium-airport-filled-64.png",
+    "planeslate-small-airfield-filled-64.png",
+    "planeslate-heliport-filled-64.png",
+    "planeslate-seaplane-base-filled-64.png",
+    "planeslate-balloonport-filled-64.png",
+    "planeslate-closed-filled-64.png"
+  ],
+  "sha256": [
+    "60574ccb14c6952b364df5338f2d9f3f30bb07abaea0bf18be6ecc4f7d3d164a",
+    "ec9886c5b23e66dcbca3164f3333d184da71246f7e401951be36acd99dcfe2ac",
+    "7cb042592207a9aae59b2c78af25b1d7e032ba01fd7f7d5d40418c1f0c5eb7d2",
+    "c5b595725de32487edd4c2948421072b7d37b8eddeb3cd64ed64de66268f528f",
+    "5fb9c821cc1e414767320a949ffbbf9a69d299624782f38cdeaf19b2bc433a7a",
+    "c7d2c6e144299eb1fabd633bb41e20cc86ac31d21b61a5943fe3ebcbd23e5d9f",
+    "09a7f34ef9f7842304934c50c95b7b95f39459e15eab8b80b2950f7bebfeb841"
+  ]
+}

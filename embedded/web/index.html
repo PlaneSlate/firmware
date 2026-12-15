@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PlaneSlate · Setup</title><link rel="stylesheet" href="/style.css"><script src="/timezone-lookup.js" defer></script><script src="/place-search.js" defer></script><script src="/health-ui.js" defer></script><script src="/app.js" defer></script></head>
+<body><main>
+<header><span class="brand">PlaneSlate<span class="brand-dot">●</span></span><span class="tag">LOCAL SETUP</span></header>
+<p id="preview" class="notice" hidden>Desktop preview. Wi-Fi and device actions are simulated.</p>
+<section class="intro"><p class="eyebrow" id="product">YOUR WINDOW TO THE SKY</p><h1>A little setup.<br>A sky full of stories.</h1><p>Connect your PlaneSlate to Wi-Fi and choose where to look.<br class="wide"> Your settings stay on your device.</p></section>
+<section class="card" id="language-settings"><label for="language">Language / Sprache</label><select id="language" form="settings"><option value="en">English</option><option value="de">Deutsch</option></select><p class="hint">Applies to the display and this setup page.</p>
+</section>
+<div class="connection" role="status"><span id="dot" class="status-dot"></span><div><strong id="state">Connecting to PlaneSlate…</strong><span id="connection-detail">Keep this page open while we check the device.</span></div></div>
+<form id="settings" novalidate>
+<section class="card" id="mode-settings">
+<label for="device-mode">Mode</label><select id="device-mode"><option value="local">Local</option><option value="tracking">Track a Flight</option></select>
+<div id="tracking-entry" hidden><label for="tracking-flight">Flight number</label><input id="tracking-flight" maxlength="8" placeholder="LX2806" autocomplete="off"><p class="hint">Track a flight by its flight number or callsign.</p><fieldset><legend>Tracking map</legend><label for="tracking-radius">Tracking map radius (km)</label><select id="tracking-radius"><option>1</option><option>2</option><option>5</option><option>10</option><option>20</option><option>25</option><option>30</option><option>40</option><option selected>50</option><option>75</option><option>100</option></select><label class="check"><input type="checkbox" id="tracking-other-aircraft">Show other aircraft</label><p class="hint">Centered on the tracked aircraft. Independent of your home radar radius.</p></fieldset></div>
+</section>
+<nav class="settings-tabs" role="tablist" aria-label="Settings"><button type="button" id="tab-location" role="tab" aria-controls="panel-location" aria-selected="true" tabindex="0">Location</button><button type="button" id="tab-aircraft" role="tab" aria-controls="panel-aircraft" aria-selected="false" tabindex="-1">Aircraft</button><button type="button" id="tab-display" role="tab" aria-controls="panel-display" aria-selected="false" tabindex="-1">Display</button><button type="button" id="tab-connection" role="tab" aria-controls="panel-connection" aria-selected="false" tabindex="-1">Connection</button><button type="button" id="tab-system" role="tab" aria-controls="panel-system" aria-selected="false" tabindex="-1">System</button></nav>
+<section class="card" id="display-preview-settings"><h2>Live display preview</h2>
+<p class="hint">See the screen currently shown on your PlaneSlate. Download a PNG at the original display resolution.</p>
+<div class="preview-actions"><button type="button" id="display-preview-refresh">Refresh preview</button><button type="button" id="display-preview-download" disabled>Download PNG</button></div>
+<label class="check"><input type="checkbox" id="display-preview-live">Live preview (every 10 seconds)</label>
+<canvas id="display-preview-canvas" width="360" height="360" hidden aria-label="Current PlaneSlate display"></canvas>
+<p id="display-preview-status" class="hint" role="status">Click Refresh preview to capture the current screen.</p>
+</section>
+<section class="card" id="display-theme-settings"><h2>Display theme</h2>
+<label for="display-theme">Theme</label><select id="display-theme"><option value="dark" selected>Dark (default)</option><option value="light">Light</option></select>
+<p class="hint">Applies to all device screens. Layouts stay the same.</p>
+</section>
+<section class="card" id="display-settings"><h2>Units</h2>
+<label for="units">Units</label><select id="units"><option value="metric">Metric · km, m</option><option value="imperial">Imperial · mi, ft</option></select>
+<label for="temperature-units">Temperature</label><select id="temperature-units"><option value="celsius">Celsius · °C</option><option value="fahrenheit">Fahrenheit · °F</option></select>
+<label for="speed-units">Speed</label><select id="speed-units"><option value="knots">Knots · kt</option><option value="system">System units · km/h or mph</option></select>
+</section>
+
+
+
+
+
+
+<section class="card" id="sky-settings" hidden><h2>Sky View</h2>
+<div id="sky-elevation-options" hidden><label for="sky-elevation">Elevation range</label><select id="sky-elevation"><option value="10">0–10°</option><option value="15">0–15°</option><option value="30" selected>0–30°</option><option value="60">0–60°</option><option value="90">0–90°</option></select></div>
+<label class="check" hidden><input id="sky-enabled" type="checkbox">Enable Sky View</label>
+
+
+<label for="sky-bearing">Viewing Direction</label><input id="sky-bearing" type="number" min="0" max="359" step="1" value="180">
+<input id="sky-bearing-slider" type="range" min="0" max="359" value="180" aria-label="Viewing direction in degrees">
+<p id="sky-direction" class="hint">S · 180°</p>
+<svg id="sky-compass" viewBox="0 0 200 200" width="220" height="220" role="img" aria-label="Interactive viewing direction and field of view" tabindex="0" style="max-width:100%;touch-action:none">
+<circle cx="100" cy="100" r="72" fill="#08181b" stroke="#41646b"/><path id="sky-sector" fill="#caf469" fill-opacity=".2" stroke="#caf469"/>
+<text x="100" y="18" text-anchor="middle" fill="#e8f1e8">N</text><text x="187" y="105" text-anchor="middle" fill="#e8f1e8">E</text><text x="100" y="197" text-anchor="middle" fill="#e8f1e8">S</text><text x="12" y="105" text-anchor="middle" fill="#e8f1e8">W</text>
+<line id="sky-needle" x1="100" y1="100" stroke="#caf469" stroke-width="3"/></svg>
+<div id="sky-cardinals"><button type="button" data-bearing="0">N</button><button type="button" data-bearing="90">E</button><button type="button" data-bearing="180">S</button><button type="button" data-bearing="270">W</button></div>
+<p class="hint">Select the direction you look towards from your PlaneSlate location. You can use your smartphone compass to determine the direction. This is independent of display rotation and aircraft track.</p>
+<label for="sky-fov">Horizontal Field of View</label><select id="sky-fov"><option value="90">90°</option><option value="120" selected>120°</option><option value="180">180°</option><option value="360">360° overview</option></select>
+<label for="sky-distance-preset">Sky View range</label><select id="sky-distance-preset"><option value="20">20 km</option><option value="30" selected>30 km</option><option value="50">50 km</option><option value="custom">Custom</option></select>
+<label id="sky-distance-label" for="sky-distance">Maximum distance (km)</label><input id="sky-distance" type="number" min="0.5" max="100" step="any" value="30">
+<p class="hint">Sky View uses its own distance limit. The receiver radius also limits which aircraft are available. Altitude is positioned by its real elevation angle.</p>
+<label class="check"><input id="sky-interactive" type="checkbox" checked>Allow Interactive Panorama</label>
+<label class="check"><input id="sky-compass-enabled" type="checkbox" checked>Show compass scale</label>
+<label class="check"><input id="sky-labels" type="checkbox" checked>Show aircraft labels</label>
+<label class="check"><input id="sky-guides" type="checkbox" checked>Show elevation guides</label>
+<label class="check"><input id="sky-background" type="checkbox" checked>Show decorative horizon background</label>
+<label for="observer-elevation">Observer elevation above sea level (m, optional)</label><input id="observer-elevation" type="number" min="-500" max="9000" step=".1" placeholder="Automatic terrain model">
+<p class="hint">Leave blank to use the terrain elevation for your configured coordinates. Elevation angles are marked as estimates because terrain height, barometric altitude and GNSS altitude have different uncertainties.</p>
+</section>
+<section class="card" id="weather-settings" hidden><h2>Weather / Current Location</h2>
+<label class="check" hidden><input id="weather-enabled" type="checkbox" checked>Enable Weather Screen</label>
+
+
+<label for="weather-interval">Weather update interval (minutes)</label><input id="weather-interval" type="number" min="15" max="180" value="30">
+
+<label class="check"><input id="weather-hourly" type="checkbox" checked>Show hourly forecast</label>
+<label class="check"><input id="weather-sun" type="checkbox" checked>Show Sun information</label>
+</section>
+<section class="card" id="location-model-provider" hidden><h2>Weather and terrain data</h2>
+<p class="hint">Open-Meteo model data · CC BY 4.0. The free API is for eligible non-commercial use. For a commercial installation, enter your own Open-Meteo subscription key. No key is embedded in PlaneSlate.</p>
+<label for="weather-api-key">Open-Meteo subscription key (optional)</label><input id="weather-api-key" type="password" maxlength="256" autocomplete="off" spellcheck="false">
+<label class="check"><input id="weather-clear-key" type="checkbox">Remove saved weather key</label><p id="weather-key-state" class="hint"></p>
+<p class="hint"><a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener noreferrer">Provider terms</a> · <a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener noreferrer">Weather data source</a></p>
+</section>
+<section class="card" id="timeline-settings" hidden><h2>Traffic Timeline</h2>
+<p class="hint">Open from Aircraft Today in Statistics.</p>
+
+<label for="timeline-period">Default period</label><select id="timeline-period"><option value="today">Today</option><option value="yesterday">Yesterday</option><option value="last24">Last 24 Hours</option></select>
+<label for="timeline-mode">Default chart mode</label><select id="timeline-mode"><option value="aircraft">Aircraft</option><option value="airlines">Airlines</option><option value="types">Types</option></select>
+<label for="history-days">Historical retention (days)</label><input id="history-days" type="number" min="1" max="30" value="7">
+<p class="hint">Records exact aircraft identities in hourly buckets. Repeated refreshes do not add aircraft. Changes are saved in batches of up to five minutes; a power interruption can lose the latest unsaved batch. Empty and unobserved hours are distinguished.</p>
+</section>
+
+<section class="card" id="radar-settings"><h2>Radar</h2>
+<div class="map-settings">
+<label for="map-style">Map style</label><select id="map-style"><option value="osm" selected>OpenStreetMap (default)</option><option value="dark-matter">CARTO Dark Matter</option><option value="positron">CARTO Positron</option><option value="voyager">CARTO Voyager</option></select>
+<p class="hint">OpenStreetMap stays the default. CARTO styles need your own provider key; without it PlaneSlate uses OSM.</p>
+<div id="carto-options"><label for="carto-key">Your CARTO Basemaps API key</label><input id="carto-key" type="password" maxlength="256" pattern="[A-Za-z0-9_-]*" autocomplete="off" spellcheck="false">
+<p id="carto-key-status" class="hint"></p><p class="hint">Saved locally in device flash and retained after restart. Leave blank to keep the saved key. Use the local WebUI only on trusted Wi-Fi.</p>
+<label class="check"><input id="carto-clear" type="checkbox">Remove saved CARTO key when saving</label>
+<p class="hint"><a href="https://carto.com/basemaps/apikey/" target="_blank" rel="noopener noreferrer">Get your own CARTO key</a> · <a href="https://www.carto.com/legal/basemap-terms/" target="_blank" rel="noopener noreferrer">CARTO terms</a></p>
+</div>
+<button id="map-preview-button" type="button">Preview selected map</button><p id="map-preview-status" class="hint" role="status"></p>
+<p class="hint">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors<span id="map-static-carto">, © <a href="https://carto.com/attribution/" target="_blank" rel="noopener noreferrer">CARTO</a></span></p>
+<figure id="map-preview" hidden><img id="map-preview-image" alt="Map preview" width="256" height="256" referrerpolicy="no-referrer"><figcaption>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors<span id="map-preview-carto">, © <a href="https://carto.com/attribution/" target="_blank" rel="noopener noreferrer">CARTO</a></span></figcaption></figure>
+</div>
+
+<div id="plus-radar-options" hidden>
+<div id="radar-label-options" hidden><label for="radar-label-mode">Aircraft labels</label><select id="radar-label-mode"><option value="minimal">Minimal</option><option value="smart" selected>Smart</option><option value="detailed">Detailed</option></select></div>
+<label class="check"><input type="checkbox" id="show-aircraft-labels" checked>Show Aircraft Labels</label>
+<label class="check"><input type="checkbox" id="show-label-altitude" checked>Show Altitude in Labels</label>
+<label class="check"><input type="checkbox" id="show-radar-rings" checked>Show Radar Distance Rings</label>
+<label for="selected-card">Selected Aircraft Card</label><select id="selected-card"><option value="expanded">Expanded</option><option value="compact">Compact</option></select>
+</div>
+<label class="check" id="radar-runways-option" hidden><input type="checkbox" id="show-radar-runways">Show Runways when Zoomed In</label>
+<div id="radar-prediction-option"><label class="check"><input type="checkbox" id="radar-prediction">Predict Radar Movement</label>
+<p class="hint">A small hollow dot marks estimated aircraft positions.</p></div>
+<fieldset id="rain-radar-option"><legend>Weather Radar</legend><label class="check"><input type="checkbox" id="rain-radar-enabled">Show Rain Radar</label>
+<label for="rain-radar-opacity">Opacity (%)</label><input type="range" id="rain-radar-opacity" min="0" max="100" step="5" value="50"><output id="rain-radar-opacity-value" for="rain-radar-opacity">50%</output>
+<div id="rain-radar-color-option" hidden><label for="rain-radar-color">Color scheme</label><select id="rain-radar-color"><option value="2">Universal Blue</option></select></div>
+<p class="hint" id="rain-radar-status" role="status" aria-live="polite"></p>
+<p class="hint"><span>Precipitation over the local aircraft map. Coverage varies; some areas use satellite estimates or model data. An empty tile does not guarantee dry weather.</span> <a href="https://librewxr.net/#data-licensing" target="_blank" rel="noopener noreferrer">LibreWXR · CC BY 4.0 · Radar-DPC (Italy): CC BY-SA 4.0</a></p></fieldset>
+<label class="check"><input type="checkbox" id="show-airports" checked aria-controls="airport-categories">Show Airport Symbols</label>
+<fieldset id="airport-categories" class="rotation-group" hidden><legend>Airport categories</legend>
+<label class="check"><input type="checkbox" id="airport-category-0" checked>Large airports</label>
+<label class="check"><input type="checkbox" id="airport-category-1" checked>Medium airports</label>
+<label class="check"><input type="checkbox" id="airport-category-2">Small airfields</label>
+<label class="check"><input type="checkbox" id="airport-category-3">Heliports</label>
+<label class="check"><input type="checkbox" id="airport-category-4">Seaplane bases</label>
+<label class="check"><input type="checkbox" id="airport-category-5">Balloonports</label>
+<label class="check"><input type="checkbox" id="airport-category-6">Closed airports</label>
+<p class="hint" id="airport-map-options">Airport diagrams use your installed local catalog. Install both themes through a deliberate Liveries &amp; Catalogs update or upload.</p>
+<p class="hint">Choose which airport symbols appear on the radar. Your selection is kept when airport symbols are turned off.</p></fieldset>
+<label for="radar-style">Radar Symbol Style</label><select id="radar-style"><option value="categories">Aircraft silhouettes</option><option value="generic">Classic aircraft symbol</option></select><p class="hint">ICAO-specific silhouettes when available; otherwise aircraft categories.</p><fieldset class="rotation-group"><legend>Aircraft trails</legend><label class="check"><input type="checkbox" id="show-trails" checked>Show Aircraft Trails</label><label class="check"><input type="checkbox" id="trail-colors" checked>Altitude-based Trail Colors</label><p class="hint">Radar: observed positions from the last five minutes, without fading. Track a Flight: up to 60 minutes.</p></fieldset>
+<div id="mini-interaction"><label class="check"><input type="checkbox" id="map-touch" checked>Enable map gestures</label><label for="map-return">Return Home after inactivity (seconds)</label><input id="map-return" type="number" min="3" max="120" value="10"></div></section>
+<section class="card" id="brightness-settings"><h2>Brightness and Screen Orientation</h2><label for="brightness">Brightness (%)</label><input id="brightness" type="number" min="0" max="100" value="80">
+
+
+
+<label id="screen-orientation-label" for="screen-orientation">Screen Orientation</label><input id="screen-orientation" type="number" min="0" max="359.9" step="0.1" inputmode="decimal" required><select id="screen-orientation-plus" hidden><option value="0">0°</option><option value="90" disabled>90°</option><option value="180">180°</option><option value="270" disabled>270°</option></select></section>
+<section class="card" id="clock-settings" hidden><h2>Clock</h2><label for="clock-duration">Clock display time (seconds)</label><input type="number" id="clock-duration" min="1" max="120" value="10"><label for="clock-style">Clock design</label><select id="clock-style"><option value="split-flap">Split-Flap</option><option value="digital">Digital</option><option value="analog">Analog</option></select><label class="check"><input type="checkbox" id="clock-permanent">Permanent clock mode</label><label class="check"><input type="checkbox" id="clock-24h" checked>24-hour format</label><label class="check"><input type="checkbox" id="clock-date" checked>Show date</label><label class="check"><input type="checkbox" id="clock-weekday" checked>Show weekday</label><label class="check" id="clock-seconds-option" hidden><input type="checkbox" id="clock-seconds" disabled>Show seconds</label><p class="hint">Double-tap the page dots for a ten-second clock. Tap the clock to return to the previous screen. Uses your local timezone.</p></section>
+<section class="card" id="statistics-settings" hidden><h2>Statistics</h2><label class="check"><input type="checkbox" id="exclude-nearest-airport" checked>Exclude Nearest Airport from Top Destination</label>
+<div id="mini-statistics-logo-option" hidden><label class="check"><input id="statistics-logos-enabled" type="checkbox" checked> Show logos in statistics</label></div>
+<div id="statistics-logo-options" hidden><label for="statistics-logo-style">Top Airline logo</label><select id="statistics-logo-style"><option value="tail">Tail logo</option><option value="standard">Standard airline logo</option></select><p class="hint">Logo images are supplied by Liveries &amp; Catalogs. Missing images leave the airline name visible.</p></div></section>
+<section class="card" id="today-poster-settings" hidden>
+<h2>Today over …</h2>
+<p class="hint">Download today’s highlights as a PNG poster.</p>
+<div class="actions">
+<button type="button" id="today-poster-download">Download poster</button>
+</div>
+<p id="today-poster-status" class="hint" role="status"></p>
+</section>
+<section class="card" id="screen-settings"><h2>Screen Rotation</h2>
+<label class="check"><input type="checkbox" id="auto-rotate" checked>Auto Rotate</label><p class="hint">Choose your local screens for swiping and automatic rotation. Display times apply to automatic rotation.</p>
+<div id="rotation-settings"></div><div id="extra-rotation-settings"></div>
+</section>
+<section class="card" id="night-settings"><h2>Night Mode</h2>
+<label class="check"><input type="checkbox" id="night-enabled">Enable Night Mode</label>
+<label for="night-start">Start time</label><input type="time" id="night-start" value="22:00" required>
+<label for="night-end">End time</label><input type="time" id="night-end" value="07:00" required>
+<label for="night-behavior">Night behavior</label><select id="night-behavior"><option value="dim">Dim display</option><option value="sleep">Display sleep</option><option value="clock">Clock only</option></select>
+<label for="night-brightness">Night brightness (%)</label><input type="number" id="night-brightness" min="0" max="100" value="10" required>
+<p class="hint">Uses the device timezone and daylight saving time. Start and end must differ. Without a valid time, the normal display stays active.</p>
+<p class="hint">Tracking and Wi-Fi stay active. Touch wakes Display sleep for 30 seconds. Tap Clock only for a ten-second return to the previous display. Daytime brightness is preserved.</p>
+<p class="hint">An existing permanent clock stays active during the temporary return.</p>
+</section>
+<section class="card"><h2>Local access</h2><label for="device-name">Device name (optional)</label><input id="device-name" maxlength="160" placeholder="Office"><p class="hint">Leave empty for the product name. Use the permanent NFC URL for stickers.</p><div class="local-url"><div><strong>Local WebUI</strong><span id="local-webui">—</span></div><button type="button" id="copy-local-webui" data-copy-url="local-webui" aria-label="Copy Local WebUI URL">Copy</button></div><div class="local-url"><div><strong>Permanent NFC URL</strong><span id="nfc-url">—</span></div><button type="button" id="copy-nfc-url" data-copy-url="nfc-url" aria-label="Copy permanent NFC URL">Copy</button></div><div class="local-url"><div><strong>IP address</strong><span id="ip-url">—</span></div><button type="button" id="copy-ip-url" data-copy-url="ip-url" aria-label="Copy IP URL">Copy</button></div><p id="copy-status" class="hint" role="status"></p><p id="mdns-status" class="hint"></p></section>
+<section class="card"><div class="section-heading"><div><h2>Connect to Wi-Fi</h2><p>Use a 2.4 GHz home network.</p></div></div>
+<label for="networks">Available Wi-Fi networks</label><select id="networks"><option value="">Searching for networks...</option></select>
+<button type="button" id="scan" class="text-button">Search again</button><p id="scan-status" class="hint" role="status">Searching nearby 2.4 GHz networks.</p>
+<details id="manual-network"><summary>Hidden network or enter name manually</summary><label for="ssid">Network name</label><input id="ssid" name="ssid" maxlength="32" autocomplete="off" placeholder="Your Wi-Fi network"></details>
+<div class="label-row"><label for="password">Wi-Fi password</label><button class="text-button" type="button" id="reveal">Show</button></div><input id="password" type="password" maxlength="64" autocomplete="new-password" placeholder="Enter network password"><p class="hint" id="password-hint">Your password is saved only on PlaneSlate.</p>
+<label class="check"><input type="checkbox" id="open-network">This is an open network with no password</label></section>
+<section class="card" id="location"><div class="section-heading"><div><h2>Choose your location</h2><p>This is the centre of your local radar.</p></div></div>
+<label for="city">Find a place or airport</label><input id="city" autocomplete="off" placeholder="Place, airport, IATA or ICAO…" aria-describedby="city-help"><p id="city-help" class="hint">Search online, with offline places on your SD card as fallback.</p><p class="hint">Online place data: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a> · <a href="https://github.com/komoot/photon" target="_blank" rel="noreferrer">Photon</a></p><div id="places" class="places" aria-live="polite"></div>
+<p id="selected" class="selected" hidden></p>
+<details id="coordinates"><summary>Set coordinates manually</summary><label for="location-name">Location name</label><input id="location-name" maxlength="160" placeholder="Home, or a nearby place"><div class="coordinate-row"><div><label for="latitude">Latitude</label><input id="latitude" type="number" step="any" min="-90" max="90" placeholder="47.3769"></div><div><label for="longitude">Longitude</label><input id="longitude" type="number" step="any" min="-180" max="180" placeholder="8.5417"></div></div></details>
+<label for="timezone">Local timezone</label><select id="timezone" required><option value="">Loading timezones…</option></select><p class="hint">Suggested from your location. You can change it.</p><p class="hint">Used to start a new day in TODAY statistics.</p><label for="radius-km">Home radar radius (km)</label><select id="radius-km"><option>1</option><option>2</option><option>5</option><option>10</option><option>20</option><option selected>25</option><option>30</option><option>40</option><option>50</option><option>75</option><option>100</option></select>
+</section>
+<section class="card provider">
+  <h2>Flight data</h2>
+  <label for="flight-data-mode">Traffic sources</label>
+  <select id="flight-data-mode">
+    <option value="adsb">ADS-B</option>
+    <option value="flarm">FLARM</option>
+    <option value="both">Both</option>
+  </select>
+  <div id="flight-data-combination" hidden>
+    <label for="flight-data-priority">Position source priority</label>
+    <select id="flight-data-priority"><option value="adsb">ADS-B</option><option value="flarm">FLARM</option></select>
+    <label class="check"><input id="ogn-merge" type="checkbox" checked> Merge matching aircraft</label>
+    <p class="hint">Matching contacts use the preferred source while its position is current.</p>
+  </div>
+  <fieldset class="traffic-source-box" id="adsb-source-box">
+    <legend>ADS-B</legend>
+    <label for="receiver-mode">ADS-B source</label>
+    <select id="receiver-mode"><option value="external">External sources</option><option value="only">Own receiver</option><option value="hybrid">Hybrid</option></select>
+    <div id="receiver-fields" hidden>
+      <label for="receiver-url">Receiver JSON address</label>
+      <input id="receiver-url" type="url" maxlength="384" placeholder="http://192.168.1.50/skyaware/data/aircraft.json">
+      <p class="hint">PiAware / dump1090-fa or readsb aircraft.json. Use a reachable address on your home network.</p>
+    </div>
+    <p id="adsb-external" class="hint"><a href="https://www.adsb.lol/" target="_blank" rel="noopener">ADSB.lol</a> + <a href="https://adsb.fi/" target="_blank" rel="noopener">adsb.fi</a> · <a href="https://github.com/adsbfi/opendata#terms" target="_blank" rel="noopener">Terms and attribution</a></p>
+  </fieldset>
+  <fieldset class="traffic-source-box" id="flarm-source-box" hidden>
+    <legend>FLARM</legend>
+    <label for="ogn-source">FLARM source</label>
+    <select id="ogn-source"><option value="external">External sources</option><option value="only">Own receiver</option><option value="hybrid">Hybrid</option></select>
+    <div id="flarm-receiver-fields" hidden>
+      <label for="ogn-protocol">Receiver protocol</label>
+      <select id="ogn-protocol"><option value="flarm_hub">FLARM Hub REST API</option><option value="nmea_tcp">FLARM NMEA TCP</option><option value="nmea_udp">FLARM NMEA UDP</option><option value="ogn_aprs">Local OGN APRS TCP</option></select>
+      <label for="ogn-receiver">Receiver address or listening port</label>
+      <input id="ogn-receiver" type="text" maxlength="260" autocapitalize="off" spellcheck="false">
+      <p id="flarm-receiver-hint" class="hint"></p>
+    </div>
+    <label for="ogn-radius">Tracking radius (km)</label><input id="ogn-radius" type="number" min="25" max="250" step="25" value="100">
+    <label class="check"><input id="ogn-gliders" type="checkbox" checked> Show gliders</label>
+    <label class="check"><input id="ogn-other" type="checkbox" checked> Show other FLARM and OGN aircraft</label>
+    <p id="ogn-status" class="hint" role="status"></p>
+    <p class="hint" id="ogn-attribution"><a href="https://www.glidernet.org/ogn-data-usage/" target="_blank" rel="noopener">Open Glider Network · ODbL data and usage rules</a></p>
+  </fieldset>
+</section>
+
+<section id="aircraft-settings"><h2>Aircraft Selection</h2>
+<label class="check"><input type="checkbox" id="altitude-filter-enabled">Enable altitude filter</label>
+<label for="altitude-filter-min">Minimum altitude (<span class="altitude-filter-unit">m</span>)</label><input id="altitude-filter-min" type="number" step="any" value="0" required>
+<label for="altitude-filter-max">Maximum altitude (<span class="altitude-filter-unit">m</span>)</label><input id="altitude-filter-max" type="number" step="any" value="20000" required>
+<p class="hint">Applies to live aircraft. Aircraft with unknown altitude are hidden when enabled.</p>
+<div id="micro-interaction" hidden><label for="aircraft-selection">Aircraft selection</label><select id="aircraft-selection"><option value="closest">Closest</option><option value="interesting">Interesting</option></select><p class="hint">Interesting keeps an aircraft on screen for at least 20 seconds while it remains nearby.</p></div>
+<label class="check" id="custom-interests-option"><input type="checkbox" id="custom-interests" aria-controls="interests-settings" aria-expanded="false">Custom Interests</label>
+</section>
+<section class="card" id="interests-settings" hidden><h2>My Interests</h2><p class="hint">Relative preferences, not fixed quotas. Available aircraft keep rotating.</p><div id="interest-sliders"></div><p id="interest-total" class="hint">Total: 100%</p>
+<label class="check" hidden><input type="checkbox" id="interest-enabled" checked>Prefer my interests</label><p id="interest-matching-hint" class="hint">Matching aircraft are preferred; other aircraft remain available.</p>
+<div id="look-preferences" hidden><p class="hint">Configure your interests once. Interesting prefers matches; Look Outside Custom selection only shows matches.</p>
+<p class="hint">Choose one or more interests. Choices within a field use OR; filled fields use AND. Empty fields do not restrict the selection.</p>
+<fieldset class="look-categories"><legend>Categories</legend><label class="check"><input type="checkbox" value="large">Large aircraft</label><label class="check"><input type="checkbox" value="business">Business jets</label><label class="check"><input type="checkbox" value="special">Historic &amp; special types</label><label class="check"><input type="checkbox" value="helicopters">Helicopters</label><label class="check"><input type="checkbox" value="balloons">Hot air balloons</label></fieldset>
+<p class="hint">Categories are curated PlaneSlate type lists. They do not describe the current mission or how rare an aircraft is.</p><details id="look-category-help"><summary>How are categories defined?</summary><div id="look-category-definitions" class="hint"></div></details>
+<details id="look-picker"><summary>Choose favorites</summary><p class="hint">Search the offline catalog. Select up to 64 airlines, 64 types and 16 families.</p><p id="look-catalog-status" class="hint" role="status"></p><button type="button" id="look-retry" class="text-button" hidden>Retry catalog</button>
+<fieldset class="look-types-group"><legend>Aircraft types</legend><label for="look-types-search">Specific aircraft types</label><input id="look-types-search" type="search" autocomplete="off" placeholder="Model, manufacturer or ICAO…"><div id="look-types-selected" class="look-selected"></div><div id="look-types-results" class="look-results" aria-live="polite"></div>
+<label for="look-families-search">All variants (families)</label><input id="look-families-search" type="search" autocomplete="off" placeholder="Airbus A320, Boeing 747…"><div id="look-families-selected" class="look-selected"></div><div id="look-families-results" class="look-results" aria-live="polite"></div></fieldset>
+<label for="look-airlines-search">Airlines</label><input id="look-airlines-search" type="search" autocomplete="off" placeholder="Name, ICAO, IATA or country…"><div id="look-airlines-selected" class="look-selected"></div><div id="look-airlines-results" class="look-results" aria-live="polite"></div></details>
+<p id="look-selection-hint" class="hint" role="status"></p></div>
+</section>
+<section class="card" id="watchlist-settings"><h2>My Watchlist</h2><label for="watch-search">Add to Watchlist</label><input id="watch-search" type="search" role="combobox" aria-controls="watch-results" aria-expanded="false" autocomplete="off" placeholder="Callsign, Registration, Airline or Aircraft..."><div id="watch-results" class="look-results" role="listbox" aria-live="polite"></div><div id="watch-selected" class="look-selected"></div><p id="watch-status" role="status"></p></section>
+<section class="card" id="special-settings"><h2>Special Aircraft</h2><label class="check"><input type="checkbox" id="special-enabled" checked>Enabled</label><details id="special-customize"><summary>Customize</summary><button type="button" id="special-all">Select All</button><div id="special-options"></div><p id="special-count" class="hint"></p></details><label class="check"><input type="checkbox" id="special-highlights" checked>Show Special Aircraft radar highlights</label><select id="special-priority" hidden><option value="off">Off</option><option value="medium" selected>Medium</option></select></section>
+<section class="card" id="look-settings" hidden>
+<label class="check"><input type="checkbox" id="look-enabled" checked>Enable Look Outside</label><p class="hint">On Mini, focuses on one aircraft with its local livery and a softly dimmed map.</p><p class="hint">Nearby, low aircraft may be visible. Altitude is above sea level; weather and terrain are not considered.</p>
+<label for="look-mode" hidden>Look Outside selection</label><select id="look-mode" hidden><option value="all">All nearby aircraft</option><option value="custom">Custom selection</option></select>
+<label for="look-distance">Look Outside maximum distance (km)</label><input id="look-distance" type="number" min="0.5" max="100" step="0.5" value="8">
+<label for="look-altitude">Look Outside maximum altitude (m)</label><input id="look-altitude" type="number" min="100" max="15000" step="100" value="3000">
+</section>
+
+<p id="message" role="status" aria-live="polite" hidden></p><div id="save-bar" class="save-bar" hidden><span id="save-state" role="status" aria-live="polite">Unsaved changes</span><button id="save" class="primary" type="submit" disabled>Save settings <span aria-hidden="true">→</span></button></div><p class="footnote">The setup hotspot stays available if Wi-Fi cannot connect.</p>
+</form>
+
+
+
+
+<section class="card" id="device-information"><h2>Device information</h2><dl><dt>Product</dt><dd id="system-product">—</dd><dt>Firmware</dt><dd id="system-version">—</dd></dl></section>
+<section class="card" id="firmware-settings">
+  <h2>Firmware</h2>
+  <p>Keep your PlaneSlate up to date with the latest features and fixes.</p>
+  <label class="check"><input type="checkbox" id="auto-firmware-checks" checked disabled>Check for firmware updates automatically</label>
+  <p class="hint">Checks once a week when online. Installation starts only when you confirm it.</p>
+  <p id="firmware-preference-status" role="status" hidden></p>
+  <p><strong>Installed version:</strong> <span id="firmware-installed">—</span></p>
+  <p><strong>Latest version:</strong> <span id="firmware-latest">—</span></p>
+  <button type="button" id="firmware-check">Check for updates</button>
+  <button type="button" id="firmware-install" disabled>Install update</button>
+  <progress id="firmware-progress" max="100" value="0" hidden></progress>
+  <p id="firmware-status" role="status"></p>
+</section>
+<section class="card" id="content-settings">
+    <h2>Liveries &amp; Catalogs</h2>
+  <p>Liveries, aircraft, airlines and registration mappings are updated together on your SD card. Firmware updates remain separate.</p>
+
+  <div id="livery-version-info">
+    <p>
+      <strong>Installed version:</strong>
+      <span id="livery-installed-version">No shared content version recorded.</span>
+    </p>
+    <p>
+      <strong>Latest version:</strong>
+      <span id="livery-latest-version">Check for updates to begin.</span>
+    </p>
+  </div>
+
+  <button type="button" id="livery-check">Check for updates</button>
+  <button type="button" id="livery-install" disabled>Update Liveries &amp; Catalogs</button><div id="content-changes" role="status"></div>
+
+  <progress id="livery-progress" max="100" value="0" hidden></progress><p><strong>Last successful update:</strong> <span id="livery-last-success">—</span></p><p id="livery-update-status" role="status"></p>
+<section class="settings-subsection" aria-labelledby="private-livery-title"><h3 id="private-livery-title">Private liveries</h3>
+<p class="hint">Add artwork for one registration. It stays on this device and survives content updates. Manual SD-card copying remains available.</p>
+<details id="private-livery-form"><summary>Upload a private livery</summary>
+<label for="private-type">Aircraft type (ICAO)</label><div class="private-type-combobox"><input id="private-type" type="search" placeholder="ICAO code or aircraft name" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-controls="private-type-suggestions" aria-expanded="false" disabled><div id="private-type-suggestions" role="listbox" aria-label="Aircraft type suggestions" hidden></div></div>
+<p id="private-type-error" class="hint" role="status"></p>
+<label for="private-registration">Registration</label><input id="private-registration" maxlength="32" placeholder="D-ABCD" autocomplete="off" autocapitalize="characters" spellcheck="false">
+<p id="private-registration-error" class="hint" role="status"></p>
+<p class="hint">Use the type and registration shown by PlaneSlate. Hyphens and plus signs are significant.</p>
+<label for="private-png">Livery PNG</label><input id="private-png" type="file" accept="image/png,.png">
+<p class="hint">The image is prepared in your browser, resized to at most 2048 pixels, and uploaded only to your PlaneSlate.</p>
+<img id="private-preview" alt="Private livery preview" hidden>
+<p class="hint"><span>SD filename:</span> <code id="private-filename">—</code></p>
+<label class="check"><input id="private-replace" type="checkbox">Replace existing livery</label>
+<div class="actions"><button type="button" id="private-upload" disabled>Upload private livery</button><button type="button" id="private-cancel" hidden>Cancel upload</button></div>
+<p id="private-status" role="status" aria-live="polite"></p></details></section>
+<section class="settings-subsection manual-upload" aria-labelledby="manual-upload-title">
+  <h3 id="manual-upload-title">Manual Upload per USB</h3>
+  <p>This is an alternative to updating over Wi-Fi. For a USB update, connect PlaneSlate to your computer with a USB data cable and use the Web Installer to install Liveries &amp; Catalogs.</p>
+  <a href="https://planeslate.com/installer/" target="_blank" rel="noopener noreferrer">Open USB Web Installer ↗</a>
+  <details class="manual-package-upload"><summary>Upload a downloaded package over Wi-Fi</summary><p class="hint">Already have a .psu file? Upload it here over your local Wi-Fi connection.</p><label for="local-content-package">Local content package (.psu)</label><input id="local-content-package" type="file" accept=".psu"><button type="button" id="local-content-upload">Install local package</button><p class="hint">Current content stays active until all checks pass.</p><p id="local-content-status" role="status"></p></details>
+  <input type="checkbox" id="auto-content-updates" hidden disabled>
+</section>
+<div class="settings-subsection" id="missing-reports"><h3>Missing liveries and airlines</h3><p class="hint">Help improve PlaneSlate by voluntarily reporting missing liveries and unresolved airlines.</p><label class="check"><input type="checkbox" id="missing-reporting">Report missing liveries and airlines voluntarily</label><p class="hint">Missing liveries include aircraft type, airline ICAO and registration. Unresolved airlines include registration, ICAO/IATA and registration country when available. Registrations and airline evidence are visible only in Admin. No location or flight history. Reports are limited and deduplicated for 7 days. You can turn this off here at any time.</p></div></section>
+<section class="card diagnostics" id="maintenance-settings"><h2>Device status &amp; maintenance</h2><dl><dt>Firmware</dt><dd id="version">—</dd><dt>SD card</dt><dd id="sd">—</dd><dt>Livery library</dt><dd id="liveries">—</dd><dt>Local traffic</dt><dd id="traffic">—</dd><dt>TODAY storage</dt><dd id="today">—</dd></dl><p class="hint" id="development"></p><div class="actions"><button type="button" id="restart">Restart device</button><button type="button" class="danger" id="reset">Factory reset settings</button></div><p class="hint">Reset removes saved Wi-Fi and device settings. It does not erase SD-card artwork or daily data.</p><details id="system-health"><summary>System Health</summary><p>Check your PlaneSlate and see what needs attention.</p><div class="actions"><button type="button" id="health-refresh">Refresh status</button><button type="button" id="health-audit">Run system check</button><button type="button" id="health-export">Preview diagnostics</button></div><p id="health-message" role="status" aria-live="polite"></p><div id="health-content"></div><section id="health-preview" hidden><h3>Diagnostics preview</h3><p>This local JSON file contains device versions, resource measurements, fixed error codes and system checks. It excludes Wi-Fi credentials, API keys, SSIDs, network addresses, location and aircraft histories. Nothing is uploaded automatically.</p><label for="health-export-json">Included diagnostic data</label><textarea id="health-export-json" rows="12" readonly></textarea><button type="button" id="health-download" disabled>Download diagnostics JSON</button><button type="button" id="health-close-preview">Close preview</button></section></details></section>
+<footer><span>Local first. Yours to keep.</span><a href="https://www.geonames.org/" target="_blank" rel="noreferrer">Place data: GeoNames · CC BY 4.0</a><details><summary>Setup instructions</summary><p>Join <strong>PLANESLATE-Setup</strong>, then open <strong>http://192.168.4.1/</strong> or scan this QR code. Home Wi-Fi credentials are not needed to open this page.</p><img src="/setup-qr.svg" width="128" height="128" alt="After joining PLANESLATE-Setup: QR code for http://192.168.4.1/"></details></footer>
+</main></body></html>

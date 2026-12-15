@@ -1,0 +1,68 @@
+{
+  "src/esp_lcd_st77916.c": {
+    "sha256": "549dab01f38c67b08deaba8415d6016106052d25bd5f5eaf786f437ac3eb123e",
+    "license": "Apache-2.0",
+    "source": "Official Waveshare original Micro demo; Espressif ST77916 driver",
+    "change": "S3 product compilation guard"
+  },
+  "include/esp_lcd_st77916.h": {
+    "sha256": "21f444cdc25ed1ceec379fe91fb5fd09d31ef179a946c9a7bd6f67d2e3599bfa",
+    "license": "Apache-2.0",
+    "source": "Official Waveshare original Micro demo; Espressif ST77916 driver",
+    "change": "Unmodified"
+  },
+  "include/micro_init.hpp": {
+    "sha256": "2be953802d1d45da07db473c6bee77738bf3b4dafbfc82c6a7dc9ae1d646f8af",
+    "source": "Display_ST77916.cpp",
+    "source_sha256": "2ef2f1e672877cca2e941d6f7695edeabd886b73444f20fd552e065e504d9a4c",
+    "description": "Panel register values transcribed from official hardware initialization; only supported panel table."
+  },
+  "include/mini_init.hpp": {
+    "sha256": "d81ff88eba10fb58599c54348e41166af1add4e618ca84d6b605cfd6a49491c5",
+    "source": "displays_config.h",
+    "source_sha256": "06728d93ef082e8a434112479c9255c99b057eafe12da4327aece58a44bc0e58",
+    "description": "Panel register values transcribed from official hardware initialization; only supported panel table."
+  },
+  "include/micro_480_rgb/esp_lcd_panel_rgb.inc": {
+    "sha256": "378bd93de92f3d19f1e8646c39e0ac9e63c5e48cada20936afd2ab57a32a8bd2",
+    "license": "Apache-2.0",
+    "source": "https://raw.githubusercontent.com/espressif/esp-idf/b774170ff46/components/esp_lcd/rgb/esp_lcd_panel_rgb.c",
+    "source_sha256": "785d6376b61490e1c29f757039a0e7eb3c3e3dd24b68f584a9f6f220f2dccc2d",
+    "change": "PlaneSlate Micro 2.8C: identify the completed bounce half from the hardware EOF descriptor and realign the DMA/software state at vertical blanking."
+  },
+  "include/micro_480_rgb/esp_lcd_common.h": {
+    "sha256": "bbff1d2b72f1f6b255112557a45fef28ce3be5d652541f1203fdc403225b085c",
+    "license": "Apache-2.0",
+    "source": "https://raw.githubusercontent.com/espressif/esp-idf/b774170ff46/components/esp_lcd/priv_include/esp_lcd_common.h",
+    "source_sha256": "bbff1d2b72f1f6b255112557a45fef28ce3be5d652541f1203fdc403225b085c",
+    "change": "Unmodified private header for the matching RGB driver."
+  },
+  "include/micro_480_rgb/rgb_lcd_rotation_sw.h": {
+    "sha256": "c623989c33f0d43015cd215f79490b95850f02212dece6e0941a23a591bcdf9b",
+    "license": "Apache-2.0",
+    "source": "https://raw.githubusercontent.com/espressif/esp-idf/b774170ff46/components/esp_lcd/rgb/rgb_lcd_rotation_sw.h",
+    "source_sha256": "c623989c33f0d43015cd215f79490b95850f02212dece6e0941a23a591bcdf9b",
+    "change": "Unmodified private header for the matching RGB driver."
+  },
+  "src/esp_lcd_gc9a01.c": {
+    "sha256": "f8dc40261b4e6453d9092c909de5cde54181825f1940c33fd121088bf9e5f48e",
+    "license": "Apache-2.0",
+    "source": "https://github.com/espressif/esp-bsp/blob/fb5714e02cf4289d6f092f817a7ef1e0b72a49ed/components/lcd/esp_lcd_gc9a01/esp_lcd_gc9a01.c",
+    "source_sha256": "4cb0dcf98f7b5a8932d0b406db4b4caa6399efecb98747b0b4a313a5da19f82e",
+    "change": "Micro 240 compilation guard, explicit IDF version include, omit CMake-generated version log"
+  },
+  "include/esp_lcd_gc9a01.h": {
+    "sha256": "f6ef3f31a1e4806f8526273a748dd9ae523ca0566fc639616d81d0ca3b30a7a6",
+    "license": "Apache-2.0",
+    "source": "https://github.com/espressif/esp-bsp/blob/fb5714e02cf4289d6f092f817a7ef1e0b72a49ed/components/lcd/esp_lcd_gc9a01/include/esp_lcd_gc9a01.h",
+    "source_sha256": "f6ef3f31a1e4806f8526273a748dd9ae523ca0566fc639616d81d0ca3b30a7a6",
+    "change": "Unmodified"
+  },
+  "licenses/gc9a01-Apache-2.0.txt": {
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "license": "Apache-2.0",
+    "source": "https://github.com/espressif/esp-bsp/blob/fb5714e02cf4289d6f092f817a7ef1e0b72a49ed/components/lcd/esp_lcd_gc9a01/license.txt",
+    "source_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "change": "Unmodified"
+  }
+}

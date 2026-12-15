@@ -1,0 +1,11 @@
+{
+  "retrieved": 1793713155,
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=47.458100&longitude=8.555500&timezone=Europe%2FZurich&timeformat=unixtime&forecast_days=3&forecast_hours=48&past_hours=1&wind_speed_unit=kmh&temperature_unit=celsius&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,is_day,cloud_cover,wind_speed_10m,wind_direction_10m,wind_gusts_10m,pressure_msl&hourly=temperature_2m,weather_code,is_day,wind_speed_10m,wind_direction_10m,precipitation_probability,precipitation,dew_point_2m,visibility&daily=sunrise,sunset,temperature_2m_max,temperature_2m_min",
+  "location": "Z\u00fcrich Airport",
+  "iata": "ZRH",
+  "country": "Switzerland",
+  "latitude": 47.4581,
+  "longitude": 8.5555,
+  "license": "CC BY 4.0",
+  "source": "Open-Meteo model forecast"
+}

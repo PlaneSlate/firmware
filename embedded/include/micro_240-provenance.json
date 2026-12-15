@@ -1,0 +1,35 @@
+{
+  "board": "Spotpear ESP32-S3-1.28-BOX Touch N16R8",
+  "merchant_item": "1005008627679270",
+  "target": "micro_240",
+  "source_only": true,
+  "target_compiled": false,
+  "hardware_tested": false,
+  "reference_revisions": {
+    "components/lcd/esp_lcd_gc9a01/esp_lcd_gc9a01.c": {
+      "commit": "fb5714e02cf4289d6f092f817a7ef1e0b72a49ed",
+      "sha256": "4cb0dcf98f7b5a8932d0b406db4b4caa6399efecb98747b0b4a313a5da19f82e"
+    },
+    "components/lcd/esp_lcd_gc9a01/include/esp_lcd_gc9a01.h": {
+      "commit": "fb5714e02cf4289d6f092f817a7ef1e0b72a49ed",
+      "sha256": "f6ef3f31a1e4806f8526273a748dd9ae523ca0566fc639616d81d0ca3b30a7a6"
+    },
+    "components/lcd/esp_lcd_gc9a01/license.txt": {
+      "commit": "fb5714e02cf4289d6f092f817a7ef1e0b72a49ed",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "main/boards/spotpear/sp-esp32-s3-1.28-box/config.h": {
+      "commit": "92d400d6374bbe750e0a0188fa969fc4042820c2",
+      "sha256": "2b6ee3fe0ad708029fe689cadacf88bcaea1916fff7c0189958fbb168e87f92d"
+    },
+    "main/boards/spotpear/sp-esp32-s3-1.28-box/power_manager.h": {
+      "commit": "92d400d6374bbe750e0a0188fa969fc4042820c2",
+      "sha256": "17427994f44895e4d74e15b65d46d04cc5d451163da51bd7afb6d45d60c181d1"
+    },
+    "main/boards/spotpear/sp-esp32-s3-1.28-box/sp-esp32-s3-1.28-box.cc": {
+      "commit": "92d400d6374bbe750e0a0188fa969fc4042820c2",
+      "sha256": "7c13cb9a4055721aec02deeb654291b596a7eb71102a62851ea5ce88e364ccae"
+    }
+  },
+  "merchant_variant_warning": "The listing covers more than one revision; verify the exact documented touch and SDMMC pin map."
+}

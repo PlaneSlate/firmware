@@ -1,0 +1,5 @@
+{
+  "description": "Exact SkyWest registration to painted partner brand. Registration wins over flight number and route inference.",
+  "allowed_partners": ["alaska", "american", "delta", "united"],
+  "registrations": {}
+}

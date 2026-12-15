@@ -1,0 +1,60 @@
+{
+  "build": {
+    "passed": true,
+    "targets": {
+      "micro_360": {
+        "version": "1.1.9",
+        "sequence": 92,
+        "bytes": 4523632,
+        "sha256": "0c3a963ee8c653df5145f9dcead5087d79ecff070aa269bdf180ba6c68ab184a"
+      },
+      "plus_1280": {
+        "version": "1.0.6",
+        "sequence": 132,
+        "bytes": 5778656,
+        "sha256": "cd4c9a8372e7be84fc4ffa2ee4dcf6dd3ea29f87c3a4e7a98c187e718e68f9e5"
+      },
+      "plus_1280_v13": {
+        "version": "1.0.6",
+        "sequence": 132,
+        "bytes": 5776624,
+        "sha256": "2e8cb2e68f77214bfd1740ed0b53cebfc6370d9fbfedcff42ee02d16db9d629d"
+      }
+    }
+  },
+  "native": {
+    "status": "passed",
+    "checks": 148762,
+    "suites": {
+      "domain": 22570,
+      "services": 14509,
+      "setup": 9883,
+      "wifi": 1,
+      "startup": 100015,
+      "free_rotation": 1784
+    }
+  },
+  "hardware_reflashed": false,
+  "official_firmware_binaries_changed": false,
+  "source_scope": {
+    "passed": true,
+    "files": 754,
+    "bytes": 23692399,
+    "released_embedded_files_verified": 704,
+    "livery_artwork": 0,
+    "airline_logos": 0,
+    "private_backends": 0,
+    "credential_patterns": 0,
+    "license": "private-noncommercial-source-available",
+    "exclusions": [
+      "private repository history",
+      "livery/master PNGs",
+      "airline/alliance logos",
+      "content archives",
+      "device backups",
+      "credentials",
+      "Admin/backend code"
+    ]
+  },
+  "note": "Fresh builds use exactly the released embedded source. Timestamps/build paths can change image hashes."
+}

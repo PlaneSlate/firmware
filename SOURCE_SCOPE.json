@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "files": 754,
+  "bytes": 23692399,
+  "released_embedded_files_verified": 704,
+  "livery_artwork": 0,
+  "airline_logos": 0,
+  "private_backends": 0,
+  "credential_patterns": 0,
+  "license": "private-noncommercial-source-available",
+  "exclusions": [
+    "private repository history",
+    "livery/master PNGs",
+    "airline/alliance logos",
+    "content archives",
+    "device backups",
+    "credentials",
+    "Admin/backend code"
+  ]
+}

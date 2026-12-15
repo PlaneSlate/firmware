@@ -1,0 +1,30 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const app=fs.readFileSync(path.join(__dirname,'../web/app.js'),'utf8');
+const html=fs.readFileSync(path.join(__dirname,'../web/index.html'),'utf8');
+const nodes=new Map(),timers=[],calls=[];
+const $=id=>{if(!nodes.has(id))nodes.set(id,{disabled:false,textContent:'',children:[],replaceChildren(){this.textContent='';this.children=[];},append(child){this.children.push(child);}});return nodes.get(id);};
+let fail=false,result={state:'available',version:'1.1.0',installed_version:'1.0.0',bytes:1048576,changes_known:true,changes:{registrations:{new:3,changed:1,removed:2},airlines:{new:0,changed:1,removed:0},logos:{new:114,changed:0,removed:0},liveries:{new:18,changed:2,removed:0},aircraft:{new:0,changed:0,removed:0}}};
+const context=vm.createContext({$,contentBusy:false,firmwareBusy:false,t:s=>s,performance:{now:()=>100},document:{hidden:false,createElement:()=>({textContent:''})},
+ post:async(endpoint,body)=>{calls.push({endpoint,body});if(fail)throw Error('Connection lost');return result;},firmwareUpdate:async()=>{},setTimeout:(fn,ms)=>{timers.push({fn,ms});return timers.length;},clearTimeout:()=>{}});
+vm.runInContext(app.slice(app.indexOf('let liveryInstallStarted ='),app.indexOf('const firmwareDisabled ='))+app.slice(app.indexOf('function renderContentChanges('),app.lastIndexOf('setTimeout(()=>{if(current)')),context);
+(async()=>{
+ await vm.runInContext("liveryUpdate('check')",context);
+ assert.equal(calls.at(-1).endpoint,'/api/content-update');
+ assert.match($('content-changes').children[0].textContent,/3 new, 1 changed, 2 removed/);
+ assert.equal($('content-changes').children.length,4);
+ assert.match($('content-changes').children[2].textContent,/Liveries: 18 new/);
+ assert.ok($('content-changes').children.every(row=>!row.textContent.startsWith('Logos:')));
+ assert.match($('livery-update-status').textContent,/1.0 MB/);
+ assert.equal(calls.filter(c=>c.body.op==='install').length,0);
+ result={...result,changes_known:false};await vm.runInContext("liveryUpdate('status')",context);
+ assert.equal($('content-changes').children.length,0);assert.match($('content-changes').textContent,/unavailable/);
+ fail=true;await vm.runInContext("liveryUpdate('install')",context);
+ assert.equal($('livery-install').disabled,true);assert.equal($('firmware-install').disabled,true);assert.equal(timers.at(-1).ms,2500);
+ fail=false;result={state:'installing',bytes:100,received:50};await timers.at(-1).fn();
+ assert.equal(calls.at(-1).body.op,'status');assert.equal($('livery-install').disabled,true);
+ assert.equal(calls.filter(c=>c.body.op==='install').length,1,'lost response only polls; it never resends install');
+ assert.doesNotMatch(html,/id="(?:catalog-check|update-all|auto-catalog-updates|auto-asset-updates)"/);
+ assert.match(html,/id="auto-content-updates" hidden disabled/);assert.doesNotMatch(html,/id="auto-content-updates"[^>]*checked/);assert.match(html,/Update Liveries &amp; Catalogs/);
+ console.log('Shared content WebUI passed: counts, unknown baseline, size, manual check, lost response and separate firmware.');
+})().catch(error=>{console.error(error);process.exitCode=1;});

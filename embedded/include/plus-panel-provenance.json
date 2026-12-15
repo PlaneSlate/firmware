@@ -1,0 +1,9 @@
+{
+  "source": "https://github.com/waveshareteam/ESP32-P4-WIFI6-Touch-LCD-5/blob/main/examples/arduino/libraries/displays/displays_config.h",
+  "source_blob": "36fa5ba068215d0dfabb6047fd8a9bb121593143",
+  "retrieved": "2026-10-31",
+  "source_sha256": "50ead6f462d88b2a93de1bd5d8b942f2d9d4b20d23c06487c9ccfd8dcef71e0f",
+  "generated_sha256": "e9bb00e4d57781f88816244191938446631f5fc2f6db1af02a8d773198bfe764",
+  "license": "Apache-2.0",
+  "commands": 25
+}

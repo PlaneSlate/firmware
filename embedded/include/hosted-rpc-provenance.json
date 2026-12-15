@@ -1,0 +1,8 @@
+{
+  "version": "2.12.13",
+  "header": "espressif__esp_hosted/host/drivers/rpc/slaveif/rpc_slave_if.h",
+  "header_sha256": "c429d2a0626cb98ee91dc806e2d1e9c24051c8222aadf664a15682c343229c08",
+  "upstream": "https://github.com/espressif/esp-hosted-mcu/blob/v2.12.13/host/drivers/rpc/slaveif/rpc_slave_if.c",
+  "issue": "https://github.com/espressif/esp-hosted-mcu/issues/242",
+  "entries": 110
+}

@@ -1,0 +1,9 @@
+{
+  "sources": {
+    "shared/catalog/livery_assignment.py": "b474b77a823b3e3978e2ba481682539f7d5c3eed28c6859d6e60eecab6657ad3",
+    "assets/mappings/regional_livery_assignments.json": "b11acbe3ba301f2fda448020b35e9329ba84d14fcc4fd9835ef5055362f8e646",
+    "assets/mappings/skywest_livery_assignments.json": "5247d55217f12a5afd6d5ce0846ac7cbc8fcff27f61d8dbbc67bf9f5d34615b6",
+    "assets/mappings/airline_catalog.json": "b6e974c072e410f8001d954ecdafa3a710abdba9189217f2d845f184eb6601a3"
+  },
+  "generated_sha256": "106e01cfe6fa64f3858e8e227e4c46c0574a86a2702a863eb68ce5ff8504b32a"
+}

@@ -79,5 +79,10 @@
     "source": "https://registry.npmjs.org/atob-lite/2.0.0",
     "license": "MIT",
     "sha256": "435a6722c786b0a56fbe7387028f1d9d3f3a2d0fb615bb8fee118727c3f59b7b"
+  },
+  {
+    "file": "WAVESHARE-LCD-7B-APACHE-2.0.txt",
+    "source": "https://github.com/waveshareteam/ESP32-P4-WIFI6-Touch-LCD-7B/blob/452e998af0fdf200f9ce154efb1f5509854b8b6b/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
   }
 ]

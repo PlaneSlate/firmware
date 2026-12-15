@@ -1,0 +1,62 @@
+{
+  "cities": 235684,
+  "timezones": 395,
+  "explicit_clock_transitions": 972,
+  "tzdata_version": "2026.3",
+  "attribution": "GeoNames, CC BY 4.0; https://www.geonames.org/; existing repository dataset, not a new download",
+  "sha256": {
+    "../assets/geodata/cities500.zip": "f626fec9dcaccf6781fc7e7046c7c58700efcb2535b93a470396bdfdae46404f",
+    "lib/setup/include/planeslate/timezones.hpp": "e6ccc2252b00f7cdfb1f4e5eb8ee0a45b4334b5addf67b714bd018af3ce40d0f",
+    "web/index.html": "78bf205f18c7d86c639e3845155331e6471493773d5d829e72e5d0ded7e22946",
+    "web/app.js": "8421d663542ea013b4188512d0e39becf3accd5aaca742ba3f600d49fa1edacf",
+    "web/style.css": "8e0b6492db21ed1149363e838bee5feef7e4f9b2d2cca29485b84548d4520a80",
+    "web/app.js.gz": "5ae7479b51b1e519acccbb718cbfd8c3f5ae7f9d322d574709384a44d2cfb791",
+    "web/cities.json.gz": "ba55fcbdda74de84155dcae6603200cc023c5c6192b83ffb3e9147b8afb2bfde",
+    "web/index.html.gz": "606d1155a9af76d8c2c30d64b7899d72e9f04a65c7f82a9352e40a2bced1ce86",
+    "web/style.css.gz": "c01095fcaa3e8884daf4ecaa604e5dcfdc84d0c3ffb31874c330fde483c1f430",
+    "web/timezones.json.gz": "812b6cc62369d042bca80af8f5b34af7f5e1c8314508721226794ece599c3e3b",
+    "web/airports.json.gz": "3d94ba001f68a713496b7874bf9ab034c9ab8e7773bd65260bf8c8be9614d8b2",
+    "web/look-catalog.json.gz": "836f295f4ddfc9f1000f686ee0c3fb4054d402efe5e16cf805bda6817ae6dccd",
+    "../assets/mappings/airline_catalog.json": "b6e974c072e410f8001d954ecdafa3a710abdba9189217f2d845f184eb6601a3",
+    "../assets/mappings/aircraft_catalog.json": "e3af8cb5810b802d1781fed97023a2ef3259d25473632557b0200ef4b1bf1051",
+    "lib/services/include/planeslate/look_families.hpp": "864ae16d65052fd2808cd16030cd4cb0a37b5799a9af93e91fc2b5b7729f9da2",
+    "data/look_categories.json": "fa7bef900d6679387b8c030de3c91d8cdb523e8b1c928fd9419f321a3281ad5c",
+    "lib/services/include/planeslate/look_categories.hpp": "403a38467e29ed96b80e622f13477abece620d7f4f88c45c1f41a67e6786ff55",
+    "lib/setup/include/planeslate/place_folding.hpp": "867fb1660263f684c489b8b9ccb6490e89b39aeb0205df7219b20c27b79cf578",
+    "web/place-index.bin.gz": "0efce0b482d7aa4f6afb960c2b4d24c6bd856b4ee99053ac46014556a87ee4a5",
+    "web/place-search.js": "9d99522f69d6f5d95c6911eac4a5a26fd56b1a5de4f5cbf6084ac31e03d83c7e",
+    "web/place-search.js.gz": "c5a9bd18dc1304837f30696fb5316b885f6c74d98e759cfb607bcbba767765c1",
+    "web/timezone-lookup.js": "7adeac46ce0609c1d17f89e0fce5dc815d7afaa8e47b5daa5470c915dd8c5c42",
+    "web/timezone-lookup.js.gz": "9f0748bcea4856e2c786ca77045ab66a0351070200c11b27fa66579b599899d2",
+    "web/health-ui.js": "2ba9ab301b6c15b0dbee737f7dc5e466a2dbd80bee4a865810b38e03c8325544",
+    "web/health-ui.js.gz": "ffe3caadc3edbbee51d7ca47e80481165d43c8da9926e03552c43048e8c690ba",
+    "lib/setup/include/planeslate/local_time_offsets.hpp": "2713cb5e510facd94ecc261f37cc21d198e66ef7c9038e5474bb07c027b2a55a",
+    "../website/Logo_complete_horizontal.svg": "be65ffd6418a0620abcd0bc82818b3f17ada583e2e258713f1f7a259473e8ca8",
+    "web/planeslate-logo.svg.gz": "1338f5cacb88c421c32f5067d7a24dd2803bf1268c219e4e705959484f12f547"
+  },
+  "airports": {
+    "count": 15937,
+    "source": "https://vrs-standing-data.adsb.lol/airports.csv.gz",
+    "source_sha256": "ed14b43bd29929f25b60709fa4a03821e2770c25edf92db114b2716601b7877a",
+    "license": "CC0",
+    "timezone": "Suggested from closest bundled GeoNames place in same country within 50 km, or country with one represented timezone; user can override",
+    "timezone_suggestions": 14752,
+    "timezone_source_sha256": "ba55fcbdda74de84155dcae6603200cc023c5c6192b83ffb3e9147b8afb2bfde"
+  },
+  "place_index": {
+    "format": "PLPLACE1",
+    "records": 273969,
+    "expanded_bytes": 7353347,
+    "psram_bytes": 21358543,
+    "source_sha256": [
+      "3d94ba001f68a713496b7874bf9ab034c9ab8e7773bd65260bf8c8be9614d8b2",
+      "ba55fcbdda74de84155dcae6603200cc023c5c6192b83ffb3e9147b8afb2bfde"
+    ]
+  },
+  "local_time_offsets": {
+    "tzdata": "2026.3",
+    "from": "2024-01-01",
+    "until": "2051-01-01",
+    "zones": 395
+  }
+}

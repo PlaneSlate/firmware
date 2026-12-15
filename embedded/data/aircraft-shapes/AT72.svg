@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200">
+<title>AT72 — simplified PlaneSlate radar contour</title>
+<desc>GPL-3.0. Derived family geometry: AT75.svg. Dimensions and limitations: derived-contours.json. Prepared 2026-10-21; not manufacturer CAD.</desc>
+<path fill="#ffffff" d="M 0.0,-98.0 L 5.1587,-92.12 L 9.3794,-80.36 L 9.3794,-27.44 L 25.6129,-23.52 L 25.6129,-39.2 L 29.2203,-45.08 L 33.91,-23.52 L 93.6783,-19.6 L 97.5815,-6.86 L 10.3173,0.0 L 7.9725,54.88 L 3.2828,79.38 L 28.2986,84.28 L 28.2986,93.1 L 1.8759,90.16 L 0.0,98.0 L -1.8759,90.16 L -28.2986,93.1 L -28.2986,84.28 L -3.2828,79.38 L -7.9725,54.88 L -10.3173,0.0 L -97.5815,-6.86 L -93.6783,-19.6 L -33.91,-23.52 L -29.2203,-45.08 L -25.6129,-39.2 L -25.6129,-23.52 L -9.3794,-27.44 L -9.3794,-80.36 L -5.1587,-92.12 Z"/>
+</svg>

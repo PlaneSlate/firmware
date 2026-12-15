@@ -1,0 +1,14 @@
+{
+  "name": "PlaneSlate Plus development — Waveshare ESP32-P4-WIFI6-Touch-LCD-5 (SKU 33762), rev3.x",
+  "vendor": "Waveshare",
+  "url": "https://www.waveshare.com/esp32-p4-wifi6-touch-lcd-5.htm?sku=33762",
+  "frameworks": ["arduino", "espidf"],
+  "build": {
+    "core": "esp32", "mcu": "esp32p4", "variant": "esp32p4", "chip_variant": "esp32p4",
+    "f_cpu": "400000000L", "f_flash": "80000000L", "f_psram": "200000000L", "flash_mode": "qio",
+    "arduino": {"partitions": "partitions/mini_800.csv"},
+    "extra_flags": ["-DBOARD_HAS_PSRAM"]
+  },
+  "upload": {"flash_size": "32MB", "maximum_size": 33554432, "maximum_ram_size": 327680, "speed": 460800, "require_upload_port": true},
+  "debug": {"openocd_target": "esp32p4.cfg"}
+}

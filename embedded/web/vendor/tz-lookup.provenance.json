@@ -1,0 +1,9 @@
+{
+  "source": "https://github.com/photostructure/tz-lookup",
+  "commit": "6051e7e2fe8b754e23d40aff0120cf9b38bde608",
+  "file": "tz.js",
+  "sha256": "548133c31996a29b35120248e3ac92e4b7f50db5193a1c4a4da227e786b55c3a",
+  "license": "CC0-1.0",
+  "adaptation": "Unmodified source; generated timezone-lookup.js adds a global browser export.",
+  "accuracy": "Approximate lookup; the timezone remains visible and manually editable."
+}

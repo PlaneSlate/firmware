@@ -1,0 +1,54 @@
+PlaneSlate Setup - ein Programm fuer die komplette Installation
+
+Die Mini-Testausgabe enthaelt ausschliesslich Mini-Firmware, die mitgelieferte
+Livery-Bibliothek und ein regionales Offline-Kartenpaket. Keine zusaetzlichen
+Downloads, keine Python-Installation und kein Account erforderlich.
+
+1. Board per USB-Datenkabel anschliessen; FAT32-SD-Karte im Display einsetzen.
+2. PlaneSlate-Mini-Setup.exe starten. In dieser Ausgabe ist nur Mini freigegeben.
+3. Komplett installieren anklicken. USB bis zur Fertigmeldung verbunden lassen.
+4. Falls noch nicht eingerichtet: QR-Code am Display verwenden, um WLAN und
+   Standort am Handy einzurichten.
+
+Nur Firmware aktualisiert die Firmware ohne SD-Pakete. Gespeicherte WLAN-Daten
+bleiben erhalten. Der Installer prueft Chip, Revision und Flash-Groesse und
+vergleicht den Einstellungsbereich vor und nach dem Flashen.
+
+Unter SD-Karte lassen sich der Status abfragen, enthaltene Pakete erneut
+installieren oder neuere PlaneSlate-ZIP-Pakete auswaehlen. Die Karte bleibt
+im Board. Dies ist eine Paketverwaltung, kein allgemeiner Datei-Explorer.
+Das mitgelieferte Kartenpaket deckt eine begrenzte Region ab; Karten fuer andere
+Standorte laedt die Firmware bei Internetverbindung nach.
+
+Bei fehlender SD-Karte kann die Firmware trotzdem installiert sein. Karte
+einsetzen und die Pakete anschliessend im Reiter SD-Karte installieren.
+Bei unterbrochener SD-Uebertragung bleibt die bisher aktive Bibliothek erhalten.
+Erneut installieren, um fortzufahren. Alte SD-Generationen werden nicht geloescht.
+Ein kompletter Durchlauf mit Pruefung vieler Dateien kann mehrere Minuten dauern.
+
+Unterstuetzte Firmware in diesem Paket: 0.9.0-dev.
+Mini: Waveshare ESP32-P4-WIFI6-Touch-LCD-3.4C, 32 MB, P4-Revision 3.1 bis 3.99.
+Die EXE ist nicht digital signiert.
+
+Entwicklung:
+build_installer.py sammelt Dateien aus einem geprueften Firmware-Checkpoint,
+validiert Livery-/Kartenpakete und erstellt installer-resources/bundle.json.
+PyInstaller baut installer.py als --onefile --windowed mit --collect-all esptool
+und --collect-all esp_pylib. installer-resources wird als gleichnamiger
+Datenordner eingebunden. Esptool/pyserial muessen im Build-Python verfuegbar sein.
+--self-test prueft eingebettete Dateien und startet einen GUI-Smoke-Test.
+--port COM7 --product mini_800 --action complete --report RESULT.json fuehrt
+denselben Installationsablauf ohne Bedienung aus und protokolliert das Ergebnis.
+
+Dauertest (Reiter im selben Programm):
+Lokale IP-Adresse aus WiFi / WebUI eingeben und Berichtordner auswaehlen.
+72 Stunden lang bleibt das Programm offen und der PC wach im gleichen Netzwerk.
+Jede Minute werden nur Erreichbarkeit, Datenalter und technische Zustandswerte
+auf dem PC gespeichert. Keine Flugzeuge, Positionen, SSIDs oder Zugangsdaten.
+Abbrechen beendet die Messung und behaelt den Teilbericht. samples.jsonl enthaelt
+die Messungen, summary.json die Zusammenfassung. Bei hartem Prozessabbruch kann
+der letzte Bericht noch running anzeigen; dies ist kein abgeschlossener Test.
+Alter ueber 120 Sekunden ist ein Pruefhinweis, keine automatische Fehlereinstufung
+(z.B. waehrend anderer Betriebsmodi). Tracking, Landung und Neustarts werden nicht
+automatisch erkannt. Messluecken werden markiert; kein automatisches Release-PASS.
+CLI: --diagnostics-address IP --diagnostics-dir NEUER_ORDNER --hours 72

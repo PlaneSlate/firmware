@@ -1,0 +1,31 @@
+#pragma once
+#include "planeslate/plus_ui.hpp"
+void weather_rework_ui_cases(const std::string& output){
+    DirectoryFiles fixture_files((std::filesystem::path(__FILE__).parent_path()/"fixtures").string());const auto raw=fixture_files.read("weather-model.json",65536);CHECK(raw.status==ReadStatus::ok);JsonDocument json;CHECK(!deserializeJson(json,raw.data));const auto now=json["current"]["time"].as<std::time_t>();WeatherSnapshot w;CHECK(parse_weather(raw.data,{47.4581,8.5555},now,w));
+    Settings settings;settings.location=Position{47.4581,8.5555};settings.location_name="Validation location";settings.timezone_name="Europe/Zurich";settings.auto_rotate=true;settings.speed_knots=false;settings.language="de";Navigation nav;nav.page=4;LiveSnapshot live;live.weather=std::make_shared<WeatherSnapshot>(w);ui::PlusControls controls;ui::View view{settings,nav,live,1000,false,{}};view.setup_connected=true;view.utc=now;
+    std::vector<std::uint16_t> pixels(1280*720+2,0x1234),aux(1280*720);ui::Canvas c(pixels.data()+1,1280,720);
+    ui::render_plus(c,view,controls,aux.data());CHECK(!c.german);CHECK(c.pixels[199*1280+888]==ui::accent);CHECK(pixels.front()==0x1234&&pixels.back()==0x1234);save(output+"/weather-validation-day.ppm",c);
+    const auto original=pixels;settings.weather_coordinates=!settings.weather_coordinates;ui::render_plus(c,view,controls,aux.data());CHECK(pixels==original);settings.language="en";ui::render_plus(c,view,controls,aux.data());CHECK(pixels==original);
+    controls.weather_location_details=true;ui::render_plus(c,view,controls,aux.data());save(output+"/weather-validation-location.ppm",c);controls.weather_location_details=false;
+    for(double degrees:{0.,62.,180.,270.,360.}){auto copy=w;copy.wind_direction=degrees;live.weather=std::make_shared<WeatherSnapshot>(copy);ui::render_plus(c,view,controls,aux.data());const double angle=std::fmod(degrees+180.,360.)*3.141592653589793/180;const int x=888+std::lround(33*std::sin(angle)),y=199-std::lround(33*std::cos(angle));CHECK(c.pixels[y*1280+x]==ui::accent);
+        if(degrees==0){CHECK(c.pixels[215*1280+878]==ui::accent);CHECK(c.pixels[183*1280+878]!=ui::accent);settings.display_theme="light";ui::render_plus(c,view,controls,aux.data());save(output+"/weather-wind-from-north.ppm",c);settings.display_theme="dark";}}
+    {auto copy=w;copy.wind_kmh=0;copy.wind_direction=0;live.weather=std::make_shared<WeatherSnapshot>(copy);ui::render_plus(c,view,controls,aux.data());CHECK(c.pixels[141*1280+888]!=ui::accent);save(output+"/weather-validation-calm.ppm",c);}
+    {auto copy=w;for(auto& h:copy.hours)h.temperature=6;live.weather=std::make_shared<WeatherSnapshot>(copy);ui::render_plus(c,view,controls,aux.data());for(unsigned i=0;i<8;++i)CHECK(c.pixels[569*1280+196+i*140]==ui::accent);save(output+"/weather-validation-constant.ppm",c);}
+    {auto copy=w;const auto gap=weather_forecast(copy,now)[2]->at;copy.hours.erase(std::remove_if(copy.hours.begin(),copy.hours.end(),[&](const auto& h){return h.at==gap;}),copy.hours.end());copy.humidity.reset();copy.wind_direction.reset();copy.days.clear();copy.hours[7].amount_mm.reset();live.weather=std::make_shared<WeatherSnapshot>(copy);ui::render_plus(c,view,controls,aux.data());for(unsigned y=529;y<611;++y)CHECK(c.pixels[y*1280+476]!=ui::accent);save(output+"/weather-validation-missing.ppm",c);}
+    live.weather=std::make_shared<WeatherSnapshot>(w);view.utc=now+10*3600;ui::render_plus(c,view,controls,aux.data());save(output+"/weather-validation-night.ppm",c);view.setup_connected=false;view.utc=now+3*86400;ui::render_plus(c,view,controls,aux.data());save(output+"/weather-validation-offline.ppm",c);
+    live.weather.reset();ui::render_plus(c,view,controls,aux.data());save(output+"/weather-validation-empty.ppm",c);CHECK(pixels.front()==0x1234&&pixels.back()==0x1234);
+    const auto actual=fixture_files.read("weather-open-meteo.json",65536),metadata=fixture_files.read("weather-open-meteo-meta.json",4096);CHECK(actual.status==ReadStatus::ok&&metadata.status==ReadStatus::ok);JsonDocument meta;CHECK(!deserializeJson(meta,metadata.data));WeatherSnapshot real;view.utc=meta["retrieved"].as<std::time_t>();CHECK(parse_weather(actual.data,{47.4581,8.5555},view.utc,real));live.weather=std::make_shared<WeatherSnapshot>(real);Airport airport;airport.name=meta["location"].as<std::string>();airport.iata=meta["iata"].as<std::string>();airport.country=meta["country"].as<std::string>();airport.position={47.4581,8.5555};view.weather_airport=&airport;view.setup_connected=true;ui::render_plus(c,view,controls,aux.data());save(output+"/weather-actual-airport.ppm",c);
+    for(bool imperial:{false,true}){settings.imperial=imperial;settings.speed_knots=imperial;ui::render_plus(c,view,controls,aux.data());CHECK(pixels.front()==0x1234&&pixels.back()==0x1234);}
+    settings.display_theme="light";settings.imperial=settings.speed_knots=false;ui::render_plus(c,view,controls,aux.data());save(output+"/weather-airport-light.ppm",c);settings.display_theme="dark";
+    // Render the approved Mini design with the same parsed model data, including
+    // real hourly condition/day flags rather than display-only example values.
+    settings.imperial=settings.speed_knots=false;settings.language="en";settings.location_name="Zürich Airport, CH";
+    std::vector<std::uint16_t> mini_pixels(800*800+2,0x1234);ui::Canvas mini(mini_pixels.data()+1,800);
+    view.weather_airport=nullptr;ui::render(mini,view);save(output+"/weather-800-approved.ppm",mini);
+    CHECK(mini_pixels.front()==0x1234&&mini_pixels.back()==0x1234);
+    settings.language="de";settings.temperature_fahrenheit=true;ui::render(mini,view);save(output+"/weather-800-fahrenheit-de.ppm",mini);
+    settings.temperature_fahrenheit=false;settings.weather_hourly=settings.weather_sun=false;ui::render(mini,view);save(output+"/weather-800-options-hidden.ppm",mini);
+    CHECK(mini_pixels.front()==0x1234&&mini_pixels.back()==0x1234);
+    // Even old enabled rotation flags cannot add Nearby to the page dots.
+    settings.nearby_enabled=settings.nearby_rotate=true;for(unsigned i=0;i<ui::selected_screen_pages(settings,Mode::local,1280).size();++i)CHECK(ui::selected_screen_pages(settings,Mode::local,1280)[i]!=6);
+}

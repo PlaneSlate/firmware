@@ -1,0 +1,41 @@
+{
+  "name": "PlaneSlate Micro 2.8-inch - Waveshare ESP32-S3-Touch-LCD-2.8C",
+  "vendor": "Waveshare",
+  "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C",
+  "frameworks": [
+    "arduino",
+    "espidf"
+  ],
+  "build": {
+    "core": "esp32",
+    "mcu": "esp32s3",
+    "variant": "esp32s3",
+    "f_cpu": "240000000L",
+    "f_flash": "80000000L",
+    "flash_mode": "qio",
+    "arduino": {
+      "memory_type": "qio_opi",
+      "partitions": "default_16MB.csv"
+    },
+    "extra_flags": [
+      "-DARDUINO_ESP32S3_DEV",
+      "-DARDUINO_USB_MODE=1",
+      "-DARDUINO_RUNNING_CORE=1",
+      "-DARDUINO_EVENT_RUNNING_CORE=1",
+      "-DBOARD_HAS_PSRAM"
+    ]
+  },
+  "connectivity": [
+    "wifi"
+  ],
+  "upload": {
+    "flash_size": "16MB",
+    "maximum_size": 16777216,
+    "maximum_ram_size": 327680,
+    "speed": 460800,
+    "require_upload_port": true
+  },
+  "debug": {
+    "openocd_target": "esp32s3.cfg"
+  }
+}

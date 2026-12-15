@@ -1,0 +1,17 @@
+.pio/
+build/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.bin
+*.elf
+*.map
+*.psu
+work/
+output/
+assets/liveries/
+assets/offline_liveries/

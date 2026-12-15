@@ -1,0 +1,2053 @@
+{
+  "icao_map": {
+    "A109": {
+      "display_name": "Agusta A109",
+      "iata_type": "AGH",
+      "livery_name": "AW109",
+      "model": "Agusta A109/AW109",
+      "radar_symbol": "helicopter"
+    },
+    "A124": {
+      "display_name": "An-124",
+      "iata_type": "A4F",
+      "livery_name": "An-124",
+      "model": "Antonov An-124 Ruslan",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A139": {
+      "display_name": "AW139",
+      "iata_type": "AWH",
+      "livery_name": "AW139",
+      "model": "Agusta Westland AW139",
+      "radar_symbol": "helicopter"
+    },
+    "A140": {
+      "display_name": "An-140",
+      "iata_type": "A40",
+      "livery_name": "An-140",
+      "model": "Antonov An-140",
+      "radar_symbol": "airliner_standard"
+    },
+    "A148": {
+      "display_name": "An-148",
+      "iata_type": "A81",
+      "livery_name": "An-148",
+      "model": "Antonov An-148",
+      "radar_symbol": "airliner_standard"
+    },
+    "A158": {
+      "display_name": "An-158",
+      "iata_type": "A58",
+      "livery_name": "An-158",
+      "model": "Antonov An-158",
+      "radar_symbol": "airliner_standard"
+    },
+    "A169": {
+      "display_name": "Leonardo AW169",
+      "iata_type": "AW6",
+      "livery_name": "AW169",
+      "model": "Leonardo AW169",
+      "radar_symbol": "helicopter"
+    },
+    "A19N": {
+      "display_name": "A319neo",
+      "iata_type": "31N",
+      "livery_name": "A319neo",
+      "model": "Airbus A319neo",
+      "radar_symbol": "airliner_standard"
+    },
+    "A20N": {
+      "display_name": "A320neo",
+      "iata_type": "32N",
+      "livery_name": "A320neo",
+      "model": "Airbus A320neo",
+      "radar_symbol": "airliner_standard"
+    },
+    "A21N": {
+      "display_name": "A321neo",
+      "iata_type": "32Q",
+      "livery_name": "A321neo",
+      "model": "Airbus A321neo/LR/XLR",
+      "radar_symbol": "airliner_standard"
+    },
+    "A225": {
+      "display_name": "An-225",
+      "iata_type": "A5F",
+      "livery_name": "An-225",
+      "model": "Antonov An-225 Mriya",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A306": {
+      "display_name": "A300-600F",
+      "iata_type": "ABY",
+      "livery_name": "A300F",
+      "model": "Airbus A300-600 Freighter",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A30B": {
+      "display_name": "A300",
+      "iata_type": "AB4",
+      "livery_name": "A300",
+      "model": "Airbus A300B2, A300B4 and A300C4",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A310": {
+      "display_name": "A310-300",
+      "iata_type": "313",
+      "livery_name": "A310",
+      "model": "Airbus A310-300",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A318": {
+      "display_name": "A318",
+      "iata_type": "32C",
+      "livery_name": "A318",
+      "model": "Airbus A318 (sharklets)",
+      "radar_symbol": "airliner_standard"
+    },
+    "A319": {
+      "display_name": "A319",
+      "iata_type": "32D",
+      "livery_name": "A319ceo",
+      "model": "Airbus A319 (sharklets)",
+      "radar_symbol": "airliner_standard"
+    },
+    "A320": {
+      "display_name": "A320ceo",
+      "iata_type": "32A",
+      "livery_name": "A320ceo",
+      "model": "Airbus A320 (sharklets)",
+      "radar_symbol": "airliner_standard"
+    },
+    "A321": {
+      "display_name": "A321",
+      "iata_type": "32B",
+      "livery_name": "A321ceo",
+      "model": "Airbus A321 (sharklets)",
+      "radar_symbol": "airliner_standard"
+    },
+    "A332": {
+      "display_name": "A330-200",
+      "iata_type": "33X",
+      "livery_name": "A330-200",
+      "model": "Airbus A330-200",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A333": {
+      "display_name": "A330-300",
+      "iata_type": "33Y",
+      "livery_name": "A330-300",
+      "model": "Airbus A330-300",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A337": {
+      "display_name": "BelugaXL",
+      "iata_type": "33B",
+      "livery_name": "BelugaXL",
+      "model": "Airbus A330-700 \"BelugaXL\"",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A338": {
+      "display_name": "A330-800",
+      "iata_type": "338",
+      "livery_name": "A330-800",
+      "model": "Airbus A330-800",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A339": {
+      "display_name": "A330-900",
+      "iata_type": "339",
+      "livery_name": "A330-900",
+      "model": "Airbus A330-900",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A342": {
+      "display_name": "A340-200",
+      "iata_type": "342",
+      "livery_name": "A340-200",
+      "model": "Airbus A340-200",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A343": {
+      "display_name": "A340-300",
+      "iata_type": "343",
+      "livery_name": "A340-300",
+      "model": "Airbus A340-300",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A345": {
+      "display_name": "A340-500",
+      "iata_type": "345",
+      "livery_name": "A340-500",
+      "model": "Airbus A340-500",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A346": {
+      "display_name": "A340-600",
+      "iata_type": "346",
+      "livery_name": "A340-600",
+      "model": "Airbus A340-600",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A359": {
+      "display_name": "A350-900",
+      "iata_type": "359",
+      "livery_name": "A350-900",
+      "model": "Airbus A350-900",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A35K": {
+      "display_name": "A350-1000",
+      "iata_type": "351",
+      "livery_name": "A350-1000",
+      "model": "Airbus A350-1000",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A388": {
+      "display_name": "A380-800",
+      "iata_type": "388",
+      "livery_name": "A380",
+      "model": "Airbus A380-800",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A3ST": {
+      "display_name": "Beluga",
+      "iata_type": "ABB",
+      "livery_name": "Beluga",
+      "model": "Airbus A300-600ST \"Super Transporter\" / \"Beluga\"",
+      "radar_symbol": "airliner_heavy"
+    },
+    "A400": {
+      "display_name": "A400M",
+      "iata_type": "AI4",
+      "livery_name": "A400M",
+      "model": "Airbus A400M Atlas",
+      "radar_symbol": "military"
+    },
+    "A748": {
+      "display_name": "Hawker",
+      "iata_type": "HS7",
+      "livery_name": "HS748",
+      "model": "Hawker Siddeley HS 748",
+      "radar_symbol": "airliner_standard"
+    },
+    "AA5": {
+      "display_name": "Grumman AA-5",
+      "iata_type": "",
+      "livery_name": "AA5",
+      "model": "Grumman AA-5",
+      "radar_symbol": "small_aircraft"
+    },
+    "AC90": {
+      "display_name": "C690",
+      "iata_type": "ACT",
+      "livery_name": "C690",
+      "model": "Gulfstream/Rockwell (Aero) Turbo Commander 690",
+      "radar_symbol": "small_aircraft"
+    },
+    "AJ27": {
+      "display_name": "C909",
+      "iata_type": "C27",
+      "livery_name": "C909",
+      "model": "Comac ARJ21-700 / C909",
+      "radar_symbol": "airliner_standard"
+    },
+    "AN12": {
+      "display_name": "An-12",
+      "iata_type": "ANF",
+      "livery_name": "An-12",
+      "model": "Antonov An-12",
+      "radar_symbol": "airliner_standard"
+    },
+    "AN24": {
+      "display_name": "An-24",
+      "iata_type": "AN4",
+      "livery_name": "An-24",
+      "model": "Antonov An-24",
+      "radar_symbol": "airliner_standard"
+    },
+    "AN26": {
+      "display_name": "An-26",
+      "iata_type": "A26",
+      "livery_name": "An-26",
+      "model": "Antonov An-26",
+      "radar_symbol": "airliner_standard"
+    },
+    "AN28": {
+      "display_name": "An-28",
+      "iata_type": "A28",
+      "livery_name": "An-28",
+      "model": "Antonov An-28",
+      "radar_symbol": "airliner_standard"
+    },
+    "AN30": {
+      "display_name": "An-30",
+      "iata_type": "A30",
+      "livery_name": "An-30",
+      "model": "Antonov An-30",
+      "radar_symbol": "airliner_standard"
+    },
+    "AN32": {
+      "display_name": "An-32",
+      "iata_type": "A32",
+      "livery_name": "An-32",
+      "model": "Antonov An-32",
+      "radar_symbol": "airliner_standard"
+    },
+    "AN72": {
+      "display_name": "An-72/74",
+      "iata_type": "AN7",
+      "livery_name": "An-72",
+      "model": "Antonov An-72 / An-74",
+      "radar_symbol": "airliner_standard"
+    },
+    "AS50": {
+      "display_name": "Airbus Helicopters AS350",
+      "iata_type": "NDE",
+      "livery_name": "AS350",
+      "model": "Airbus Helicopters AS350",
+      "radar_symbol": "helicopter"
+    },
+    "ASTR": {
+      "display_name": "Gulfstream G100",
+      "iata_type": "GR1",
+      "livery_name": "Gulf_G100",
+      "model": "Gulfstream G100",
+      "radar_symbol": "business_jet"
+    },
+    "AT43": {
+      "display_name": "ATR 42-300",
+      "iata_type": "AT4",
+      "livery_name": "ATR42",
+      "model": "Aerospatiale/Alenia ATR 42-300 / 320",
+      "radar_symbol": "airliner_standard"
+    },
+    "AT45": {
+      "display_name": "ATR 42-500",
+      "iata_type": "AT5",
+      "livery_name": "ATR42",
+      "model": "Aerospatiale/Alenia ATR 42-500",
+      "radar_symbol": "airliner_standard"
+    },
+    "AT46": {
+      "display_name": "ATR 42-600",
+      "iata_type": "ATR",
+      "livery_name": "ATR42",
+      "model": "Aerospatiale/Alenia ATR 42-600",
+      "radar_symbol": "airliner_standard"
+    },
+    "AT72": {
+      "display_name": "ATR 72-201",
+      "iata_type": "AT7",
+      "livery_name": "ATR72",
+      "model": "Aerospatiale/Alenia ATR 72-201/-202",
+      "radar_symbol": "airliner_standard"
+    },
+    "AT73": {
+      "display_name": "ATR 72-212",
+      "iata_type": "ATR",
+      "livery_name": "ATR72",
+      "model": "Aerospatiale/Alenia ATR 72-211/-212",
+      "radar_symbol": "airliner_standard"
+    },
+    "AT75": {
+      "display_name": "ATR 72-212A",
+      "iata_type": "ATR",
+      "livery_name": "ATR72",
+      "model": "Aerospatiale/Alenia ATR 72-212A (500)",
+      "radar_symbol": "airliner_standard"
+    },
+    "AT76": {
+      "display_name": "ATR 72-214A",
+      "iata_type": "ATR",
+      "livery_name": "ATR72",
+      "model": "Aerospatiale/Alenia ATR 72-212A (600)",
+      "radar_symbol": "airliner_standard"
+    },
+    "ATP": {
+      "display_name": "Bae ATP",
+      "iata_type": "ATP",
+      "livery_name": "ATP",
+      "model": "British Aerospace ATP",
+      "radar_symbol": "airliner_standard"
+    },
+    "B190": {
+      "display_name": "1900",
+      "iata_type": "BEH",
+      "livery_name": "1900D",
+      "model": "Beechcraft 1900",
+      "radar_symbol": "airliner_standard"
+    },
+    "B37M": {
+      "display_name": "B737 MAX 7",
+      "iata_type": "7M7",
+      "livery_name": "B737Max7",
+      "model": "Boeing 737 MAX 7",
+      "radar_symbol": "airliner_standard"
+    },
+    "B38M": {
+      "display_name": "B737 MAX 8",
+      "iata_type": "7M8",
+      "livery_name": "B737Max8",
+      "model": "Boeing 737 MAX 8",
+      "radar_symbol": "airliner_standard"
+    },
+    "B39M": {
+      "display_name": "B737 MAX 9",
+      "iata_type": "7M9",
+      "livery_name": "B737Max10",
+      "model": "Boeing 737 MAX 9",
+      "radar_symbol": "airliner_standard"
+    },
+    "B3XM": {
+      "display_name": "B737 MAX 10",
+      "iata_type": "7MJ",
+      "livery_name": "B737Max10",
+      "model": "Boeing 737 MAX 10",
+      "radar_symbol": "airliner_standard"
+    },
+    "B407": {
+      "display_name": "Bell 407",
+      "iata_type": "",
+      "livery_name": "B407",
+      "model": "Bell 407",
+      "radar_symbol": "helicopter"
+    },
+    "B461": {
+      "display_name": "Bae 146-100",
+      "iata_type": "141",
+      "livery_name": "Bae146-200",
+      "model": "BAe 146-100",
+      "radar_symbol": "airliner_standard"
+    },
+    "B462": {
+      "display_name": "Bae 146-200",
+      "iata_type": "142",
+      "livery_name": "Bae146-200",
+      "model": "BAe 146-200",
+      "radar_symbol": "airliner_standard"
+    },
+    "B463": {
+      "display_name": "Bae 146-300",
+      "iata_type": "143",
+      "livery_name": "Bae 146-300",
+      "model": "BAe 146-300",
+      "radar_symbol": "airliner_standard"
+    },
+    "B52": {
+      "display_name": "B52",
+      "iata_type": "",
+      "livery_name": "B52",
+      "model": "Boeing B-52 Stratofortress",
+      "radar_symbol": "military"
+    },
+    "B703": {
+      "display_name": "B707",
+      "iata_type": "703",
+      "livery_name": "B707",
+      "model": "Boeing 707",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B712": {
+      "display_name": "B717",
+      "iata_type": "717",
+      "livery_name": "B717",
+      "model": "Boeing 717",
+      "radar_symbol": "airliner_standard"
+    },
+    "B720": {
+      "display_name": "B720B",
+      "iata_type": "B72",
+      "livery_name": "B720B",
+      "model": "Boeing 720B",
+      "radar_symbol": "airliner_standard"
+    },
+    "B721": {
+      "display_name": "B727-100",
+      "iata_type": "721",
+      "livery_name": "B727-200",
+      "model": "Boeing 727-100",
+      "radar_symbol": "airliner_standard"
+    },
+    "B722": {
+      "display_name": "B727-200",
+      "iata_type": "722",
+      "livery_name": "B727-200",
+      "model": "Boeing 727-200",
+      "radar_symbol": "airliner_standard"
+    },
+    "B732": {
+      "display_name": "B737-200F",
+      "iata_type": "73F",
+      "livery_name": "B737-200F",
+      "model": "Boeing 737-200 Freighter",
+      "radar_symbol": "airliner_standard"
+    },
+    "B733": {
+      "display_name": "B737-300F",
+      "iata_type": "73Y",
+      "livery_name": "B737-300F",
+      "model": "Boeing 737-300 Freighter",
+      "radar_symbol": "airliner_standard"
+    },
+    "B734": {
+      "display_name": "B737-400",
+      "iata_type": "73P",
+      "livery_name": "B737-400",
+      "model": "Boeing 737-400",
+      "radar_symbol": "airliner_standard"
+    },
+    "B735": {
+      "display_name": "B737-500",
+      "iata_type": "73E",
+      "livery_name": "B737-500W",
+      "model": "Boeing 737-500 Winglets",
+      "radar_symbol": "airliner_standard"
+    },
+    "B736": {
+      "display_name": "B737-600",
+      "iata_type": "736",
+      "livery_name": "B737-600",
+      "model": "Boeing 737-600",
+      "radar_symbol": "airliner_standard"
+    },
+    "B737": {
+      "display_name": "B737-700",
+      "iata_type": "73W",
+      "livery_name": "B737-700W",
+      "model": "Boeing 737-700 Winglets",
+      "radar_symbol": "airliner_standard"
+    },
+    "B738": {
+      "display_name": "B737-800",
+      "iata_type": "738",
+      "livery_name": "B737-800",
+      "model": "Boeing 737-800",
+      "radar_symbol": "airliner_standard"
+    },
+    "B739": {
+      "display_name": "B737-900",
+      "iata_type": "73J",
+      "livery_name": "B737-900W",
+      "model": "Boeing 737-900 Winglets",
+      "radar_symbol": "airliner_standard"
+    },
+    "B741": {
+      "display_name": "B747-100F",
+      "iata_type": "74T",
+      "livery_name": "B747-100F",
+      "model": "Boeing 747-100 Freighter",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B742": {
+      "display_name": "B747-200M",
+      "iata_type": "74C",
+      "livery_name": "B747-200M",
+      "model": "Boeing 747-200M",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B743": {
+      "display_name": "B747-300M",
+      "iata_type": "74D",
+      "livery_name": "B747-300M",
+      "model": "Boeing 747-300M",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B744": {
+      "display_name": "B747-400M",
+      "iata_type": "74E",
+      "livery_name": "B747-400M",
+      "model": "Boeing 747-400M",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B748": {
+      "display_name": "B747-8I",
+      "iata_type": "74H",
+      "livery_name": "B747-8I",
+      "model": "Boeing 747-8I",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B74R": {
+      "display_name": "B747SR F",
+      "iata_type": "74V",
+      "livery_name": "B747SR F",
+      "model": "Boeing 747SR Freighter",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B74S": {
+      "display_name": "B747SP",
+      "iata_type": "74L",
+      "livery_name": "B747SP",
+      "model": "Boeing 747SP",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B752": {
+      "display_name": "B757F",
+      "iata_type": "75F",
+      "livery_name": "B757F",
+      "model": "Boeing 757F",
+      "radar_symbol": "airliner_standard"
+    },
+    "B753": {
+      "display_name": "B757-300",
+      "iata_type": "753",
+      "livery_name": "B757-300",
+      "model": "Boeing 757-300",
+      "radar_symbol": "airliner_standard"
+    },
+    "B762": {
+      "display_name": "B767-200F",
+      "iata_type": "76X",
+      "livery_name": "B767-200F",
+      "model": "Boeing 767-200 Freighter / Boeing 767-200ER",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B763": {
+      "display_name": "B767-300F",
+      "iata_type": "76Y",
+      "livery_name": "B767-300F",
+      "model": "Boeing 767-300 Freighter",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B764": {
+      "display_name": "B767-400ER",
+      "iata_type": "764",
+      "livery_name": "B767-400",
+      "model": "Boeing 767-400ER",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B772": {
+      "display_name": "B777-200",
+      "iata_type": "772",
+      "livery_name": "B777-200",
+      "model": "Boeing 777-200 / Boeing 777-200ER",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B773": {
+      "display_name": "B777-300",
+      "iata_type": "773",
+      "livery_name": "B777-300",
+      "model": "Boeing 777-300",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B778": {
+      "display_name": "B777-8",
+      "iata_type": "778",
+      "livery_name": "B777-8",
+      "model": "Boeing 777-8",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B779": {
+      "display_name": "B777-9",
+      "iata_type": "779",
+      "livery_name": "B777-9",
+      "model": "Boeing 777-9",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B77L": {
+      "display_name": "B777-200LR",
+      "iata_type": "77L",
+      "livery_name": "B777-200",
+      "model": "Boeing 777-200LR",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B77W": {
+      "display_name": "B777-300ER",
+      "iata_type": "77W",
+      "livery_name": "B777-300",
+      "model": "Boeing 777-300ER",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B788": {
+      "display_name": "B787-8",
+      "iata_type": "788",
+      "livery_name": "B787",
+      "model": "Boeing 787-8",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B789": {
+      "display_name": "B787-9",
+      "iata_type": "789",
+      "livery_name": "B787",
+      "model": "Boeing 787-9",
+      "radar_symbol": "airliner_heavy"
+    },
+    "B78X": {
+      "display_name": "B787-10",
+      "iata_type": "781",
+      "livery_name": "B787",
+      "model": "Boeing 787-10",
+      "radar_symbol": "airliner_heavy"
+    },
+    "BA11": {
+      "display_name": "OneEleven",
+      "iata_type": "B11",
+      "livery_name": "OneEleven",
+      "model": "British Aerospace (BAC) One Eleven",
+      "radar_symbol": "airliner_standard"
+    },
+    "BALL": {
+      "display_name": "Hot Air Balloon",
+      "iata_type": "",
+      "livery_name": "BALL",
+      "model": "Hot Air Balloon",
+      "radar_symbol": "balloon"
+    },
+    "BCS1": {
+      "display_name": "A220-100",
+      "iata_type": "221",
+      "livery_name": "A220-100",
+      "model": "Bombardier CSeries CS100 / Airbus A220-100",
+      "radar_symbol": "airliner_standard"
+    },
+    "BCS3": {
+      "display_name": "A220-300",
+      "iata_type": "223",
+      "livery_name": "A220-300",
+      "model": "Bombardier CSeries CS300 / Airbus A220-300",
+      "radar_symbol": "airliner_standard"
+    },
+    "BE20": {
+      "display_name": "King Air 200",
+      "iata_type": "B20",
+      "livery_name": "KingAir200",
+      "model": "Beechcraft (Super) King Air 200",
+      "radar_symbol": "small_aircraft"
+    },
+    "BE40": {
+      "display_name": "Hawker 400",
+      "iata_type": "BE4",
+      "livery_name": "Hawker400",
+      "model": "Hawker 400",
+      "radar_symbol": "business_jet"
+    },
+    "BE99": {
+      "display_name": "Model 99",
+      "iata_type": "B99",
+      "livery_name": "Model99",
+      "model": "Beechcraft Model 99",
+      "radar_symbol": "airliner_standard"
+    },
+    "BELF": {
+      "display_name": "Shorts SC-5",
+      "iata_type": "SHB",
+      "livery_name": "ShortsSC-5",
+      "model": "Shorts SC-5 Belfast",
+      "radar_symbol": "airliner_standard"
+    },
+    "BER2": {
+      "display_name": "Be-200",
+      "iata_type": "â€”N/A",
+      "livery_name": "Be-200",
+      "model": "Beriev Be-200 Altair",
+      "radar_symbol": "airliner_standard"
+    },
+    "BLCF": {
+      "display_name": "B747 LCF",
+      "iata_type": "74B",
+      "livery_name": "B747 LCF",
+      "model": "Boeing 747-400 LCF Dreamlifter",
+      "radar_symbol": "airliner_heavy"
+    },
+    "C130": {
+      "display_name": "Hercules",
+      "iata_type": "LOH",
+      "livery_name": "Hercules",
+      "model": "Lockheed L-182 / 282 / 382 (L-100) Hercules",
+      "radar_symbol": "military"
+    },
+    "C152": {
+      "display_name": "Cessna 152",
+      "iata_type": "",
+      "livery_name": "C152",
+      "model": "Cessna 152",
+      "radar_symbol": "small_aircraft"
+    },
+    "C17": {
+      "display_name": "C-17",
+      "iata_type": "C17",
+      "livery_name": "C-17",
+      "model": "Boeing C-17 Globemaster III",
+      "radar_symbol": "military"
+    },
+    "C185": {
+      "display_name": "Cessna 185",
+      "iata_type": "",
+      "livery_name": "Cessna185",
+      "model": "Cessna 185",
+      "radar_symbol": "small_aircraft"
+    },
+    "C208": {
+      "display_name": "Cessna 208",
+      "iata_type": "C08",
+      "livery_name": "Cessna208",
+      "model": "Cessna 208 Caravan",
+      "radar_symbol": "small_aircraft"
+    },
+    "C212": {
+      "display_name": "Aviocar",
+      "iata_type": "CS2",
+      "livery_name": "Aviocar",
+      "model": "CASA / IPTN 212 Aviocar",
+      "radar_symbol": "airliner_standard"
+    },
+    "C25A": {
+      "display_name": "Citation CJ2",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna Citation CJ2",
+      "radar_symbol": "business_jet"
+    },
+    "C25B": {
+      "display_name": "Citation CJ2",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna Citation CJ3",
+      "radar_symbol": "business_jet"
+    },
+    "C25C": {
+      "display_name": "Citation CJ2",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna Citation CJ4",
+      "radar_symbol": "business_jet"
+    },
+    "C25M": {
+      "display_name": "Citation M2",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna 525 Citation M2",
+      "radar_symbol": "business_jet"
+    },
+    "C30J": {
+      "display_name": "C-130J",
+      "iata_type": "LOH",
+      "livery_name": "C-130J",
+      "model": "Lockheed Martin C-130J Hercules",
+      "radar_symbol": "military"
+    },
+    "C408": {
+      "display_name": "SkyCourier",
+      "iata_type": "CS4",
+      "livery_name": "SkyCourier",
+      "model": "Cessna 408 SkyCourier",
+      "radar_symbol": "airliner_standard"
+    },
+    "C500": {
+      "display_name": "Citation I",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna Citation I",
+      "radar_symbol": "business_jet"
+    },
+    "C510": {
+      "display_name": "Citation Mustang",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna Citation Mustang",
+      "radar_symbol": "business_jet"
+    },
+    "C525": {
+      "display_name": "CitationJet",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna CitationJet",
+      "radar_symbol": "business_jet"
+    },
+    "C550": {
+      "display_name": "Citation II",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna Citation II",
+      "radar_symbol": "business_jet"
+    },
+    "C560": {
+      "display_name": "Citation V",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna Citation V",
+      "radar_symbol": "business_jet"
+    },
+    "C56X": {
+      "display_name": "Citation Excel",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna Citation Excel",
+      "radar_symbol": "business_jet"
+    },
+    "C5M": {
+      "display_name": "Super Galaxy",
+      "iata_type": "",
+      "livery_name": "SuperGalaxy",
+      "model": "Lockheed C-5M Super Galaxy",
+      "radar_symbol": "military"
+    },
+    "C650": {
+      "display_name": "VI, VII",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna Citation III, VI, VII",
+      "radar_symbol": "business_jet"
+    },
+    "C680": {
+      "display_name": "Citation Sovereign",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna Citation Sovereign",
+      "radar_symbol": "business_jet"
+    },
+    "C68A": {
+      "display_name": "Citation Latitude",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna Citation Latitude",
+      "radar_symbol": "business_jet"
+    },
+    "C700": {
+      "display_name": "Citation Longitude",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna Citation Longitude",
+      "radar_symbol": "business_jet"
+    },
+    "C750": {
+      "display_name": "Citation X",
+      "iata_type": "CNJ",
+      "livery_name": "Citation",
+      "model": "Cessna Citation X",
+      "radar_symbol": "business_jet"
+    },
+    "C919": {
+      "display_name": "Comac C919",
+      "iata_type": "919",
+      "livery_name": "C919",
+      "model": "Comac C919",
+      "radar_symbol": "airliner_standard"
+    },
+    "CL2T": {
+      "display_name": "Bombardier 415",
+      "iata_type": "",
+      "livery_name": "Bomb415",
+      "model": "Bombardier 415",
+      "radar_symbol": "airliner_standard"
+    },
+    "CL30": {
+      "display_name": "BD-100 Challenger 300",
+      "iata_type": "CL3",
+      "livery_name": "CL300",
+      "model": "Bombardier BD-100 Challenger 300",
+      "radar_symbol": "business_jet"
+    },
+    "CL35": {
+      "display_name": "BD-100 Challenger 350",
+      "iata_type": "CL3",
+      "livery_name": "CL300",
+      "model": "Bombardier BD-100 Challenger 350",
+      "radar_symbol": "business_jet"
+    },
+    "CL60": {
+      "display_name": "Canadair Challenger 600",
+      "iata_type": "CCJ",
+      "livery_name": "CL600",
+      "model": "Canadair Challenger 600",
+      "radar_symbol": "business_jet"
+    },
+    "CLON": {
+      "display_name": "Cavalon",
+      "iata_type": "",
+      "livery_name": "Cavalon",
+      "model": "Cavalon",
+      "radar_symbol": "helicopter"
+    },
+    "CN35": {
+      "display_name": "IPTN CN-235",
+      "iata_type": "CS5",
+      "livery_name": "CN-235",
+      "model": "CASA/IPTN CN-235",
+      "radar_symbol": "airliner_standard"
+    },
+    "CRJ1": {
+      "display_name": "Regional Jet 100",
+      "iata_type": "CR1",
+      "livery_name": "CRJ100",
+      "model": "Canadair Regional Jet 100",
+      "radar_symbol": "airliner_standard"
+    },
+    "CRJ2": {
+      "display_name": "Regional Jet 200",
+      "iata_type": "CR2",
+      "livery_name": "CRJ200",
+      "model": "Canadair Regional Jet 200",
+      "radar_symbol": "airliner_standard"
+    },
+    "CRJ7": {
+      "display_name": "CRJ700",
+      "iata_type": "CR7",
+      "livery_name": "CRJ700",
+      "model": "Canadair Regional Jet 700",
+      "radar_symbol": "airliner_standard"
+    },
+    "CRJ9": {
+      "display_name": "Regional Jet 900",
+      "iata_type": "CR9",
+      "livery_name": "CRJ900",
+      "model": "Canadair Regional Jet 900",
+      "radar_symbol": "airliner_standard"
+    },
+    "CRJX": {
+      "display_name": "Regional Jet 1000",
+      "iata_type": "CRK",
+      "livery_name": "CRJ1000",
+      "model": "Canadair Regional Jet 1000",
+      "radar_symbol": "airliner_standard"
+    },
+    "CVLT": {
+      "display_name": "Convair CV-640",
+      "iata_type": "CV5",
+      "livery_name": "CV-640",
+      "model": "Convair CV-580, Convair CV-600, Convair CV-640",
+      "radar_symbol": "airliner_standard"
+    },
+    "D228": {
+      "display_name": "Dornier 228",
+      "iata_type": "D28",
+      "livery_name": "Dornier228",
+      "model": "Dornier 228",
+      "radar_symbol": "airliner_standard"
+    },
+    "D328": {
+      "display_name": "Dornier Do.328",
+      "iata_type": "D38",
+      "livery_name": "Dorner328",
+      "model": "Fairchild Dornier Do.328",
+      "radar_symbol": "airliner_standard"
+    },
+    "DC10": {
+      "display_name": "DC-10-30 Combi",
+      "iata_type": "D1M",
+      "livery_name": "DC10-30C",
+      "model": "Douglas DC-10-30 Combi",
+      "radar_symbol": "airliner_heavy"
+    },
+    "DC85": {
+      "display_name": "Douglas DC-8-50",
+      "iata_type": "D8T",
+      "livery_name": "DC-8-50",
+      "model": "Douglas DC-8-50",
+      "radar_symbol": "airliner_heavy"
+    },
+    "DC86": {
+      "display_name": "Douglas DC-8-62",
+      "iata_type": "D8L",
+      "livery_name": "DC-8-62",
+      "model": "Douglas DC-8-62",
+      "radar_symbol": "airliner_heavy"
+    },
+    "DC87": {
+      "display_name": "Douglas DC-8-72",
+      "iata_type": "D8Q",
+      "livery_name": "DC-8-72",
+      "model": "Douglas DC-8-72",
+      "radar_symbol": "airliner_heavy"
+    },
+    "DC91": {
+      "display_name": "Douglas DC-9-10",
+      "iata_type": "D91",
+      "livery_name": "DC-9-10",
+      "model": "Douglas DC-9-10",
+      "radar_symbol": "airliner_standard"
+    },
+    "DC92": {
+      "display_name": "Douglas DC-9-20",
+      "iata_type": "D92",
+      "livery_name": "DC-9-20",
+      "model": "Douglas DC-9-20",
+      "radar_symbol": "airliner_standard"
+    },
+    "DC93": {
+      "display_name": "Douglas DC-9-30",
+      "iata_type": "D93",
+      "livery_name": "DC-9-30",
+      "model": "Douglas DC-9-30",
+      "radar_symbol": "airliner_standard"
+    },
+    "DC94": {
+      "display_name": "Douglas DC-9-40",
+      "iata_type": "D94",
+      "livery_name": "DC-9-40",
+      "model": "Douglas DC-9-40",
+      "radar_symbol": "airliner_standard"
+    },
+    "DC95": {
+      "display_name": "Douglas DC-9-50",
+      "iata_type": "D95",
+      "livery_name": "DC-9-50",
+      "model": "Douglas DC-9-50",
+      "radar_symbol": "airliner_standard"
+    },
+    "DH8A": {
+      "display_name": "DHC-8-100",
+      "iata_type": "DH1",
+      "livery_name": "DHC-8-100",
+      "model": "De Havilland Canada DHC-8-100 Dash 8 / 8Q",
+      "radar_symbol": "airliner_standard"
+    },
+    "DH8B": {
+      "display_name": "DHC-8-200",
+      "iata_type": "DH2",
+      "livery_name": "DHC-8-200",
+      "model": "De Havilland Canada DHC-8-200 Dash 8 / 8Q",
+      "radar_symbol": "airliner_standard"
+    },
+    "DH8C": {
+      "display_name": "DHC-8-300",
+      "iata_type": "DH3",
+      "livery_name": "DHC-8-300",
+      "model": "De Havilland Canada DHC-8-300 Dash 8 / 8Q",
+      "radar_symbol": "airliner_standard"
+    },
+    "DH8D": {
+      "display_name": "DHC-8-400",
+      "iata_type": "DH4",
+      "livery_name": "DHC-8-400",
+      "model": "De Havilland Canada DHC-8-400 Dash 8Q",
+      "radar_symbol": "airliner_standard"
+    },
+    "DHC5": {
+      "display_name": "Buffalo",
+      "iata_type": "DHC",
+      "livery_name": "Buffalo",
+      "model": "De Havilland Canada DHC-5 Buffalo",
+      "radar_symbol": "military"
+    },
+    "DHC6": {
+      "display_name": "Twin Otter",
+      "iata_type": "DHT",
+      "livery_name": "TwinOtter",
+      "model": "De Havilland Canada DHC-6 Twin Otter",
+      "radar_symbol": "airliner_standard"
+    },
+    "DHC7": {
+      "display_name": "Dash 7",
+      "iata_type": "DH7",
+      "livery_name": "Dash7",
+      "model": "De Havilland Canada DHC-7 Dash 7",
+      "radar_symbol": "airliner_standard"
+    },
+    "E110": {
+      "display_name": "EMB 110",
+      "iata_type": "EMB",
+      "livery_name": "EMB110",
+      "model": "Embraer EMB 110 Bandeirante",
+      "radar_symbol": "airliner_standard"
+    },
+    "E120": {
+      "display_name": "EMB 120",
+      "iata_type": "EM2",
+      "livery_name": "EMB120",
+      "model": "Embraer EMB 120 Brasilia",
+      "radar_symbol": "airliner_standard"
+    },
+    "E135": {
+      "display_name": "ERJ140",
+      "iata_type": "ERD",
+      "livery_name": "ERJ140",
+      "model": "Embraer RJ140",
+      "radar_symbol": "airliner_standard"
+    },
+    "E145": {
+      "display_name": "Airbus Helicopters EC145",
+      "iata_type": "ER4",
+      "livery_name": "EC145",
+      "model": "Airbus Helicopters EC145",
+      "radar_symbol": "airliner_standard"
+    },
+    "E170": {
+      "display_name": "E170",
+      "iata_type": "E70",
+      "livery_name": "E170",
+      "model": "Embraer 170",
+      "radar_symbol": "airliner_standard"
+    },
+    "E190": {
+      "display_name": "E190",
+      "iata_type": "E90",
+      "livery_name": "E190",
+      "model": "Embraer 190 / Lineage 1000",
+      "radar_symbol": "airliner_standard"
+    },
+    "E195": {
+      "display_name": "E195",
+      "iata_type": "E95",
+      "livery_name": "E195",
+      "model": "Embraer 195",
+      "radar_symbol": "airliner_standard"
+    },
+    "E290": {
+      "display_name": "E190-E2",
+      "iata_type": "290",
+      "livery_name": "E190-E2",
+      "model": "Embraer E190-E2",
+      "radar_symbol": "airliner_standard"
+    },
+    "E295": {
+      "display_name": "E195-E2",
+      "iata_type": "295",
+      "livery_name": "E195-E2",
+      "model": "Embraer E195-E2",
+      "radar_symbol": "airliner_standard"
+    },
+    "E35L": {
+      "display_name": "Legacy 600 / Legacy 650",
+      "iata_type": "ER3",
+      "livery_name": "Legacy600",
+      "model": "Embraer Legacy 600 / Legacy 650",
+      "radar_symbol": "business_jet"
+    },
+    "E50P": {
+      "display_name": "Embraer Phenom 100",
+      "iata_type": "EP1",
+      "livery_name": "Phenom100",
+      "model": "Embraer Phenom 100",
+      "radar_symbol": "business_jet"
+    },
+    "E545": {
+      "display_name": "Legacy 450 / Praetor 500",
+      "iata_type": "E54",
+      "livery_name": "Legacy450",
+      "model": "Embraer Legacy 450 / Praetor 500",
+      "radar_symbol": "business_jet"
+    },
+    "E550": {
+      "display_name": "Legacy 500 / Praetor 600",
+      "iata_type": "E55",
+      "livery_name": "Legacy500",
+      "model": "Embraer Legacy 500 / Praetor 600",
+      "radar_symbol": "business_jet"
+    },
+    "E55P": {
+      "display_name": "Embraer Phenom 300",
+      "iata_type": "EP3",
+      "livery_name": "Phenom300",
+      "model": "Embraer Phenom 300",
+      "radar_symbol": "business_jet"
+    },
+    "E75L": {
+      "display_name": "E175",
+      "iata_type": "E7W",
+      "livery_name": "E175",
+      "model": "Embraer 175 (long wing)",
+      "radar_symbol": "airliner_standard"
+    },
+    "E75S": {
+      "display_name": "E175",
+      "iata_type": "E75",
+      "livery_name": "E175",
+      "model": "Embraer 175 (short wing)",
+      "radar_symbol": "airliner_standard"
+    },
+    "EA50": {
+      "display_name": "Eclipse 500",
+      "iata_type": "EA5",
+      "livery_name": "Eclipse500",
+      "model": "Eclipse 500",
+      "radar_symbol": "business_jet"
+    },
+    "EC35": {
+      "display_name": "Airbus Helicopters EC135",
+      "iata_type": "EC3",
+      "livery_name": "EC135",
+      "model": "Airbus Helicopters EC135",
+      "radar_symbol": "helicopter"
+    },
+    "EC45": {
+      "display_name": "Airbus H145",
+      "iata_type": "EC4",
+      "livery_name": "EC45",
+      "model": "Airbus H145",
+      "radar_symbol": "helicopter"
+    },
+    "F100": {
+      "display_name": "Fokker 100",
+      "iata_type": "100",
+      "livery_name": "Fokker100",
+      "model": "Fokker 100",
+      "radar_symbol": "airliner_standard"
+    },
+    "F27": {
+      "display_name": "F27 Friendship",
+      "iata_type": "F27",
+      "livery_name": "F27",
+      "model": "Fokker F27 Friendship",
+      "radar_symbol": "airliner_standard"
+    },
+    "F28": {
+      "display_name": "F28 Fellowship",
+      "iata_type": "F21",
+      "livery_name": "F28",
+      "model": "Fokker F28 Fellowship",
+      "radar_symbol": "airliner_standard"
+    },
+    "F2TH": {
+      "display_name": "Falcon 2000",
+      "iata_type": "D20",
+      "livery_name": "Falcon2000",
+      "model": "Dassault Falcon 2000",
+      "radar_symbol": "business_jet"
+    },
+    "F406": {
+      "display_name": "Caravan II",
+      "iata_type": "CNT",
+      "livery_name": "CaravanII",
+      "model": "Reims-Cessna F406 Caravan II",
+      "radar_symbol": "small_aircraft"
+    },
+    "F50": {
+      "display_name": "Fokker 50",
+      "iata_type": "F50",
+      "livery_name": "Fokker50",
+      "model": "Fokker 50",
+      "radar_symbol": "airliner_standard"
+    },
+    "F70": {
+      "display_name": "Fokker 70",
+      "iata_type": "F70",
+      "livery_name": "Fokker70",
+      "model": "Fokker 70",
+      "radar_symbol": "airliner_standard"
+    },
+    "F900": {
+      "display_name": "Dassault Falcon 900",
+      "iata_type": "DF9",
+      "livery_name": "Falcon900",
+      "model": "Dassault Falcon 900",
+      "radar_symbol": "business_jet"
+    },
+    "FA50": {
+      "display_name": "Dassault Falcon 50",
+      "iata_type": "DF3",
+      "livery_name": "Falcon50",
+      "model": "Dassault Falcon 50",
+      "radar_symbol": "business_jet"
+    },
+    "FA6X": {
+      "display_name": "Falcon 6X",
+      "iata_type": "DF6",
+      "livery_name": "Falcon6X",
+      "model": "Dassault Falcon 6X",
+      "radar_symbol": "business_jet"
+    },
+    "FA7X": {
+      "display_name": "Falcon 7X",
+      "iata_type": "DF7",
+      "livery_name": "Falcon7X",
+      "model": "Dassault Falcon 7X",
+      "radar_symbol": "business_jet"
+    },
+    "G159": {
+      "display_name": "Gulfstream I",
+      "iata_type": "GRS",
+      "livery_name": "Gulf_I",
+      "model": "Gulfstream Aerospace G-159 Gulfstream I",
+      "radar_symbol": "small_aircraft"
+    },
+    "G280": {
+      "display_name": "Gulfstream G280",
+      "iata_type": "GR3",
+      "livery_name": "Gulf_G280",
+      "model": "Gulfstream G280",
+      "radar_symbol": "business_jet"
+    },
+    "G73T": {
+      "display_name": "G-73",
+      "iata_type": "GRM",
+      "livery_name": "G-73",
+      "model": "Grumman G-73 Turbo Mallard",
+      "radar_symbol": "small_aircraft"
+    },
+    "GA5C": {
+      "display_name": "Gulfstream G500",
+      "iata_type": "GA5",
+      "livery_name": "Gulf_G500",
+      "model": "Gulfstream GVII-500",
+      "radar_symbol": "business_jet"
+    },
+    "GA7C": {
+      "display_name": "Gulfstream G700",
+      "iata_type": "GL7",
+      "livery_name": "Gulf_G700",
+      "model": "Gulfstream G700",
+      "radar_symbol": "business_jet"
+    },
+    "GALX": {
+      "display_name": "Gulfstream G200",
+      "iata_type": "GR2",
+      "livery_name": "Gulf_G200",
+      "model": "Gulfstream G200",
+      "radar_symbol": "business_jet"
+    },
+    "GL5T": {
+      "display_name": "Global 5000",
+      "iata_type": "CCX",
+      "livery_name": "Global 5000",
+      "model": "Bombardier Global 5000",
+      "radar_symbol": "business_jet"
+    },
+    "GLEX": {
+      "display_name": "Raytheon Sentinel",
+      "iata_type": "CCX",
+      "livery_name": "Sentinel",
+      "model": "Bombardier Global Express / Raytheon Sentinel",
+      "radar_symbol": "business_jet"
+    },
+    "GLF4": {
+      "display_name": "Gulfstream IV",
+      "iata_type": "GJ4",
+      "livery_name": "Gulf_IV",
+      "model": "Gulfstream IV",
+      "radar_symbol": "business_jet"
+    },
+    "GLF5": {
+      "display_name": "Gulfstream V",
+      "iata_type": "GJ5",
+      "livery_name": "Gulf_V",
+      "model": "Gulfstream V",
+      "radar_symbol": "business_jet"
+    },
+    "GLF6": {
+      "display_name": "Gulfstream G650",
+      "iata_type": "GJ6",
+      "livery_name": "Gulf_G650",
+      "model": "Gulfstream G650",
+      "radar_symbol": "business_jet"
+    },
+    "H25B": {
+      "display_name": "Hawker",
+      "iata_type": "H25",
+      "livery_name": "Hawker",
+      "model": "British Aerospace 125 series / Hawker/Raytheon 700/800/800XP/850/900",
+      "radar_symbol": "business_jet"
+    },
+    "H25C": {
+      "display_name": "Hawker 1000",
+      "iata_type": "H25",
+      "livery_name": "Hawker1000",
+      "model": "British Aerospace 125-1000 series / Hawker/Raytheon 1000",
+      "radar_symbol": "business_jet"
+    },
+    "H500": {
+      "display_name": "MD 500",
+      "iata_type": "",
+      "livery_name": "MD500",
+      "model": "MD Helicopters MD 500",
+      "radar_symbol": "helicopter"
+    },
+    "HDJT": {
+      "display_name": "Honda HA-420",
+      "iata_type": "HHJ",
+      "livery_name": "HA-420",
+      "model": "Honda HA-420",
+      "radar_symbol": "business_jet"
+    },
+    "I114": {
+      "display_name": "Il-114",
+      "iata_type": "I14",
+      "livery_name": "Il-114",
+      "model": "Ilyushin Il-114",
+      "radar_symbol": "airliner_standard"
+    },
+    "IL18": {
+      "display_name": "Il-18",
+      "iata_type": "IL8",
+      "livery_name": "Il-18",
+      "model": "Ilyushin Il-18",
+      "radar_symbol": "airliner_standard"
+    },
+    "IL62": {
+      "display_name": "Il-62",
+      "iata_type": "IL6",
+      "livery_name": "Il-62",
+      "model": "Ilyushin Il-62",
+      "radar_symbol": "airliner_heavy"
+    },
+    "IL76": {
+      "display_name": "Il-76",
+      "iata_type": "IL7",
+      "livery_name": "Il-76",
+      "model": "Ilyushin Il-76",
+      "radar_symbol": "airliner_heavy"
+    },
+    "IL86": {
+      "display_name": "Il-86",
+      "iata_type": "ILW",
+      "livery_name": "Il-86",
+      "model": "Ilyushin Il-86",
+      "radar_symbol": "airliner_heavy"
+    },
+    "IL96": {
+      "display_name": "Il-96",
+      "iata_type": "I93",
+      "livery_name": "Il-96",
+      "model": "Ilyushin Il-96",
+      "radar_symbol": "airliner_heavy"
+    },
+    "IR23": {
+      "display_name": "IAR-823",
+      "iata_type": "",
+      "livery_name": "IAR823",
+      "model": "Romanian IAR-823",
+      "radar_symbol": "small_aircraft"
+    },
+    "J328": {
+      "display_name": "Dornier 328JET",
+      "iata_type": "FRJ",
+      "livery_name": "Dornier328Jet",
+      "model": "Fairchild Dornier 328JET",
+      "radar_symbol": "airliner_standard"
+    },
+    "JS31": {
+      "display_name": "Jetstream 31",
+      "iata_type": "J31",
+      "livery_name": "Jetstream31",
+      "model": "British Aerospace Jetstream 31",
+      "radar_symbol": "airliner_standard"
+    },
+    "JS32": {
+      "display_name": "Jetstream 32",
+      "iata_type": "J32",
+      "livery_name": "Jetstream32",
+      "model": "British Aerospace Jetstream 32",
+      "radar_symbol": "airliner_standard"
+    },
+    "JS41": {
+      "display_name": "Jetstream 41",
+      "iata_type": "J41",
+      "livery_name": "Jetstream41",
+      "model": "British Aerospace Jetstream 41",
+      "radar_symbol": "airliner_standard"
+    },
+    "K100": {
+      "display_name": "Kodiak 100",
+      "iata_type": "",
+      "livery_name": "Kodiak100",
+      "model": "Daher Kodiak 100",
+      "radar_symbol": "small_aircraft"
+    },
+    "K35R": {
+      "display_name": "KC-135",
+      "iata_type": "K35",
+      "livery_name": "KC-135",
+      "model": "Boeing KC-135 Stratotanker",
+      "radar_symbol": "military"
+    },
+    "L101": {
+      "display_name": "L-1011",
+      "iata_type": "L10",
+      "livery_name": "L-1011",
+      "model": "Lockheed L-1011 Tristar",
+      "radar_symbol": "airliner_heavy"
+    },
+    "L188": {
+      "display_name": "L-188 Electra",
+      "iata_type": "LOE",
+      "livery_name": "L-188",
+      "model": "Lockheed L-188 Electra",
+      "radar_symbol": "airliner_standard"
+    },
+    "L410": {
+      "display_name": "Let 410 Turbolet",
+      "iata_type": "L4T",
+      "livery_name": "Let410",
+      "model": "Let 410 Turbolet",
+      "radar_symbol": "airliner_standard"
+    },
+    "LJ35": {
+      "display_name": "C-21A",
+      "iata_type": "LRJ",
+      "livery_name": "C-21A",
+      "model": "Learjet 35 / 36 / C-21A",
+      "radar_symbol": "business_jet"
+    },
+    "LJ60": {
+      "display_name": "Learjet 60",
+      "iata_type": "LRJ",
+      "livery_name": "Learjet60",
+      "model": "Learjet 60",
+      "radar_symbol": "business_jet"
+    },
+    "M20P": {
+      "display_name": "MooneyM-20",
+      "iata_type": "",
+      "livery_name": "M-20",
+      "model": "Mooney M-20",
+      "radar_symbol": "small_aircraft"
+    },
+    "MD11": {
+      "display_name": "MD-11F",
+      "iata_type": "M1F",
+      "livery_name": "MD-11",
+      "model": "McDonnell Douglas MD-11F",
+      "radar_symbol": "airliner_heavy"
+    },
+    "MD81": {
+      "display_name": "Douglas MD-81",
+      "iata_type": "M81",
+      "livery_name": "MD-80",
+      "model": "McDonnell Douglas MD-81",
+      "radar_symbol": "airliner_standard"
+    },
+    "MD82": {
+      "display_name": "Douglas MD-82",
+      "iata_type": "M82",
+      "livery_name": "MD-80",
+      "model": "McDonnell Douglas MD-82",
+      "radar_symbol": "airliner_standard"
+    },
+    "MD83": {
+      "display_name": "Douglas MD-83",
+      "iata_type": "M83",
+      "livery_name": "MD-80",
+      "model": "McDonnell Douglas MD-83",
+      "radar_symbol": "airliner_standard"
+    },
+    "MD87": {
+      "display_name": "Douglas MD-87",
+      "iata_type": "M87",
+      "livery_name": "MD-87",
+      "model": "McDonnell Douglas MD-87",
+      "radar_symbol": "airliner_standard"
+    },
+    "MD88": {
+      "display_name": "Douglas MD-88",
+      "iata_type": "M88",
+      "livery_name": "MD-87",
+      "model": "McDonnell Douglas MD-88",
+      "radar_symbol": "airliner_standard"
+    },
+    "MD90": {
+      "display_name": "Douglas MD-90",
+      "iata_type": "M90",
+      "livery_name": "MD-87",
+      "model": "McDonnell Douglas MD-90",
+      "radar_symbol": "airliner_standard"
+    },
+    "MU2": {
+      "display_name": "Mu-2",
+      "iata_type": "MU2",
+      "livery_name": "Mu-2",
+      "model": "Mitsubishi Mu-2",
+      "radar_symbol": "small_aircraft"
+    },
+    "N262": {
+      "display_name": "Aerosp. 262",
+      "iata_type": "ND2",
+      "livery_name": "Aero262",
+      "model": "Aerospatiale (Nord) 262",
+      "radar_symbol": "airliner_standard"
+    },
+    "NOMA": {
+      "display_name": "GAF Nomad",
+      "iata_type": "CD2",
+      "livery_name": "Nomad",
+      "model": "Government Aircraft Factories N22B / N24A Nomad",
+      "radar_symbol": "airliner_standard"
+    },
+    "P180": {
+      "display_name": "P.180 Avanti",
+      "iata_type": "P18",
+      "livery_name": "P180",
+      "model": "Piaggio P.180 Avanti",
+      "radar_symbol": "small_aircraft"
+    },
+    "P28A": {
+      "display_name": "Piper PA-28",
+      "iata_type": "",
+      "livery_name": "PA-28",
+      "model": "Piper PA-28R",
+      "radar_symbol": "small_aircraft"
+    },
+    "P28R": {
+      "display_name": "PA-28R",
+      "iata_type": "",
+      "livery_name": "PA-28R",
+      "model": "Piper PA-28R",
+      "radar_symbol": "small_aircraft"
+    },
+    "P8": {
+      "display_name": "P-8 Poseidon",
+      "iata_type": "",
+      "livery_name": "P-8",
+      "model": "Boeing P-8 Poseidon",
+      "radar_symbol": "military"
+    },
+    "PA12": {
+      "display_name": "Piper PA-12",
+      "iata_type": "",
+      "livery_name": "PA-12",
+      "model": "Piper PA-12",
+      "radar_symbol": "small_aircraft"
+    },
+    "PA18": {
+      "display_name": "Piper PA-18",
+      "iata_type": "",
+      "livery_name": "PA-18",
+      "model": "Piper PA-18",
+      "radar_symbol": "small_aircraft"
+    },
+    "PAY2": {
+      "display_name": "Piper Cheyenne 2",
+      "iata_type": "PY2",
+      "livery_name": "Cheyenne",
+      "model": "Piper Cheyenne 2",
+      "radar_symbol": "small_aircraft"
+    },
+    "PC12": {
+      "display_name": "PC-12",
+      "iata_type": "PL2",
+      "livery_name": "PC-12",
+      "model": "Pilatus PC-12",
+      "radar_symbol": "small_aircraft"
+    },
+    "PC24": {
+      "display_name": "PC-24",
+      "iata_type": "PL4",
+      "livery_name": "PC-24",
+      "model": "Pilatus PC-24",
+      "radar_symbol": "business_jet"
+    },
+    "R22": {
+      "display_name": "Robinson R22",
+      "iata_type": "",
+      "livery_name": "R22",
+      "model": "Robinson R22",
+      "radar_symbol": "helicopter"
+    },
+    "R44": {
+      "display_name": "Robinson R44",
+      "iata_type": "",
+      "livery_name": "R44",
+      "model": "Robinson R44",
+      "radar_symbol": "helicopter"
+    },
+    "R66": {
+      "display_name": "Robinson R66",
+      "iata_type": "",
+      "livery_name": "RA66",
+      "model": "Robinson R66",
+      "radar_symbol": "helicopter"
+    },
+    "RJ1H": {
+      "display_name": "Avro RJ100",
+      "iata_type": "AR1",
+      "livery_name": "RJ100",
+      "model": "Avro RJ100",
+      "radar_symbol": "airliner_standard"
+    },
+    "RJ70": {
+      "display_name": "Avro RJ70",
+      "iata_type": "AR7",
+      "livery_name": "RJ70",
+      "model": "Avro RJ70",
+      "radar_symbol": "airliner_standard"
+    },
+    "RJ85": {
+      "display_name": "Avro RJ85",
+      "iata_type": "AR8",
+      "livery_name": "RJ85",
+      "model": "Avro RJ85",
+      "radar_symbol": "airliner_standard"
+    },
+    "S22T": {
+      "display_name": "SR22T",
+      "iata_type": "",
+      "livery_name": "SR22T",
+      "model": "Cirrus SR22T",
+      "radar_symbol": "small_aircraft"
+    },
+    "S601": {
+      "display_name": "SN.601 Corvette",
+      "iata_type": "NDC",
+      "livery_name": "Corvette",
+      "model": "Aerospatiale SN.601 Corvette",
+      "radar_symbol": "business_jet"
+    },
+    "SB20": {
+      "display_name": "Saab 2000",
+      "iata_type": "S20",
+      "livery_name": "Saab2000",
+      "model": "Saab 2000",
+      "radar_symbol": "airliner_standard"
+    },
+    "SC7": {
+      "display_name": "SC-7 Skyvan",
+      "iata_type": "SHS",
+      "livery_name": "Skyvan",
+      "model": "Shorts SC-7 Skyvan",
+      "radar_symbol": "airliner_standard"
+    },
+    "SF34": {
+      "display_name": "Saab 340",
+      "iata_type": "SF3",
+      "livery_name": "S340",
+      "model": "Saab SF340A/B",
+      "radar_symbol": "airliner_standard"
+    },
+    "SH33": {
+      "display_name": "Shorts SD.330",
+      "iata_type": "SH3",
+      "livery_name": "Shorts330",
+      "model": "Shorts SD.330",
+      "radar_symbol": "airliner_standard"
+    },
+    "SH36": {
+      "display_name": "Shorts SD.360",
+      "iata_type": "SH6",
+      "livery_name": "Shorts360",
+      "model": "Shorts SD.360",
+      "radar_symbol": "airliner_standard"
+    },
+    "SLG4": {
+      "display_name": "Sling 4",
+      "iata_type": "",
+      "livery_name": "Sling4",
+      "model": "Sling 4",
+      "radar_symbol": "small_aircraft"
+    },
+    "SR20": {
+      "display_name": "SR20",
+      "iata_type": "",
+      "livery_name": "SR20",
+      "model": "Cirrus SR20",
+      "radar_symbol": "small_aircraft"
+    },
+    "SR22": {
+      "display_name": "SR22",
+      "iata_type": "",
+      "livery_name": "SR22",
+      "model": "Cirrus SR22",
+      "radar_symbol": "small_aircraft"
+    },
+    "SU95": {
+      "display_name": "Sukhoi Superjet 100-95",
+      "iata_type": "SU9",
+      "livery_name": "Superjet100",
+      "model": "Sukhoi Superjet 100-95",
+      "radar_symbol": "airliner_standard"
+    },
+    "SW4": {
+      "display_name": "Swearingen Metroliner",
+      "iata_type": "SW4",
+      "livery_name": "Metroliner",
+      "model": "Fairchild Swearingen Metroliner",
+      "radar_symbol": "airliner_standard"
+    },
+    "T134": {
+      "display_name": "Tupolev Tu-134",
+      "iata_type": "TU3",
+      "livery_name": "Tu-134",
+      "model": "Tupolev Tu-134",
+      "radar_symbol": "airliner_standard"
+    },
+    "T154": {
+      "display_name": "Tupolev Tu-154",
+      "iata_type": "TU5",
+      "livery_name": "Tu-154",
+      "model": "Tupolev Tu-154",
+      "radar_symbol": "airliner_standard"
+    },
+    "T204": {
+      "display_name": "Tu-204 / Tu-214",
+      "iata_type": "T20",
+      "livery_name": "Tu-204",
+      "model": "Tupolev Tu-204 / Tu-214",
+      "radar_symbol": "airliner_standard"
+    },
+    "TOBA": {
+      "display_name": "TB-10",
+      "iata_type": "",
+      "livery_name": "TB-10",
+      "model": "TB-10 Tobago",
+      "radar_symbol": "small_aircraft"
+    },
+    "WW24": {
+      "display_name": "1124 Westwind",
+      "iata_type": "WWP",
+      "livery_name": "1124Westwind",
+      "model": "Israel Aircraft Industries 1124 Westwind",
+      "radar_symbol": "business_jet"
+    },
+    "Y12": {
+      "display_name": "Harbin Y-12",
+      "iata_type": "YN2",
+      "livery_name": "Y-12",
+      "model": "Harbin Y-12",
+      "radar_symbol": "airliner_standard"
+    },
+    "YK40": {
+      "display_name": "Yakovlev Yak-40",
+      "iata_type": "YK4",
+      "livery_name": "Yak-40",
+      "model": "Yakovlev Yak-40",
+      "radar_symbol": "airliner_standard"
+    },
+    "YK42": {
+      "display_name": "Yakovlev Yak-42",
+      "iata_type": "YK2",
+      "livery_name": "Yak-42",
+      "model": "Yakovlev Yak-42",
+      "radar_symbol": "airliner_standard"
+    },
+    "YS11": {
+      "display_name": "NAMC YS-11",
+      "iata_type": "YS1",
+      "livery_name": "YS-11",
+      "model": "NAMC YS-11",
+      "radar_symbol": "airliner_standard"
+    },
+    "B505": {
+      "aircraft_type": "Helicopter",
+      "engine_count": "1",
+      "engine_type": "Turboprop/Turboshaft",
+      "iata_type": "",
+      "livery_name": "B505",
+      "manufacturer": "Bell",
+      "model": "505 Jet Ranger X",
+      "wake_turbulence_category": "L",
+      "display_name": "Bell 505",
+      "radar_symbol": "helicopter"
+    },
+    "BE33": {
+      "aircraft_type": "LandPlane",
+      "engine_count": "1",
+      "engine_type": "Piston",
+      "iata_type": "",
+      "livery_name": "BE33",
+      "manufacturer": "Beech",
+      "model": "Bonanza (33)",
+      "wake_turbulence_category": "L",
+      "display_name": "Beech Bonanza (33)",
+      "radar_symbol": "small_aircraft"
+    },
+    "C27J": {
+      "aircraft_type": "LandPlane",
+      "engine_count": "2",
+      "engine_type": "Turboprop/Turboshaft",
+      "iata_type": "",
+      "livery_name": "C27J",
+      "manufacturer": "Alenia",
+      "model": "C-27J Spartan",
+      "wake_turbulence_category": "M",
+      "display_name": "Alenia C-27J Spartan",
+      "radar_symbol": "military"
+    },
+    "C82S": {
+      "aircraft_type": "LandPlane",
+      "engine_count": "1",
+      "engine_type": "Piston",
+      "iata_type": "",
+      "livery_name": "C82S",
+      "manufacturer": "Cessna",
+      "model": "T182 Turbo Skylane",
+      "wake_turbulence_category": "L",
+      "display_name": "Cessna Turbo Skylane",
+      "radar_symbol": "small_aircraft"
+    },
+    "LJ55": {
+      "aircraft_type": "LandPlane",
+      "engine_count": "2",
+      "engine_type": "Jet",
+      "iata_type": "LJ6",
+      "livery_name": "LJ55",
+      "manufacturer": "Learjet",
+      "model": "55",
+      "wake_turbulence_category": "M",
+      "display_name": "Learjet 55",
+      "radar_symbol": "business_jet"
+    },
+    "PA44": {
+      "aircraft_type": "LandPlane",
+      "engine_count": "2",
+      "engine_type": "Piston",
+      "iata_type": "",
+      "livery_name": "PA44",
+      "manufacturer": "Piper",
+      "model": "PA-44 Seminole",
+      "wake_turbulence_category": "L",
+      "display_name": "Piper PA-44 Seminole",
+      "radar_symbol": "small_aircraft"
+    },
+    "PIVE": {
+      "aircraft_type": "LandPlane",
+      "engine_count": "1",
+      "engine_type": "Electric",
+      "iata_type": "",
+      "livery_name": "PIVE",
+      "manufacturer": "Pipistrel",
+      "model": "Velis Electro",
+      "wake_turbulence_category": "L",
+      "display_name": "Pipistrel Velis Electro",
+      "radar_symbol": "small_aircraft"
+    },
+    "PRM1": {
+      "aircraft_type": "LandPlane",
+      "engine_count": "2",
+      "engine_type": "Jet",
+      "iata_type": "",
+      "livery_name": "Beech390",
+      "manufacturer": "Beechcraft",
+      "model": "390 (Premier I/IA)",
+      "wake_turbulence_category": "L",
+      "display_name": "Beechcraft 390 Premier",
+      "radar_symbol": "business_jet"
+    },
+    "SF50": {
+      "aircraft_type": "LandPlane",
+      "engine_count": "1",
+      "engine_type": "Jet",
+      "iata_type": "",
+      "livery_name": "SF50",
+      "manufacturer": "Cirrus Aircraft",
+      "model": "SF50 Vision Jet",
+      "wake_turbulence_category": "L",
+      "display_name": "Cirrus Vision Jet",
+      "radar_symbol": "business_jet"
+    },
+    "SIRA": {
+      "aircraft_type": "LandPlane",
+      "engine_count": "1",
+      "engine_type": "Piston",
+      "iata_type": "",
+      "livery_name": "Sierra",
+      "manufacturer": "Tecnam",
+      "model": "P-2002 Sierra",
+      "wake_turbulence_category": "L",
+      "display_name": "Tecnam P-2002 Sierra",
+      "radar_symbol": "small_aircraft"
+    },
+    "SW3": {
+      "aircraft_type": "LandPlane",
+      "engine_count": "2",
+      "engine_type": "Turboprop/Turboshaft",
+      "iata_type": "",
+      "livery_name": "SW3",
+      "manufacturer": "Swearingen",
+      "model": "Merlin 3",
+      "wake_turbulence_category": "L",
+      "display_name": "Seearingen Merlin 3",
+      "radar_symbol": "small_aircraft"
+    },
+    "V252": {
+      "aircraft_type": "LandPlane",
+      "engine_count": "1",
+      "engine_type": "Piston",
+      "iata_type": "",
+      "livery_name": "V252",
+      "manufacturer": "MSW Aviation",
+      "model": "Votec 252T",
+      "wake_turbulence_category": "L",
+      "display_name": "Votec 252T",
+      "radar_symbol": "small_aircraft"
+    }
+  },
+  "schema": 1
+}

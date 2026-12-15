@@ -1,0 +1,65 @@
+{
+  "A319": {
+    "length": 33.84,
+    "span": 34.1,
+    "base": "A19N.svg",
+    "reference": "https://aircraft.airbus.com/sites/g/files/jlcbta126/files/2023-12/ac_a319_1223.pdf",
+    "variant": "A319ceo with wing-tip fences",
+    "base_sha256": "1aee790a4fe0575c939f6e980b1b2a0889a3249039aaad32f0aeb810493814db",
+    "source_sha256": "2372d5958d368c5f94c4d94edf16b97dea0ace41760499375055c5103f51624c",
+    "simplified_vertices": 30,
+    "status": "user_approved_2026_10_21"
+  },
+  "E190": {
+    "length": 36.24,
+    "span": 28.72,
+    "base": "E195.svg",
+    "reference": "https://www.gov.br/anac/pt-br/assuntos/regulados/aeronaves/avaliacao-operacional/RelAvOp_ERJ170_190.pdf",
+    "base_sha256": "300d88ae1b7826f219031003dcca62694e24831131973809a4c2b3f5bb684d65",
+    "source_sha256": "3f21ed2f26c2c9aef213a04bbca8e15c92f3abc2e391b287058f2edcc086de4e",
+    "simplified_vertices": 30,
+    "status": "user_approved_2026_10_21"
+  },
+  "E290": {
+    "length": 36.24,
+    "span": 33.72,
+    "base": "E195.svg",
+    "reference": "https://www.embraer.com/media/vmsjxvk5/e-jets-e2_apm_e-jetse2.pdf",
+    "base_sha256": "300d88ae1b7826f219031003dcca62694e24831131973809a4c2b3f5bb684d65",
+    "source_sha256": "7f910cf51c7398e982ef1802cb7e5e9be62caa7c0ff1733322f3aeae8cd8dbef",
+    "simplified_vertices": 30,
+    "status": "user_approved_2026_10_21"
+  },
+  "E295": {
+    "length": 41.6,
+    "span": 35.12,
+    "base": "E195.svg",
+    "reference": "https://www.embraer.com/media/vmsjxvk5/e-jets-e2_apm_e-jetse2.pdf",
+    "base_sha256": "300d88ae1b7826f219031003dcca62694e24831131973809a4c2b3f5bb684d65",
+    "source_sha256": "9317f25efd66bc15d72391c4e3d5ab77ecd4b01f1af337aea8717af6a54b7c68",
+    "simplified_vertices": 30,
+    "status": "user_approved_2026_10_21"
+  },
+  "AT72": {
+    "length": 27.166,
+    "span": 27.05,
+    "base": "AT75.svg",
+    "reference": "https://www.atr-aircraft.com/wp-content/uploads/2020/07/Factsheets_-_ATR_72-600.pdf",
+    "note": "Shared simplified ATR72 exterior; propeller blade count is not encoded.",
+    "base_sha256": "3d16fe04abedd6b9d26e53ef80b7414febf1379e99a28a418d56b323b1ba3488",
+    "source_sha256": "44a692f73a5b261839771da1e5374855696a543bee649da4c318eb521fd4eaa2",
+    "simplified_vertices": 32,
+    "status": "user_approved_2026_10_21"
+  },
+  "AT76": {
+    "length": 27.166,
+    "span": 27.05,
+    "base": "AT75.svg",
+    "reference": "https://www.atr-aircraft.com/wp-content/uploads/2020/07/Factsheets_-_ATR_72-600.pdf",
+    "note": "Shared simplified ATR72 exterior; propeller blade count is not encoded.",
+    "base_sha256": "3d16fe04abedd6b9d26e53ef80b7414febf1379e99a28a418d56b323b1ba3488",
+    "source_sha256": "1457419fa5b429967180bb399a0a8e4d8958305029e0c177e6159917b3b4075f",
+    "simplified_vertices": 32,
+    "status": "user_approved_2026_10_21"
+  }
+}

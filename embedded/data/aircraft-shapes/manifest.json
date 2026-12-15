@@ -1,0 +1,1100 @@
+[
+  {
+    "icao": "A10",
+    "source": "A10.svg",
+    "sha256": "2cc28ac299b4b1099254177fbd704c199ccf919ad23956bc002367f8b6675110",
+    "points": 32
+  },
+  {
+    "icao": "A124",
+    "source": "A124.svg",
+    "sha256": "147a607e5c1acbad4e8abe79d84044c5905dcc2e46921a27eceb67744fdbc44b",
+    "points": 32
+  },
+  {
+    "icao": "A19N",
+    "source": "A19N.svg",
+    "sha256": "1aee790a4fe0575c939f6e980b1b2a0889a3249039aaad32f0aeb810493814db",
+    "points": 32
+  },
+  {
+    "icao": "A20N",
+    "source": "A20N.svg",
+    "sha256": "c583d8c43f47482cfab5692f198d071ced481bd02d56eaeba206d8de3ca4fb9e",
+    "points": 32
+  },
+  {
+    "icao": "A21N",
+    "source": "A21N.svg",
+    "sha256": "488ef59a3a687f115cae199a9b96f0f43c4b0ee6d98cd6fb28f9d5a4598eeca9",
+    "points": 32
+  },
+  {
+    "icao": "A225",
+    "source": "A225.svg",
+    "sha256": "d84d54f822947e9f735fb96d9c9ab386dce4813bec2a94eb8b8d3580cd2ca904",
+    "points": 32
+  },
+  {
+    "icao": "A306",
+    "source": "A306.svg",
+    "sha256": "a25a3d9bf43c0cf6e02182f1c0811c61d26e54112a14e18d48f3b5750ca115cf",
+    "points": 32
+  },
+  {
+    "icao": "A310",
+    "source": "A310.svg",
+    "sha256": "8df3bb22e65d5c4d575cdfe4bd74f93fa9703c3dde1327ed3b63efd1e1674be2",
+    "points": 32
+  },
+  {
+    "icao": "A318",
+    "source": "A318.svg",
+    "sha256": "9496e9b70400165ea324d9616b4b59cf1386eeb0bf4886535ca17e37e8ccb4d2",
+    "points": 32
+  },
+  {
+    "icao": "A319",
+    "source": "A319.svg",
+    "sha256": "2372d5958d368c5f94c4d94edf16b97dea0ace41760499375055c5103f51624c",
+    "points": 32
+  },
+  {
+    "icao": "A320",
+    "source": "A320.svg",
+    "sha256": "f4e4d888738dd1af8eccaa415fafd9c6035619f12aeac8e5e4579e10a9e5a091",
+    "points": 32
+  },
+  {
+    "icao": "A321",
+    "source": "A321.svg",
+    "sha256": "2f3cd52d4ef2d089e27cd367e6e0e4357c9d515f5b11181ed55f37dec772b721",
+    "points": 32
+  },
+  {
+    "icao": "A332",
+    "source": "A332.svg",
+    "sha256": "fa021081efa13d2dfaa4fbdec3fc0e59f3777f0b14ca198946949f0af38e7c27",
+    "points": 32
+  },
+  {
+    "icao": "A333",
+    "source": "A333.svg",
+    "sha256": "bd43d6c6ef116eeb46de8531635516f669c6e05bcc9373bac58f52963cfbbf5c",
+    "points": 32
+  },
+  {
+    "icao": "A337",
+    "source": "A337.svg",
+    "sha256": "7597457a208754d7130efb2798a7caafd2e0f00bb3bf3d41719b6cbf4b75ace2",
+    "points": 32
+  },
+  {
+    "icao": "A338",
+    "source": "A338.svg",
+    "sha256": "0b55b515ce852bb5821b9429d429aa4fbb3f567311f30d63f253f5e781b32e04",
+    "points": 32
+  },
+  {
+    "icao": "A339",
+    "source": "A339.svg",
+    "sha256": "c7d68bf825086dcaafbf993ba7536661222fe1980613ea8f7526a441ef6ac384",
+    "points": 32
+  },
+  {
+    "icao": "A342",
+    "source": "A342.svg",
+    "sha256": "80ddfd0e66e612316762a5e9e939e0382a2228ef60179db52ea60c15d7597a02",
+    "points": 32
+  },
+  {
+    "icao": "A343",
+    "source": "A343.svg",
+    "sha256": "97fbe79b39040e09de5a2aeeecd3f8cddee47240cfc284e3cdf44a8d79835d53",
+    "points": 32
+  },
+  {
+    "icao": "A345",
+    "source": "A345.svg",
+    "sha256": "9e1dbdef0b3a8256c789029c1ea0d5a35f88d9f1ca8d6cd1432edf622521da04",
+    "points": 32
+  },
+  {
+    "icao": "A346",
+    "source": "A346.svg",
+    "sha256": "85339ee246cba4a04237a40d8d4936bac3cb014efbfea3f73a4f70e7a74c3ca6",
+    "points": 32
+  },
+  {
+    "icao": "A359",
+    "source": "A359.svg",
+    "sha256": "40d73199c096d5399129b283e5fb6364b0a0cc56b3702b2c7450b454d6ef464b",
+    "points": 32
+  },
+  {
+    "icao": "A35K",
+    "source": "A35K.svg",
+    "sha256": "3730eac659ac8d6de73968ef99b643ceeb8790552636b0de652ae79f24d8f73d",
+    "points": 32
+  },
+  {
+    "icao": "A388",
+    "source": "A388.svg",
+    "sha256": "59df2bf141f8efdb949d4d278efbd77e631c83b1cfeec9fcb1228e715bb3cae8",
+    "points": 32
+  },
+  {
+    "icao": "A3ST",
+    "source": "A3ST.svg",
+    "sha256": "4b06b69435a979cb469ce2844ed45a1f3572c98d04e31159445912b531fd5aa9",
+    "points": 32
+  },
+  {
+    "icao": "A4",
+    "source": "A4.svg",
+    "sha256": "48c78449bdea648d54f7e03eb302a981d36a5b34f71a991d54c92d1cfd04da97",
+    "points": 32
+  },
+  {
+    "icao": "A400",
+    "source": "A400.svg",
+    "sha256": "ae3dbb38ba86915a22ec7473c77ff25747196e9e006d48a6ee32069055be74da",
+    "points": 32
+  },
+  {
+    "icao": "AJET",
+    "source": "AJET.svg",
+    "sha256": "2a4912a8396febe2d1a67eed2cedd764b43b35340cf2b2e413d0c05a5ba32a41",
+    "points": 32
+  },
+  {
+    "icao": "AN12",
+    "source": "AN12.svg",
+    "sha256": "a041f8096ddb3f8cc25167de597f0c4a766a905e83a4094d5028014ec5fde40e",
+    "points": 32
+  },
+  {
+    "icao": "AN26",
+    "source": "AN26.svg",
+    "sha256": "418a55c25b242bc644449d9b61fb13b268981e685c695e2e7b074437fbb6605d",
+    "points": 32
+  },
+  {
+    "icao": "AS21",
+    "source": "AS21.svg",
+    "sha256": "8b538613c091e58d14a9578a259df4577772ed30972f0368831db66547a8d3f5",
+    "points": 32
+  },
+  {
+    "icao": "AS32",
+    "source": "AS32.svg",
+    "sha256": "df71c581ff4864f11c2a5626bf639107a24f4d2aaede729670788bc1b9c5080b",
+    "points": 32
+  },
+  {
+    "icao": "AS65",
+    "source": "AS65.svg",
+    "sha256": "797802e97ca9a675bba562a0ce3b35b968e70f21d38ec8c03394dae020bf370d",
+    "points": 32
+  },
+  {
+    "icao": "AT45",
+    "source": "AT45.svg",
+    "sha256": "f064978f6a03198e696381aa7e3f65492652a55a21140cfd2a2e90a27e6cd2d2",
+    "points": 32
+  },
+  {
+    "icao": "AT72",
+    "source": "AT72.svg",
+    "sha256": "44a692f73a5b261839771da1e5374855696a543bee649da4c318eb521fd4eaa2",
+    "points": 32
+  },
+  {
+    "icao": "AT75",
+    "source": "AT75.svg",
+    "sha256": "3d16fe04abedd6b9d26e53ef80b7414febf1379e99a28a418d56b323b1ba3488",
+    "points": 32
+  },
+  {
+    "icao": "AT76",
+    "source": "AT76.svg",
+    "sha256": "1457419fa5b429967180bb399a0a8e4d8958305029e0c177e6159917b3b4075f",
+    "points": 32
+  },
+  {
+    "icao": "ATP",
+    "source": "ATP.svg",
+    "sha256": "106f48bccc57e403ba6c7db8eead2a4295b3b5297d780fb88f189408ddd34285",
+    "points": 32
+  },
+  {
+    "icao": "B1",
+    "source": "B1 slow.svg",
+    "sha256": "a96d3f1a9b9a44d599c580b42b58bb19c1c7a90af12c852bf7a37d71d1490a8e",
+    "points": 32
+  },
+  {
+    "icao": "B190",
+    "source": "B190.svg",
+    "sha256": "985df17b9452b20bf51b1545a41b7b9aebeceebe165327373aa4385a4338289a",
+    "points": 32
+  },
+  {
+    "icao": "B29",
+    "source": "B29.svg",
+    "sha256": "dd117a3d71796841bd611c15cd074bf6e255c69b11631797578cfbafb6a47ec3",
+    "points": 32
+  },
+  {
+    "icao": "B350",
+    "source": "B350.svg",
+    "sha256": "9e5d2cf3b4c2139b6c6d6149d626cafb27f7f034fe533b58a9ecddad4dab0a3e",
+    "points": 32
+  },
+  {
+    "icao": "B38M",
+    "source": "B38M.svg",
+    "sha256": "dcd861b5f8bc949fbe562513bab14772d620f41d30aaa68073b5c28ee418cf2d",
+    "points": 32
+  },
+  {
+    "icao": "B39M",
+    "source": "B39M.svg",
+    "sha256": "4aa7a5cf3569b9e7ef1219883e41e9fb702e4f1ef48d7897e9a155b39e184481",
+    "points": 32
+  },
+  {
+    "icao": "B52",
+    "source": "B52.svg",
+    "sha256": "7214a3f1f80ee2ba0d7ac2a3e36ff47726bbdecce1372c207e48cf568770e81e",
+    "points": 32
+  },
+  {
+    "icao": "B703",
+    "source": "B703.svg",
+    "sha256": "9b20edee973ec35d1b0e62c453b6017a4190865435ead6f46cc0f820888eb25f",
+    "points": 32
+  },
+  {
+    "icao": "B712",
+    "source": "B712.svg",
+    "sha256": "b6a05084a50753af8c0aded8b66d9fbc86ea2cef697286b4c4721c7cbb5cafa6",
+    "points": 32
+  },
+  {
+    "icao": "B722",
+    "source": "B722.svg",
+    "sha256": "1ba45c9d9f6a8f0da47408557e202fd40a58ebd052875ca9f4073d75c29fcef6",
+    "points": 32
+  },
+  {
+    "icao": "B733",
+    "source": "B733.svg",
+    "sha256": "118037e63441a67b3462f4fe4930222a068a8411ef1a7140eee7af1eb04a448f",
+    "points": 32
+  },
+  {
+    "icao": "B734",
+    "source": "B734.svg",
+    "sha256": "87486024f311b224eb445f92bdd778e8b13194732a1ba29935eb62afbb772c5c",
+    "points": 32
+  },
+  {
+    "icao": "B735",
+    "source": "B735.svg",
+    "sha256": "895f2e917aa3ca91d7edd53c56ec1be3a9af363efb51009108df291580e89f30",
+    "points": 32
+  },
+  {
+    "icao": "B737",
+    "source": "B737.svg",
+    "sha256": "eebb971d4d6e4a61aedd2ad2bb178c938d8eb9cea5713ca978f31eb81ac9d1c7",
+    "points": 32
+  },
+  {
+    "icao": "B738",
+    "source": "B738.svg",
+    "sha256": "e2fe8ac2753ee12f8839ffc9533d28e9a0cca9ae9542c80a658505a251764843",
+    "points": 32
+  },
+  {
+    "icao": "B739",
+    "source": "B739.svg",
+    "sha256": "2e429ebf4b041f828a9600d3223438901102959519d5d1bb31e5c8191915593a",
+    "points": 32
+  },
+  {
+    "icao": "B742",
+    "source": "B742.svg",
+    "sha256": "bd82a5c49adf7024728320acffa5b7efa7a09b4408c15dfde09fe95ffafed6c9",
+    "points": 32
+  },
+  {
+    "icao": "B744",
+    "source": "B744.svg",
+    "sha256": "d0066b4344fdd17f12efe5a97dfb89aa655a06264b4a71f19cbe8ed5baae1b42",
+    "points": 32
+  },
+  {
+    "icao": "B748",
+    "source": "B748.svg",
+    "sha256": "9c28b7e4e6172f01ac1c03bf8c188ee47fd4fe3494ec6e96c915b35341bd5824",
+    "points": 32
+  },
+  {
+    "icao": "B74S",
+    "source": "B74S.svg",
+    "sha256": "161b2e9a659de5459f7a7b160f87ff5f5b978fd3ef68e859777037faaad6e0c5",
+    "points": 32
+  },
+  {
+    "icao": "B752",
+    "source": "B752.svg",
+    "sha256": "0f1152235aa5bd3df0b21bd1090517027aac9f1481d269331e547f1fa11e5c59",
+    "points": 32
+  },
+  {
+    "icao": "B753",
+    "source": "B753.svg",
+    "sha256": "40a6ddfd0cf65cd58cb47592ca05bb72474c05be825bdfdacbaf265ea280e2e5",
+    "points": 32
+  },
+  {
+    "icao": "B762",
+    "source": "B762.svg",
+    "sha256": "61693bb59afa204f9c071c512d6f63009dd287bc6a22253e0cb7051c9d9b0546",
+    "points": 32
+  },
+  {
+    "icao": "B763",
+    "source": "B763.svg",
+    "sha256": "fa030d3f28029440979f640d5003ac3bbe8577fb6001d4a8206eb6e051a071ab",
+    "points": 32
+  },
+  {
+    "icao": "B764",
+    "source": "B764.svg",
+    "sha256": "93766b724c9c8a07c976cbfe00314982f9d1ab8a807cab571267c4b6c62bee0d",
+    "points": 32
+  },
+  {
+    "icao": "B772",
+    "source": "B772.svg",
+    "sha256": "af6e0cb2347bef9c87a3385e363e405fd2ddde10b2ed49b55ff22a1f34fa6853",
+    "points": 32
+  },
+  {
+    "icao": "B773",
+    "source": "B773.svg",
+    "sha256": "40e2b636369f185b1ca73dddaea76cf570d43e2243394364801677dddc68cd52",
+    "points": 32
+  },
+  {
+    "icao": "B779",
+    "source": "B779.svg",
+    "sha256": "88f32c35f96156a232d9c88a3c371fc2443e4d8745f2aa60c454fcbbedda3e79",
+    "points": 32
+  },
+  {
+    "icao": "B77L",
+    "source": "B77L.svg",
+    "sha256": "61572aefc38ed5153f5e5422a104de8d84d5f9b37b133f67ac9adecd3c073270",
+    "points": 32
+  },
+  {
+    "icao": "B77W",
+    "source": "B77W.svg",
+    "sha256": "5c8c9326ede5b5dc36fd5051d91daec42a089ee621f6c9fd0dfdd1bb2034fb2c",
+    "points": 32
+  },
+  {
+    "icao": "B788",
+    "source": "B788.svg",
+    "sha256": "4a7fc9d076d69b5505418a4871b4e243d375c367bb41d903eadbe2edfe48a3b3",
+    "points": 32
+  },
+  {
+    "icao": "B789",
+    "source": "B789.svg",
+    "sha256": "637b3a366fd8e5cfdf28e2f8672ff400b51491817f22e4f3160672139b0c22ba",
+    "points": 32
+  },
+  {
+    "icao": "B78X",
+    "source": "B78X.svg",
+    "sha256": "0c5512e52516f3062f48cfb7fdba705642b4cb2c4f856159cf080386d212bed0",
+    "points": 32
+  },
+  {
+    "icao": "BALL",
+    "source": "BALL.svg",
+    "sha256": "c308b18d48d301260f673a43f5df4a71b4236ff873e5682b388a2385e03137a8",
+    "points": 32
+  },
+  {
+    "icao": "BCS1",
+    "source": "BCS1.svg",
+    "sha256": "d4ca9bd67913b1b65613a657f613c4e0bfaf022f4efef112ce3395297e6dbab5",
+    "points": 32
+  },
+  {
+    "icao": "BCS3",
+    "source": "BCS3.svg",
+    "sha256": "8b64d06a5b87c449786708deade892e4ff4c27d53e9f8552db8a03db11addc9a",
+    "points": 32
+  },
+  {
+    "icao": "BLCF",
+    "source": "BLCF.svg",
+    "sha256": "7cf6b0ef2f699c38ff49229d43cf586b87868b5432e3e6fee4464fdfc684d79d",
+    "points": 32
+  },
+  {
+    "icao": "BN2P",
+    "source": "BN2P.svg",
+    "sha256": "f7acc4349fa3d81781c41759b597fc240fad52b55773c806ff1ae355ceaafcb0",
+    "points": 32
+  },
+  {
+    "icao": "C130",
+    "source": "C130.svg",
+    "sha256": "c88b79b884cb8e5f67087520fff405bfdbaca8f4b560515cf4762cdf51f8f650",
+    "points": 32
+  },
+  {
+    "icao": "C160",
+    "source": "C160.svg",
+    "sha256": "532dc05533c7b1c191e8976734ef67de3e381c7f6e0970ac0cf7e82510a7a100",
+    "points": 32
+  },
+  {
+    "icao": "C17",
+    "source": "C17.svg",
+    "sha256": "0c43650c2fc3c8bca412ddfc4eb26cafd8317ac520f38bee1c97117b72c6bfe5",
+    "points": 32
+  },
+  {
+    "icao": "C172",
+    "source": "C172.svg",
+    "sha256": "322e61d3188a20457d57da7da4aed2a8a03e7b114311679af5a394c86ce158f1",
+    "points": 32
+  },
+  {
+    "icao": "C2",
+    "source": "C2.svg",
+    "sha256": "bde64531dad2620affd31e34ec858b0dba9f8b9feaf2d9b414ca19c4b5839d87",
+    "points": 32
+  },
+  {
+    "icao": "C208",
+    "source": "C208.svg",
+    "sha256": "9b50d8d793481e76d25ccbeaf28285a3dbd3eb59514c0b745e2719d203f7955d",
+    "points": 32
+  },
+  {
+    "icao": "C25B",
+    "source": "C25B.svg",
+    "sha256": "04b548b451b7183c4077ff6f5ef18724ec51b5b89d6ee6979ee5f7ee449016ab",
+    "points": 32
+  },
+  {
+    "icao": "C295",
+    "source": "C295.svg",
+    "sha256": "503911b0f9d944ab2c320e29772c85e24e69dfcb22e09d6192017da89090ede2",
+    "points": 32
+  },
+  {
+    "icao": "C5M",
+    "source": "C5M.svg",
+    "sha256": "58c838af84de7e80161f2a28bce2f41ed72a876808d54b8042f7b21b6aaf1871",
+    "points": 32
+  },
+  {
+    "icao": "C750",
+    "source": "C750.svg",
+    "sha256": "aef43493af9c1c65292309863e235bd9b5deed741f19dd06278c07f671ccf59d",
+    "points": 32
+  },
+  {
+    "icao": "CL2T",
+    "source": "CL2T.svg",
+    "sha256": "8897d4a872389e70135b880420226701010edc22c357ca6388a9541ce00d127b",
+    "points": 32
+  },
+  {
+    "icao": "CN35",
+    "source": "CN35.svg",
+    "sha256": "c55585e2aca62cd662528abf8840ee4844afaa6a7b4a5b698565135c947d7873",
+    "points": 32
+  },
+  {
+    "icao": "CRJ2",
+    "source": "CRJ2.svg",
+    "sha256": "002ea95c812d99ddc5287efc890b17747bec8883ab97598105de28c976123ffc",
+    "points": 32
+  },
+  {
+    "icao": "CRJ7",
+    "source": "CRJ7.svg",
+    "sha256": "ced416b8776b868d4923b2cc0ec26c86fcd8c8df52a158d1d2d4af1fb8160922",
+    "points": 32
+  },
+  {
+    "icao": "CRJ9",
+    "source": "CRJ9.svg",
+    "sha256": "33230f6c672e6c49cde751e57c9052520c4e02edc60b84e941ceb48bccba545a",
+    "points": 32
+  },
+  {
+    "icao": "CRJX",
+    "source": "CRJX.svg",
+    "sha256": "4d120d8c5469f1dd9304c1b8f9cb959a0108ca523a953916893aae2b95752410",
+    "points": 32
+  },
+  {
+    "icao": "D228",
+    "source": "D228.svg",
+    "sha256": "00e572d9a8c2e27ba4899c9ca82e6b5a9846c0190a0e80d7e1c289a95e738321",
+    "points": 32
+  },
+  {
+    "icao": "D328",
+    "source": "D328.svg",
+    "sha256": "aabe526f0ed2eb068d3d90f5dcaedf2478ca319785dea4f0a60471afc2c81041",
+    "points": 32
+  },
+  {
+    "icao": "DA42",
+    "source": "DA42.svg",
+    "sha256": "faf2b28e472f625344242ddfe52c8dce78d0b7326e1577d917ae83d37ce0e32e",
+    "points": 32
+  },
+  {
+    "icao": "DC10",
+    "source": "DC10.svg",
+    "sha256": "ec5b94c81c08e4b5a4b9ab9e2788b5c3a781b4b096bf45af4cdc6ae04ecb9faf",
+    "points": 32
+  },
+  {
+    "icao": "DC3",
+    "source": "DC3.svg",
+    "sha256": "ae2fceedfeff06849f61a1ec5c4a7b310eea042ad737a47dcd175bf13365fb1d",
+    "points": 32
+  },
+  {
+    "icao": "DC87",
+    "source": "DC87.svg",
+    "sha256": "559760092f3745f7c13d02ecc9a803a1f1ce7c705a3ed9466c05f6fc6e41a938",
+    "points": 32
+  },
+  {
+    "icao": "DH8C",
+    "source": "DH8C.svg",
+    "sha256": "de48c8279b9c9e674514ae7af3b5af43fcd9aedb245d1c16695afd4383ff92f6",
+    "points": 32
+  },
+  {
+    "icao": "DH8D",
+    "source": "DH8D.svg",
+    "sha256": "ba22c47b4398b49124845045f50da515fa7ca89487aea2fcdbd52637e67a4b7d",
+    "points": 32
+  },
+  {
+    "icao": "DO27",
+    "source": "DO27.svg",
+    "sha256": "816e644961ccdbe4bfcfef082b8633463795b0fc3eda3c8bc66c6a897133466a",
+    "points": 32
+  },
+  {
+    "icao": "DO28",
+    "source": "DO28.svg",
+    "sha256": "b63ac117cc686a64da098f280d728f75d28628311786f33a2cc6a2c2fed0dfe8",
+    "points": 32
+  },
+  {
+    "icao": "E170",
+    "source": "E170.svg",
+    "sha256": "783a7680c0eeef9d591963c86eb2cce9257b2d3fd092a84d194e1efe51129dc5",
+    "points": 32
+  },
+  {
+    "icao": "E190",
+    "source": "E190.svg",
+    "sha256": "3f21ed2f26c2c9aef213a04bbca8e15c92f3abc2e391b287058f2edcc086de4e",
+    "points": 32
+  },
+  {
+    "icao": "E195",
+    "source": "E195.svg",
+    "sha256": "300d88ae1b7826f219031003dcca62694e24831131973809a4c2b3f5bb684d65",
+    "points": 32
+  },
+  {
+    "icao": "E290",
+    "source": "E290.svg",
+    "sha256": "7f910cf51c7398e982ef1802cb7e5e9be62caa7c0ff1733322f3aeae8cd8dbef",
+    "points": 32
+  },
+  {
+    "icao": "E295",
+    "source": "E295.svg",
+    "sha256": "9317f25efd66bc15d72391c4e3d5ab77ecd4b01f1af337aea8717af6a54b7c68",
+    "points": 32
+  },
+  {
+    "icao": "E300",
+    "source": "E300.svg",
+    "sha256": "22f4285329cbfb10dff3d484929ce1497859dfecbcbbd23c5ace85d6b20124e4",
+    "points": 32
+  },
+  {
+    "icao": "E35L",
+    "source": "E35L.svg",
+    "sha256": "303fe3ce06ce1f02a6517a46334ac92b1bd3cb4e3c64cabebeccfe794d58c0f6",
+    "points": 32
+  },
+  {
+    "icao": "E390",
+    "source": "E390.svg",
+    "sha256": "2ec6b345da7d8a35a15a13f9883b1854d0a03407d1dae020110d2800926087bf",
+    "points": 32
+  },
+  {
+    "icao": "E3CF",
+    "source": "E3CF.svg",
+    "sha256": "e0af686ffc0f57f0e2aadcbdaf2559d48e15eb2224246082ca106f42bc1e8311",
+    "points": 32
+  },
+  {
+    "icao": "E3TF",
+    "source": "E3TF.svg",
+    "sha256": "4b1026afa1bbc78efdccb37d866c049cd8f965d5e883d8d62dc5e58a4a04ddbe",
+    "points": 32
+  },
+  {
+    "icao": "E737",
+    "source": "E737.svg",
+    "sha256": "dfd565cb0e89c9b58b893bfdbbf041f41e0dcb68477c9be23c7b2caba2fd9ccf",
+    "points": 32
+  },
+  {
+    "icao": "E8",
+    "source": "E8.svg",
+    "sha256": "b05205e36357c5fcb692debbc0c1e6fba98da33806478ad789062e61ef88bba2",
+    "points": 32
+  },
+  {
+    "icao": "EC20",
+    "source": "EC20.svg",
+    "sha256": "2e6b7789697f3ebdf1ec16b6a6de96878bb369af829ecf572fb7ed26aced1c31",
+    "points": 32
+  },
+  {
+    "icao": "EC35",
+    "source": "EC35.svg",
+    "sha256": "59463b64a6e742cf02a9864914be744cc0d1bbcaf29c93e681e2a69aeb61d600",
+    "points": 32
+  },
+  {
+    "icao": "EC45",
+    "source": "EC45.svg",
+    "sha256": "d2b3b4874641bfdaadbebd469233206e5357864d84a97c75a0f23d951f948bd7",
+    "points": 32
+  },
+  {
+    "icao": "EUFI",
+    "source": "EUFI.svg",
+    "sha256": "664bd93bfe7e9eb91d441aa3ffbc7c50e690cd5f519c5082a9498c2e56ede800",
+    "points": 32
+  },
+  {
+    "icao": "F15",
+    "source": "F15.svg",
+    "sha256": "a5d69cad2753a385ccafc7e7c111d8347dc495350e1784c3c3f0aa1d51c67023",
+    "points": 32
+  },
+  {
+    "icao": "F16",
+    "source": "F16.svg",
+    "sha256": "2565989c8a1e235faa528e64571bc7797748ecf03b2bac41a187b2831a7723d5",
+    "points": 32
+  },
+  {
+    "icao": "F18H",
+    "source": "F18H.svg",
+    "sha256": "19206c84d07560c1742ed84c87911186c6a0480d3bc072c77a3b7c76a41a2128",
+    "points": 32
+  },
+  {
+    "icao": "F18S",
+    "source": "F18S.svg",
+    "sha256": "ea12fbf42dc303b4da8d5c3ed5d5f460fc7d37f39643ee898929f8b870a02a26",
+    "points": 32
+  },
+  {
+    "icao": "F22",
+    "source": "F22.svg",
+    "sha256": "ef09a92cde4025d129cb7da147958dae3b64b41fab79d07ad94da4ad254450a9",
+    "points": 32
+  },
+  {
+    "icao": "F35",
+    "source": "F35.svg",
+    "sha256": "3f41fb0057adfbfd264c6b116d1c18abae603820e0ccbdc936bf906612d00548",
+    "points": 32
+  },
+  {
+    "icao": "F406",
+    "source": "F406.svg",
+    "sha256": "cb05bb8c12714327df19609686471a357b25c30253522ef657a59e7d91fea91a",
+    "points": 32
+  },
+  {
+    "icao": "F5",
+    "source": "F5.svg",
+    "sha256": "f74d13353c865cde9d13a0c18e12ecf75f421ab40af02f172aa18a8114a3985e",
+    "points": 32
+  },
+  {
+    "icao": "F50",
+    "source": "F50.svg",
+    "sha256": "0ea28044e92a75fce29aca30b9de987ea08cacc189bb5bc846235eee831270e4",
+    "points": 32
+  },
+  {
+    "icao": "FA7X",
+    "source": "FA7X.svg",
+    "sha256": "fdc14c4715442c9d66ff2bd1858efdd8b78b3b903316c330175adcfcb0cdd85c",
+    "points": 32
+  },
+  {
+    "icao": "GAZL",
+    "source": "GAZL.svg",
+    "sha256": "3cea03311dfdbec76dfcfe2fc7d3d5c59b5300b03298d66a554094418138a25d",
+    "points": 32
+  },
+  {
+    "icao": "GL5T",
+    "source": "GL5T.svg",
+    "sha256": "26aaf74c3a13b6027c597018b4f35e8a28660a3e865f6dca20ad4d4fca4ff6bf",
+    "points": 32
+  },
+  {
+    "icao": "GLF6",
+    "source": "GLF6.svg",
+    "sha256": "6edfbb1670000039f36fdc959cbc061ec92473658ed736911c65b91ef783d06d",
+    "points": 32
+  },
+  {
+    "icao": "GYRO",
+    "source": "GYRO.svg",
+    "sha256": "36465256b762a3c115119cf2d6d1a9eb595084259ad0b4fc19c5191787e6ccf0",
+    "points": 32
+  },
+  {
+    "icao": "H47",
+    "source": "H47.svg",
+    "sha256": "2f0204fcf4685f0c3cc353ee362896f10f545d1377b192dedc552ab177a8456a",
+    "points": 32
+  },
+  {
+    "icao": "H60",
+    "source": "H60.svg",
+    "sha256": "abed6b447915c3af33b62e975f99ea6a6be933f24244b24234eb294edc983ed9",
+    "points": 32
+  },
+  {
+    "icao": "H64",
+    "source": "H64.svg",
+    "sha256": "07c26ea5b62df949d5d848369ae698b34abc4ab79d41a0d223456f65fdcc971b",
+    "points": 32
+  },
+  {
+    "icao": "HAWK",
+    "source": "HAWK.svg",
+    "sha256": "5cff802e6c947db4a740fbb96470076a9516965706ba6f7aac05a5206d2af870",
+    "points": 32
+  },
+  {
+    "icao": "HUNT",
+    "source": "HUNT.svg",
+    "sha256": "928b4d37121910c311bcf61403e963184a280093bcb64335eea255487b33b13f",
+    "points": 32
+  },
+  {
+    "icao": "IL62",
+    "source": "IL62.svg",
+    "sha256": "03de0a662ed0ffb33edc36797010b782984394a50b01d28c173f0b0a861e94e1",
+    "points": 32
+  },
+  {
+    "icao": "IL76",
+    "source": "IL76.svg",
+    "sha256": "2ab628390e1c8ee1f2fa0b13e4e5d8c3274dfe54f9d1eea7325fb9ba7ed9834a",
+    "points": 32
+  },
+  {
+    "icao": "J328",
+    "source": "J328.svg",
+    "sha256": "44a826cdd812a62a9644035e3842e522cd221942f46fb0710cace0d9f933e79f",
+    "points": 32
+  },
+  {
+    "icao": "K35E",
+    "source": "K35E.svg",
+    "sha256": "df4e4d3eacf0b40025a482767ff7daee694f6164508db63b85e7d9dc89e15045",
+    "points": 32
+  },
+  {
+    "icao": "KC2",
+    "source": "KC2.svg",
+    "sha256": "880d371f990fa1583b21b7fea60dabfd0e2b323db2f77d7f7a1d0ae2c82e7d95",
+    "points": 32
+  },
+  {
+    "icao": "KC46",
+    "source": "KC46.svg",
+    "sha256": "c4673d9bcf67fba0e7a8bbd98e6e923b71b33fd0a23b7d27431182ce12ca3eb8",
+    "points": 32
+  },
+  {
+    "icao": "L159",
+    "source": "L159.svg",
+    "sha256": "7e6de341d6c25837fc545bb43d401ceda99b421779c46e4e374e5a284e330def",
+    "points": 32
+  },
+  {
+    "icao": "LJ35",
+    "source": "LJ35.svg",
+    "sha256": "d834eaa28bfde500ec943cecb6feab33c1227e9e44ac705d51de381a229d2eba",
+    "points": 32
+  },
+  {
+    "icao": "LYNX",
+    "source": "LYNX.svg",
+    "sha256": "7c8a7d682f9cf40907ca8887f849faee8bea58574f9ba2a36f73b548fa5b1c59",
+    "points": 32
+  },
+  {
+    "icao": "M326",
+    "source": "M326.svg",
+    "sha256": "6fcd590a0d5f52745ff98a048d7b001e65ce780bc7a5ce80e3bc5d062ab57a8c",
+    "points": 32
+  },
+  {
+    "icao": "MD11",
+    "source": "MD11.svg",
+    "sha256": "32614aed8dda4500e3385654fb014d1fc12542e3443953337c1b4839b0bae821",
+    "points": 32
+  },
+  {
+    "icao": "MI24",
+    "source": "MI24.svg",
+    "sha256": "9c2a790bbf80332d1f6c96a990209a062c03e70ceda7d96e8c428244c54bfa83",
+    "points": 32
+  },
+  {
+    "icao": "MIRA",
+    "source": "MIRA.svg",
+    "sha256": "222748defba076bc3c4fe38418104cfe1da5c0655ce3f1a3094c567ebf79fa0f",
+    "points": 32
+  },
+  {
+    "icao": "MRF1",
+    "source": "MRF1.svg",
+    "sha256": "be189afc8896de50d40c431187ffca9cfadfbfaf2f69d6bab731b9291fc2fb67",
+    "points": 32
+  },
+  {
+    "icao": "NH90",
+    "source": "NH90.svg",
+    "sha256": "e7e779343fc7cd35cd90f710be44ceb5dbbcb4b6aa71dd7318a6cc6817938a99",
+    "points": 32
+  },
+  {
+    "icao": "P1",
+    "source": "P1.svg",
+    "sha256": "a63b0ead36f79685d5c64a55e77966098a1f5c7952ce34fcac2a0eecf6d9b7e4",
+    "points": 32
+  },
+  {
+    "icao": "P180",
+    "source": "P180.svg",
+    "sha256": "56bda97124df409a3cefb960dc80cfbf1432fa6533bc8eb08478a29d90da4843",
+    "points": 32
+  },
+  {
+    "icao": "P28A",
+    "source": "P28A.svg",
+    "sha256": "1e5ca94619a9bc01cf44f83aaf02f22a4d4fae7bc2993217d80042a2eb5b0434",
+    "points": 32
+  },
+  {
+    "icao": "P3",
+    "source": "P3.svg",
+    "sha256": "9809225d3305e589b2bcf4e0621b4ba5dfcdf62f1685dae00da16bad6eb468df",
+    "points": 32
+  },
+  {
+    "icao": "P8",
+    "source": "P8.svg",
+    "sha256": "1c053b37eee6d7c6ab6c1f775d1e27f1a9a769e3566359c3afde6d9e827df465",
+    "points": 32
+  },
+  {
+    "icao": "PA46",
+    "source": "PA46.svg",
+    "sha256": "76908e5508b36292e2599d970f9bd3041fe282d671b4bcd2204771e2b18c1ed9",
+    "points": 32
+  },
+  {
+    "icao": "PC12",
+    "source": "PC12.svg",
+    "sha256": "c1b20688cc0740166b25b4b24d2767f9cff79699e26265565af8b811a65f8639",
+    "points": 32
+  },
+  {
+    "icao": "PC6T",
+    "source": "PC6T.svg",
+    "sha256": "aa79e1e14cf0d32daf45591785473add3d4024b35bece599eaf92463708bbb38",
+    "points": 32
+  },
+  {
+    "icao": "PC9",
+    "source": "PC9.svg",
+    "sha256": "e52a1488446548b12fc989fd0b3908e1c5f6f8f6e4cb42c020c96e41609cf7fc",
+    "points": 32
+  },
+  {
+    "icao": "Q4",
+    "source": "Q4.svg",
+    "sha256": "63a56b00aaaa4387ff9e977af34f5de1a8f1d6c6afd96dd015673d52c9a1c6cb",
+    "points": 32
+  },
+  {
+    "icao": "R135",
+    "source": "R135.svg",
+    "sha256": "f9cd0f5d7b2d9e8977c427f74094c9bbbcdba9abab81c85a50e85532770c7c11",
+    "points": 32
+  },
+  {
+    "icao": "R44",
+    "source": "R44.svg",
+    "sha256": "d1db8411ed281bf9a94ba58471acdc5504bb612157a44bf887cf86583992d3c6",
+    "points": 32
+  },
+  {
+    "icao": "RFAL",
+    "source": "RFAL.svg",
+    "sha256": "4c84d110d7c352198537a94393f2cf8c94016a565958ba00686b7d8db9671bac",
+    "points": 32
+  },
+  {
+    "icao": "RJ85",
+    "source": "RJ85.svg",
+    "sha256": "b7eb2df116524802f013e3268b1849231b7075de3148fc203fc9e241696edd58",
+    "points": 32
+  },
+  {
+    "icao": "S61",
+    "source": "S61.svg",
+    "sha256": "33666ccbb200f61664ac01c548d47a91e5b66bb49524f9c76e32e048e684f84d",
+    "points": 32
+  },
+  {
+    "icao": "SB39",
+    "source": "SB39.svg",
+    "sha256": "1a41eb6f6dacb345f48892be7a1ad0597753778cd41e66f887d2da4cf5b5111d",
+    "points": 32
+  },
+  {
+    "icao": "SC7",
+    "source": "SC7.svg",
+    "sha256": "73ef99bc3fd3a11c7a0f53de0f787c59eb4852698a5b1035c73876fcac0e89fe",
+    "points": 32
+  },
+  {
+    "icao": "SF25",
+    "source": "SF25.svg",
+    "sha256": "246b74c261645f9decd4bca5b0f27fb8359947cef361cdd3c74c98f2585f9b9e",
+    "points": 32
+  },
+  {
+    "icao": "SF34",
+    "source": "SF34.svg",
+    "sha256": "9016136e9171c6c6776c5cd1303a1f5ee231cc66f5851fb5648db92a1d2b560d",
+    "points": 32
+  },
+  {
+    "icao": "SGUP",
+    "source": "SGUP.svg",
+    "sha256": "748c3ddb5ef9c019ea8fd6d925daa799e6fba62c26f97ee7ffa6061ba08e3800",
+    "points": 32
+  },
+  {
+    "icao": "SR22",
+    "source": "SR22.svg",
+    "sha256": "a6eaacc643527c4a2e7b02244650b24543b2323a7ac3d5430076ada347389c0a",
+    "points": 32
+  },
+  {
+    "icao": "ST75",
+    "source": "ST75.svg",
+    "sha256": "908c0216ed325bfef3970c90432cf2a01dbe2b308e78d69c0e6e5114b2614c72",
+    "points": 32
+  },
+  {
+    "icao": "SU95",
+    "source": "SU95.svg",
+    "sha256": "1e7f765a1d8cb3016c1830cc3be79d413677c6ee21bd38ecdcdb6f9fcad5d26b",
+    "points": 32
+  },
+  {
+    "icao": "T204",
+    "source": "T204.svg",
+    "sha256": "b909a204b9a7f54ea8ebee0f7e27707c42d346cca5bba4594dfb13948c7b6055",
+    "points": 32
+  },
+  {
+    "icao": "T38",
+    "source": "T38.svg",
+    "sha256": "d003f10bbf2e31dbfcdacba157e40c43bba815d14c57c53548b286539ea9e2ea",
+    "points": 32
+  },
+  {
+    "icao": "TIGR",
+    "source": "TIGR.svg",
+    "sha256": "93aa827f7338b9d4342e498558c73506f51e3f72220e89e99cd31c02a362394c",
+    "points": 32
+  },
+  {
+    "icao": "TOR",
+    "source": "TOR slow.svg",
+    "sha256": "55413d0fbf9acf7353a73bc89815bda2eaef028f98006de7d3ff186c5cbd0087",
+    "points": 32
+  },
+  {
+    "icao": "U2",
+    "source": "U2.svg",
+    "sha256": "4d707a9f84f865474bb8aa2cf61457cd0606e0594d05ddcec21208c0fecf6240",
+    "points": 32
+  },
+  {
+    "icao": "UH1",
+    "source": "UH1.svg",
+    "sha256": "cee0eea419556233a3ed58525ad8f5ad0dcd4d14289dd2d4babf903c0ba9b05a",
+    "points": 32
+  },
+  {
+    "icao": "V22",
+    "source": "V22 slow.svg",
+    "sha256": "eff441389b854fe146e6f206258774a152768db4bded40145d880fd9851e5685",
+    "points": 32
+  },
+  {
+    "icao": "VF35",
+    "source": "VF35.svg",
+    "sha256": "d6f26ba2ad1a340005d031048dcfc404a673b4369f0691ec966a008299563b0e",
+    "points": 32
+  }
+]

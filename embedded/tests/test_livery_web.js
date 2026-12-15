@@ -1,0 +1,45 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const app=fs.readFileSync(require('node:path').join(__dirname,'../web/app.js'),'utf8');
+const nodes=new Map();const $=id=>{if(!nodes.has(id))nodes.set(id,{disabled:false,textContent:'',hidden:true});return nodes.get(id);};
+let result,posted=[],timeouts=[];
+const context=vm.createContext({$,firmwareBusy:false,contentBusy:false,firmwareUpdate:async()=>{},document:{hidden:false},renderContentChanges:()=>{},t:s=>s,performance:{now:()=>100},
+  AbortSignal:{timeout:ms=>{timeouts.push(ms);return {timeout:ms};}},post:async(path,body)=>{posted.push({path,body});return result;},setTimeout:()=>1,clearTimeout:()=>{}});
+vm.runInContext(app.slice(app.indexOf('let liveryInstallStarted ='),app.indexOf('const firmwareDisabled =')),context);
+(async()=>{
+  // Device elapsed time survives opening/reloading the page midway through an update.
+  result={state:'installing',installed_version:'1.0.6',version:'1.0.8',bytes:10485760,received:5242880,elapsed_ms:10000};
+  await vm.runInContext("liveryUpdate('status')",context);
+  assert.match($('livery-update-status').textContent,/0\.50 MB\/s/);
+  assert.equal($('livery-install').disabled,true);
+  result={state:'installed',installed_version:'1.0.8',version:'1.0.8',bytes:10485760,received:10485760,elapsed_ms:20000};
+  await vm.runInContext("liveryUpdate('status')",context);
+  assert.equal($('livery-installed-version').textContent,'1.0.8');
+  assert.match($('livery-update-status').textContent,/Duration: 20 s.*Average speed: 0\.50 MB\/s/);
+  assert.equal($('livery-install').disabled,true);
+  result={state:'error',message:'failed',received:10485760,elapsed_ms:20000};
+  await vm.runInContext("liveryUpdate('status')",context);
+  assert.equal($('livery-update-status').textContent,'failed');
+  result={state:'installed',installed_version:'1.0.8',version:'1.0.8'};
+  await vm.runInContext("liveryUpdate('status')",context);
+  assert.equal($('livery-update-status').textContent,'Liveries and catalogs successfully installed.');
+  assert.equal(vm.runInContext('formatDuration(119.9)',context),'2 min 0 s');
+  assert.equal(posted.filter(p=>p.body.op==='install').length,0);
+  result={state:'available',installed_version:'1.0.0',version:'1.0.1',bytes:1024};await vm.runInContext("liveryUpdate('check')",context);
+  assert.equal(posted.at(-1).path,'/api/content-update');assert.equal($('livery-installed-version').textContent,'1.0.0');assert.equal($('livery-install').disabled,false);
+  assert.equal(posted.filter(p=>p.body.op==='install').length,0,'checking alone never installs');
+  result={state:'installing',bytes:100,received:25};await vm.runInContext("liveryUpdate('status')",context);assert.equal($('livery-progress').value,25);assert.equal($('livery-check').disabled,true);assert.equal($('firmware-check').disabled,true);
+  result={state:'current',installed_version:'1.0.1',version:'1.0.1',message:'Up to date'};await vm.runInContext("liveryUpdate('status')",context);assert.equal($('livery-install').disabled,true);assert.equal($('livery-update-status').textContent,'Up to date');
+  result={state:'installing',bytes:100,received:79};await vm.runInContext("liveryUpdate('status')",context);
+  context.post=async()=>{throw new TypeError('Failed to fetch');};
+  await vm.runInContext("liveryUpdate('status')",context);
+  assert.equal($('livery-update-status').textContent,'Connection interrupted. Reconnecting to update status…');
+  assert.equal($('livery-progress').value,79);assert.equal($('livery-install').disabled,true);
+  context.post=async()=>({state:'error',message:'Download timed out. Previous data retained.'});
+  await vm.runInContext("liveryUpdate('status')",context);
+  assert.equal($('livery-update-status').textContent,'Download timed out. Previous data retained.');
+  assert(timeouts.length>0&&timeouts.every(ms=>ms===10000));
+  context.post=async()=>({state:'installing',phase:'verifying',bytes:100,received:100,checked_files:7,total_files:10});
+  await vm.runInContext("liveryUpdate('status')",context);assert.match($('livery-update-status').textContent,/Verifying files.*7 \/ 10 files/);assert.doesNotMatch($('livery-update-status').textContent,/remaining|MB\/s/);
+  console.log('Livery WebUI passed: installed version, device timing, completion average, connection recovery, errors and older responses.');
+})().catch(error=>{console.error(error);process.exitCode=1;});

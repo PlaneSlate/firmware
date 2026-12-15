@@ -1,0 +1,18 @@
+{
+  "include/ArduinoJson.h": {
+    "url": "https://github.com/bblanchon/ArduinoJson/releases/download/v7.4.3/ArduinoJson-v7.4.3.h",
+    "sha256": "ab5fbb8268b846b5f4bc5a5fee11bb2c96f7b8b846f5bef6540afb6a9cc76a5b"
+  },
+  "include/picosha2.h": {
+    "url": "https://raw.githubusercontent.com/okdshin/PicoSHA2/v1.0.1/picosha2.h",
+    "sha256": "b13c180161ffac8d0adc81e033e493c409457c4d1258ab9781ac80579ba3bdd8"
+  },
+  "licenses/ArduinoJson.txt": {
+    "url": "https://raw.githubusercontent.com/bblanchon/ArduinoJson/v7.4.3/LICENSE.txt",
+    "sha256": "4a7ee9c96b28cbf30c5bf7c2d211a0ef57179f0328e68ad7b7fa7d754b7da1a2"
+  },
+  "licenses/PicoSHA2.txt": {
+    "url": "https://raw.githubusercontent.com/okdshin/PicoSHA2/v1.0.1/LICENSE",
+    "sha256": "6c30eb1f37554ec4199cb82a8c86d9e7a852da78a757832bebb03ac9ddc44ff1"
+  }
+}

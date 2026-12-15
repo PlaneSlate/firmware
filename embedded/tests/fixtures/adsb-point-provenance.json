@@ -1,0 +1,6 @@
+{
+  "source": "https://api.adsb.lol/v2/point/47.458000/8.555000/1",
+  "retrieved_utc": "2026-09-24T06:07:35.576298+00:00",
+  "sha256": "80c760b2156de6fcb7eeb4472abef3cf8db9eb0d72c3ba25895a6dd2750bf8e8",
+  "aircraft_count": 23
+}

@@ -1,0 +1,5863 @@
+{
+  "source": "PlaneSlate Picture Needs.xlsx",
+  "source_sha256": "80d7893f2f56d906d6c3e305d87c1f0842f4848aefb846e3a472c906ab7e98ca",
+  "sheet": "Aircrafts_in_PlaneSlate",
+  "catalog": [
+    {
+      "row": 2,
+      "icao": "A109",
+      "iata": "",
+      "model": "Agusta A109/AW109",
+      "display_name": "Agusta A109",
+      "livery_name": "AW109",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 3,
+      "icao": "A124",
+      "iata": "A4F",
+      "model": "Antonov An-124 Ruslan",
+      "display_name": "An-124",
+      "livery_name": "An-124",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 4,
+      "icao": "A139",
+      "iata": "",
+      "model": "Agusta Westland AW139",
+      "display_name": "AW139",
+      "livery_name": "AW139",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 5,
+      "icao": "A140",
+      "iata": "A40",
+      "model": "Antonov An-140",
+      "display_name": "An-140",
+      "livery_name": "An-140",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 6,
+      "icao": "A148",
+      "iata": "A81",
+      "model": "Antonov An-148",
+      "display_name": "An-148",
+      "livery_name": "An-148",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 7,
+      "icao": "A158",
+      "iata": "A58",
+      "model": "Antonov An-158",
+      "display_name": "An-158",
+      "livery_name": "An-158",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 8,
+      "icao": "A169",
+      "iata": "",
+      "model": "Leonardo AW169",
+      "display_name": "Leonardo AW169",
+      "livery_name": "AW169",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 9,
+      "icao": "A19N",
+      "iata": "31N",
+      "model": "Airbus A319neo",
+      "display_name": "A319neo",
+      "livery_name": "A319neo",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 10,
+      "icao": "A20N",
+      "iata": "32N",
+      "model": "Airbus A320neo",
+      "display_name": "A320neo",
+      "livery_name": "A320neo",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 11,
+      "icao": "A21N",
+      "iata": "32Q",
+      "model": "Airbus A321neo/LR/XLR",
+      "display_name": "A321neo",
+      "livery_name": "A321neo",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 12,
+      "icao": "A225",
+      "iata": "A5F",
+      "model": "Antonov An-225 Mriya",
+      "display_name": "An-225",
+      "livery_name": "An-225",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 13,
+      "icao": "A306",
+      "iata": "AB6",
+      "model": "Airbus A300-600",
+      "display_name": "A300-600",
+      "livery_name": "A300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 14,
+      "icao": "A306",
+      "iata": "ABY",
+      "model": "Airbus A300-600 Freighter",
+      "display_name": "A300-600F",
+      "livery_name": "A300F",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 15,
+      "icao": "A30B",
+      "iata": "AB4",
+      "model": "Airbus A300B2, A300B4 and A300C4",
+      "display_name": "A300",
+      "livery_name": "A300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 16,
+      "icao": "A310",
+      "iata": "312",
+      "model": "Airbus A310-200",
+      "display_name": "A310-300",
+      "livery_name": "A310",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 17,
+      "icao": "A310",
+      "iata": "313",
+      "model": "Airbus A310-300",
+      "display_name": "A310-300",
+      "livery_name": "A310",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 18,
+      "icao": "A318",
+      "iata": "318",
+      "model": "Airbus A318",
+      "display_name": "A318",
+      "livery_name": "A318",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 19,
+      "icao": "A318",
+      "iata": "32C",
+      "model": "Airbus A318 (sharklets)",
+      "display_name": "A318",
+      "livery_name": "A318",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 20,
+      "icao": "A319",
+      "iata": "319",
+      "model": "Airbus A319",
+      "display_name": "A319",
+      "livery_name": "A319ceo",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 21,
+      "icao": "A319",
+      "iata": "32D",
+      "model": "Airbus A319 (sharklets)",
+      "display_name": "A319",
+      "livery_name": "A319ceo",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 22,
+      "icao": "A320",
+      "iata": "320",
+      "model": "Airbus A320",
+      "display_name": "A320",
+      "livery_name": "A320ceo",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 23,
+      "icao": "A320",
+      "iata": "32A",
+      "model": "Airbus A320 (sharklets)",
+      "display_name": "A320",
+      "livery_name": "A320ceo",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 24,
+      "icao": "A321",
+      "iata": "321",
+      "model": "Airbus A321",
+      "display_name": "A321",
+      "livery_name": "A321ceo",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 25,
+      "icao": "A321",
+      "iata": "32B",
+      "model": "Airbus A321 (sharklets)",
+      "display_name": "A321",
+      "livery_name": "A321ceo",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 26,
+      "icao": "A332",
+      "iata": "332",
+      "model": "Airbus A330-200",
+      "display_name": "A330-200",
+      "livery_name": "A330-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 27,
+      "icao": "A332",
+      "iata": "33X",
+      "model": "Airbus A330-200 Freighter",
+      "display_name": "A330-200F",
+      "livery_name": "A330-200F",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 28,
+      "icao": "A333",
+      "iata": "333",
+      "model": "Airbus A330-300",
+      "display_name": "A330-300",
+      "livery_name": "A330-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 29,
+      "icao": "A333",
+      "iata": "33Y",
+      "model": "Airbus A330-300 Freighter",
+      "display_name": "A330-300F",
+      "livery_name": "A330-300F",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 30,
+      "icao": "A337",
+      "iata": "33B",
+      "model": "Airbus A330-700 \"BelugaXL\"",
+      "display_name": "BelugaXL",
+      "livery_name": "BelugaXL",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 31,
+      "icao": "A338",
+      "iata": "338",
+      "model": "Airbus A330-800",
+      "display_name": "A330-800",
+      "livery_name": "A330-800",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 32,
+      "icao": "A339",
+      "iata": "339",
+      "model": "Airbus A330-900",
+      "display_name": "A330-900",
+      "livery_name": "A330-900",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 33,
+      "icao": "A342",
+      "iata": "342",
+      "model": "Airbus A340-200",
+      "display_name": "A340-200",
+      "livery_name": "A340-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 34,
+      "icao": "A343",
+      "iata": "343",
+      "model": "Airbus A340-300",
+      "display_name": "A340-300",
+      "livery_name": "A340-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 35,
+      "icao": "A345",
+      "iata": "345",
+      "model": "Airbus A340-500",
+      "display_name": "A340-500",
+      "livery_name": "A340-500",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 36,
+      "icao": "A346",
+      "iata": "346",
+      "model": "Airbus A340-600",
+      "display_name": "A340-600",
+      "livery_name": "A340-600",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 37,
+      "icao": "A359",
+      "iata": "359",
+      "model": "Airbus A350-900",
+      "display_name": "A350-900",
+      "livery_name": "A350-900",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 38,
+      "icao": "A35K",
+      "iata": "351",
+      "model": "Airbus A350-1000",
+      "display_name": "A350-1000",
+      "livery_name": "A350-1000",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 39,
+      "icao": "A388",
+      "iata": "388",
+      "model": "Airbus A380-800",
+      "display_name": "A380-800",
+      "livery_name": "A380",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 40,
+      "icao": "A3ST",
+      "iata": "ABB",
+      "model": "Airbus A300-600ST \"Super Transporter\" / \"Beluga\"",
+      "display_name": "Beluga",
+      "livery_name": "Beluga",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 41,
+      "icao": "A400",
+      "iata": "AI4",
+      "model": "Airbus A400M Atlas",
+      "display_name": "A400M",
+      "livery_name": "A400M",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 42,
+      "icao": "A748",
+      "iata": "HS7",
+      "model": "Hawker Siddeley HS 748",
+      "display_name": "Hawker",
+      "livery_name": "HS748",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 43,
+      "icao": "AA5",
+      "iata": "",
+      "model": "Grumman AA-5",
+      "display_name": "Grumman AA-5",
+      "livery_name": "AA5",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 44,
+      "icao": "AC90",
+      "iata": "ACT",
+      "model": "Gulfstream/Rockwell (Aero) Turbo Commander 690",
+      "display_name": "C690",
+      "livery_name": "C690",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 45,
+      "icao": "AJ27",
+      "iata": "C27",
+      "model": "Comac ARJ21-700 / C909",
+      "display_name": "C909",
+      "livery_name": "C909",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 46,
+      "icao": "AN12",
+      "iata": "ANF",
+      "model": "Antonov An-12",
+      "display_name": "An-12",
+      "livery_name": "An-12",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 47,
+      "icao": "AN24",
+      "iata": "AN4",
+      "model": "Antonov An-24",
+      "display_name": "An-24",
+      "livery_name": "An-24",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 48,
+      "icao": "AN26",
+      "iata": "A26",
+      "model": "Antonov An-26",
+      "display_name": "An-26",
+      "livery_name": "An-26",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 49,
+      "icao": "AN28",
+      "iata": "A28",
+      "model": "Antonov An-28",
+      "display_name": "An-28",
+      "livery_name": "An-28",
+      "master_model_available": false,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 50,
+      "icao": "AN30",
+      "iata": "A30",
+      "model": "Antonov An-30",
+      "display_name": "An-30",
+      "livery_name": "An-30",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 51,
+      "icao": "AN32",
+      "iata": "A32",
+      "model": "Antonov An-32",
+      "display_name": "An-32",
+      "livery_name": "An-32",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 52,
+      "icao": "AN72",
+      "iata": "AN7",
+      "model": "Antonov An-72 / An-74",
+      "display_name": "An-72/74",
+      "livery_name": "An-72",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 53,
+      "icao": "AS50",
+      "iata": "",
+      "model": "Airbus Helicopters AS350",
+      "display_name": "Airbus Helicopters AS350",
+      "livery_name": "AS350",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 54,
+      "icao": "ASTR",
+      "iata": "",
+      "model": "Gulfstream G100",
+      "display_name": "Gulfstream G100",
+      "livery_name": "Gulf_G100",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 55,
+      "icao": "AT43",
+      "iata": "AT4",
+      "model": "Aerospatiale/Alenia ATR 42-300 / 320",
+      "display_name": "ATR 42-300",
+      "livery_name": "ATR42",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 56,
+      "icao": "AT45",
+      "iata": "AT5",
+      "model": "Aerospatiale/Alenia ATR 42-500",
+      "display_name": "ATR 42-500",
+      "livery_name": "ATR42",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 57,
+      "icao": "AT46",
+      "iata": "ATR",
+      "model": "Aerospatiale/Alenia ATR 42-600",
+      "display_name": "ATR 42-600",
+      "livery_name": "ATR42",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 58,
+      "icao": "AT72",
+      "iata": "AT7",
+      "model": "Aerospatiale/Alenia ATR 72-201/-202",
+      "display_name": "ATR 72-201",
+      "livery_name": "ATR72",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 59,
+      "icao": "AT73",
+      "iata": "ATR",
+      "model": "Aerospatiale/Alenia ATR 72-211/-212",
+      "display_name": "ATR 72-212",
+      "livery_name": "ATR72",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 60,
+      "icao": "AT75",
+      "iata": "ATR",
+      "model": "Aerospatiale/Alenia ATR 72-212A (500)",
+      "display_name": "ATR 72-212A",
+      "livery_name": "ATR72",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 61,
+      "icao": "AT76",
+      "iata": "ATR",
+      "model": "Aerospatiale/Alenia ATR 72-212A (600)",
+      "display_name": "ATR 72-214A",
+      "livery_name": "ATR72",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 62,
+      "icao": "ATP",
+      "iata": "ATP",
+      "model": "British Aerospace ATP",
+      "display_name": "Bae ATP",
+      "livery_name": "ATP",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 63,
+      "icao": "B190",
+      "iata": "BEH",
+      "model": "Beechcraft 1900",
+      "display_name": "1900",
+      "livery_name": "1900D",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 64,
+      "icao": "B37M",
+      "iata": "7M7",
+      "model": "Boeing 737 MAX 7",
+      "display_name": "B737 MAX 7",
+      "livery_name": "B737Max7",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 65,
+      "icao": "B38M",
+      "iata": "7M8",
+      "model": "Boeing 737 MAX 8",
+      "display_name": "B737 MAX 8",
+      "livery_name": "B737Max8",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 66,
+      "icao": "B39M",
+      "iata": "7M9",
+      "model": "Boeing 737 MAX 9",
+      "display_name": "B737 MAX 9",
+      "livery_name": "B737Max10",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 67,
+      "icao": "B3XM",
+      "iata": "7MJ",
+      "model": "Boeing 737 MAX 10",
+      "display_name": "B737 MAX 10",
+      "livery_name": "B737Max10",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 68,
+      "icao": "B407",
+      "iata": "",
+      "model": "Bell 407",
+      "display_name": "Bell 407",
+      "livery_name": "B407",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 69,
+      "icao": "B461",
+      "iata": "141",
+      "model": "BAe 146-100",
+      "display_name": "Bae 146-100",
+      "livery_name": "Bae146-200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 70,
+      "icao": "B462",
+      "iata": "142",
+      "model": "BAe 146-200",
+      "display_name": "Bae 146-200",
+      "livery_name": "Bae146-200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 71,
+      "icao": "B463",
+      "iata": "143",
+      "model": "BAe 146-300",
+      "display_name": "Bae 146-300",
+      "livery_name": "Bae 146-300",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 72,
+      "icao": "B52",
+      "iata": "—N/a",
+      "model": "Boeing B-52 Stratofortress",
+      "display_name": "B52",
+      "livery_name": "B52",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 73,
+      "icao": "B703",
+      "iata": "703",
+      "model": "Boeing 707",
+      "display_name": "B707",
+      "livery_name": "B707",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 74,
+      "icao": "B712",
+      "iata": "717",
+      "model": "Boeing 717",
+      "display_name": "B717",
+      "livery_name": "B717",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 75,
+      "icao": "B720",
+      "iata": "B72",
+      "model": "Boeing 720B",
+      "display_name": "B720B",
+      "livery_name": "B720B",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 76,
+      "icao": "B721",
+      "iata": "721",
+      "model": "Boeing 727-100",
+      "display_name": "B727-100",
+      "livery_name": "B727-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 77,
+      "icao": "B722",
+      "iata": "722",
+      "model": "Boeing 727-200",
+      "display_name": "B727-200",
+      "livery_name": "B727-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 78,
+      "icao": "B732",
+      "iata": "732",
+      "model": "Boeing 737-200",
+      "display_name": "B737-200",
+      "livery_name": "B737-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 79,
+      "icao": "B732",
+      "iata": "73L",
+      "model": "Boeing 737-200 Combi[citation needed]",
+      "display_name": "B737-200",
+      "livery_name": "B737-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 80,
+      "icao": "B732",
+      "iata": "73F",
+      "model": "Boeing 737-200 Freighter",
+      "display_name": "B737-200F",
+      "livery_name": "B737-200F",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 81,
+      "icao": "B733",
+      "iata": "733",
+      "model": "Boeing 737-300",
+      "display_name": "B737-300",
+      "livery_name": "B737-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 82,
+      "icao": "B733",
+      "iata": "73C",
+      "model": "Boeing 737-300 Winglets",
+      "display_name": "B737-300",
+      "livery_name": "B737-300W",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 83,
+      "icao": "B733",
+      "iata": "73Y",
+      "model": "Boeing 737-300 Freighter",
+      "display_name": "B737-300F",
+      "livery_name": "B737-300F",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 84,
+      "icao": "B734",
+      "iata": "734",
+      "model": "Boeing 737-400",
+      "display_name": "B737-400",
+      "livery_name": "B737-400",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 85,
+      "icao": "B734",
+      "iata": "73P",
+      "model": "Boeing 737-400 Freighter",
+      "display_name": "B737-400F",
+      "livery_name": "B737-400",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 86,
+      "icao": "B735",
+      "iata": "735",
+      "model": "Boeing 737-500",
+      "display_name": "B737-500",
+      "livery_name": "B737-500",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 87,
+      "icao": "B735",
+      "iata": "73E",
+      "model": "Boeing 737-500 Winglets",
+      "display_name": "B737-500",
+      "livery_name": "B737-500W",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 88,
+      "icao": "B736",
+      "iata": "736",
+      "model": "Boeing 737-600",
+      "display_name": "B737-600",
+      "livery_name": "B737-600",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 89,
+      "icao": "B737",
+      "iata": "73G",
+      "model": "Boeing 737-700 / Boeing 737-700ER",
+      "display_name": "B737-700",
+      "livery_name": "B737-700",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 90,
+      "icao": "B737",
+      "iata": "73W",
+      "model": "Boeing 737-700 Winglets",
+      "display_name": "B737-700",
+      "livery_name": "B737-700W",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 91,
+      "icao": "B738",
+      "iata": "738",
+      "model": "Boeing 737-800",
+      "display_name": "B737-800",
+      "livery_name": "B737-800",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 92,
+      "icao": "B738",
+      "iata": "73H",
+      "model": "Boeing 737-800 Winglets",
+      "display_name": "B737-800",
+      "livery_name": "B737-800W",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 93,
+      "icao": "B738",
+      "iata": "73U",
+      "model": "Boeing 737-800 Freighter",
+      "display_name": "B737-800F",
+      "livery_name": "B737-800F",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 94,
+      "icao": "B738",
+      "iata": "73K",
+      "model": "Boeing 737-800 Freighter Winglets",
+      "display_name": "B737-800F",
+      "livery_name": "B737-800FW",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 95,
+      "icao": "B739",
+      "iata": "739",
+      "model": "Boeing 737-900 / Boeing 737-900ER",
+      "display_name": "B737-900",
+      "livery_name": "B737-900",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 96,
+      "icao": "B739",
+      "iata": "73J",
+      "model": "Boeing 737-900 Winglets",
+      "display_name": "B737-900",
+      "livery_name": "B737-900W",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 97,
+      "icao": "B741",
+      "iata": "741",
+      "model": "Boeing 747-100",
+      "display_name": "B747-100",
+      "livery_name": "B747-100",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 98,
+      "icao": "B741",
+      "iata": "74T",
+      "model": "Boeing 747-100 Freighter",
+      "display_name": "B747-100F",
+      "livery_name": "B747-100F",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 99,
+      "icao": "B742",
+      "iata": "742",
+      "model": "Boeing 747-200",
+      "display_name": "B747-200",
+      "livery_name": "B747-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 100,
+      "icao": "B742",
+      "iata": "74X",
+      "model": "Boeing 747-200F",
+      "display_name": "B747-200F",
+      "livery_name": "B747-200F",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 101,
+      "icao": "B742",
+      "iata": "74C",
+      "model": "Boeing 747-200M",
+      "display_name": "B747-200M",
+      "livery_name": "B747-200M",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 102,
+      "icao": "B743",
+      "iata": "743",
+      "model": "Boeing 747-300",
+      "display_name": "B747-300",
+      "livery_name": "B747-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 103,
+      "icao": "B743",
+      "iata": "74D",
+      "model": "Boeing 747-300M",
+      "display_name": "B747-300M",
+      "livery_name": "B747-300M",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 104,
+      "icao": "B744",
+      "iata": "744",
+      "model": "Boeing 747-400 / Boeing 747-400ER",
+      "display_name": "B747-400",
+      "livery_name": "B747-400",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 105,
+      "icao": "B744",
+      "iata": "74Y",
+      "model": "Boeing 747-400F / Boeing 747-400ERF",
+      "display_name": "B747-400F",
+      "livery_name": "B747-400F",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 106,
+      "icao": "B744",
+      "iata": "74E",
+      "model": "Boeing 747-400M",
+      "display_name": "B747-400M",
+      "livery_name": "B747-400M",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 107,
+      "icao": "B748",
+      "iata": "74N",
+      "model": "Boeing 747-8F",
+      "display_name": "B747-8F",
+      "livery_name": "B747-8F",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 108,
+      "icao": "B748",
+      "iata": "74H",
+      "model": "Boeing 747-8I",
+      "display_name": "B747-8I",
+      "livery_name": "B747-8I",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 109,
+      "icao": "B74R",
+      "iata": "74R",
+      "model": "Boeing 747SR",
+      "display_name": "B747SR",
+      "livery_name": "B747SR",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 110,
+      "icao": "B74R",
+      "iata": "74V",
+      "model": "Boeing 747SR Freighter",
+      "display_name": "B747SR F",
+      "livery_name": "B747SR F",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 111,
+      "icao": "B74S",
+      "iata": "74L",
+      "model": "Boeing 747SP",
+      "display_name": "B747SP",
+      "livery_name": "B747SP",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 112,
+      "icao": "B752",
+      "iata": "752",
+      "model": "Boeing 757-200",
+      "display_name": "B757-200",
+      "livery_name": "B757-200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 113,
+      "icao": "B752",
+      "iata": "75W",
+      "model": "Boeing 757-200 Winglets[citation needed]",
+      "display_name": "B757-200",
+      "livery_name": "B757-200W",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 114,
+      "icao": "B752",
+      "iata": "75F",
+      "model": "Boeing 757F",
+      "display_name": "B757F",
+      "livery_name": "B757F",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 115,
+      "icao": "B753",
+      "iata": "753",
+      "model": "Boeing 757-300",
+      "display_name": "B757-300",
+      "livery_name": "B757-300",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 116,
+      "icao": "B762",
+      "iata": "762",
+      "model": "Boeing 767-200 / Boeing 767-200ER",
+      "display_name": "B767-200",
+      "livery_name": "B767-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 117,
+      "icao": "B762",
+      "iata": "76X",
+      "model": "Boeing 767-200 Freighter / Boeing 767-200ER",
+      "display_name": "B767-200F",
+      "livery_name": "B767-200F",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 118,
+      "icao": "B763",
+      "iata": "763",
+      "model": "Boeing 767-300 / Boeing 767-300ER",
+      "display_name": "B767-300",
+      "livery_name": "B767-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 119,
+      "icao": "B763",
+      "iata": "76W",
+      "model": "Boeing 767-300ER Winglets",
+      "display_name": "B767-300ER",
+      "livery_name": "B767-300W",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 120,
+      "icao": "B763",
+      "iata": "76Y",
+      "model": "Boeing 767-300 Freighter",
+      "display_name": "B767-300F",
+      "livery_name": "B767-300F",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 121,
+      "icao": "B764",
+      "iata": "764",
+      "model": "Boeing 767-400ER",
+      "display_name": "B767-400ER",
+      "livery_name": "B767-400",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 122,
+      "icao": "B772",
+      "iata": "772",
+      "model": "Boeing 777-200 / Boeing 777-200ER",
+      "display_name": "B777-200",
+      "livery_name": "B777-200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 123,
+      "icao": "B773",
+      "iata": "773",
+      "model": "Boeing 777-300",
+      "display_name": "B777-300",
+      "livery_name": "B777-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 124,
+      "icao": "B778",
+      "iata": "778",
+      "model": "Boeing 777-8",
+      "display_name": "B777-8",
+      "livery_name": "B777-8",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 125,
+      "icao": "B779",
+      "iata": "779",
+      "model": "Boeing 777-9",
+      "display_name": "B777-9",
+      "livery_name": "B777-9",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 126,
+      "icao": "B77L",
+      "iata": "77X",
+      "model": "Boeing 777-200 Freighter",
+      "display_name": "B777-200F",
+      "livery_name": "B777-200F",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 127,
+      "icao": "B77L",
+      "iata": "77L",
+      "model": "Boeing 777-200LR",
+      "display_name": "B777-200LR",
+      "livery_name": "B777-200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 128,
+      "icao": "B77W",
+      "iata": "77W",
+      "model": "Boeing 777-300ER",
+      "display_name": "B777-300ER",
+      "livery_name": "B777-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 129,
+      "icao": "B788",
+      "iata": "788",
+      "model": "Boeing 787-8",
+      "display_name": "B787-8",
+      "livery_name": "B787",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 130,
+      "icao": "B789",
+      "iata": "789",
+      "model": "Boeing 787-9",
+      "display_name": "B787-9",
+      "livery_name": "B787",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 131,
+      "icao": "B78X",
+      "iata": "781",
+      "model": "Boeing 787-10",
+      "display_name": "B787-10",
+      "livery_name": "B787",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 132,
+      "icao": "BA11",
+      "iata": "B11",
+      "model": "British Aerospace (BAC) One Eleven",
+      "display_name": "OneEleven",
+      "livery_name": "OneEleven",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 133,
+      "icao": "BCS1",
+      "iata": "221",
+      "model": "Bombardier CSeries CS100 / Airbus A220-100",
+      "display_name": "A220-100",
+      "livery_name": "A220-100",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 134,
+      "icao": "BCS3",
+      "iata": "223",
+      "model": "Bombardier CSeries CS300 / Airbus A220-300",
+      "display_name": "A220-300",
+      "livery_name": "A220-300",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 135,
+      "icao": "BE20",
+      "iata": "B20",
+      "model": "Beechcraft (Super) King Air 200",
+      "display_name": "King Air 200",
+      "livery_name": "KingAir200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 136,
+      "icao": "BE40",
+      "iata": "BE4",
+      "model": "Hawker 400",
+      "display_name": "Hawker 400",
+      "livery_name": "Hawker400",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 137,
+      "icao": "BE99",
+      "iata": "B99",
+      "model": "Beechcraft Model 99",
+      "display_name": "Model 99",
+      "livery_name": "Model99",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 138,
+      "icao": "BELF",
+      "iata": "SHB",
+      "model": "Shorts SC-5 Belfast",
+      "display_name": "Shorts SC-5",
+      "livery_name": "ShortsSC-5",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 139,
+      "icao": "BER2",
+      "iata": "—N/a",
+      "model": "Beriev Be-200 Altair",
+      "display_name": "Be-200",
+      "livery_name": "Be-200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 140,
+      "icao": "BLCF",
+      "iata": "74B",
+      "model": "Boeing 747-400 LCF Dreamlifter",
+      "display_name": "B747 LCF",
+      "livery_name": "B747 LCF",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 141,
+      "icao": "C130",
+      "iata": "LOH",
+      "model": "Lockheed L-182 / 282 / 382 (L-100) Hercules",
+      "display_name": "Hercules",
+      "livery_name": "Hercules",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 142,
+      "icao": "C17",
+      "iata": "C17",
+      "model": "Boeing C-17 Globemaster III",
+      "display_name": "C-17",
+      "livery_name": "C-17",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 143,
+      "icao": "C185",
+      "iata": "",
+      "model": "Cessna 185",
+      "display_name": "Cessna 185",
+      "livery_name": "Cessna185",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 144,
+      "icao": "C208",
+      "iata": "C08",
+      "model": "Cessna 208 Caravan",
+      "display_name": "Cessna 208",
+      "livery_name": "Cessna208",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 145,
+      "icao": "C212",
+      "iata": "CS2",
+      "model": "CASA / IPTN 212 Aviocar",
+      "display_name": "Aviocar",
+      "livery_name": "Aviocar",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 146,
+      "icao": "C25A",
+      "iata": "CNJ",
+      "model": "Cessna Citation CJ2",
+      "display_name": "Citation CJ2",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 147,
+      "icao": "C25B",
+      "iata": "CNJ",
+      "model": "Cessna Citation CJ3",
+      "display_name": "Citation CJ2",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 148,
+      "icao": "C25C",
+      "iata": "CNJ",
+      "model": "Cessna Citation CJ4",
+      "display_name": "Citation CJ2",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 149,
+      "icao": "C25M",
+      "iata": "",
+      "model": "Cessna 525 Citation M2",
+      "display_name": "Citation M2",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 150,
+      "icao": "C30J",
+      "iata": "LOH",
+      "model": "Lockheed Martin C-130J Hercules",
+      "display_name": "C-130J",
+      "livery_name": "C-130J",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 151,
+      "icao": "C408",
+      "iata": "CS4",
+      "model": "Cessna 408 SkyCourier",
+      "display_name": "SkyCourier",
+      "livery_name": "SkyCourier",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 152,
+      "icao": "C500",
+      "iata": "CNJ",
+      "model": "Cessna Citation I",
+      "display_name": "Citation I",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 153,
+      "icao": "C510",
+      "iata": "CNJ",
+      "model": "Cessna Citation Mustang",
+      "display_name": "Citation Mustang",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 154,
+      "icao": "C525",
+      "iata": "CNJ",
+      "model": "Cessna CitationJet",
+      "display_name": "CitationJet",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 155,
+      "icao": "C550",
+      "iata": "CNJ",
+      "model": "Cessna Citation II",
+      "display_name": "Citation II",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 156,
+      "icao": "C560",
+      "iata": "CNJ",
+      "model": "Cessna Citation V",
+      "display_name": "Citation V",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 157,
+      "icao": "C56X",
+      "iata": "CNJ",
+      "model": "Cessna Citation Excel",
+      "display_name": "Citation Excel",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 158,
+      "icao": "C5M",
+      "iata": "",
+      "model": "Lockheed C-5M Super Galaxy",
+      "display_name": "Super Galaxy",
+      "livery_name": "SuperGalaxy",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 159,
+      "icao": "C650",
+      "iata": "CNJ",
+      "model": "Cessna Citation III, VI, VII",
+      "display_name": "VI, VII",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 160,
+      "icao": "C680",
+      "iata": "CNJ",
+      "model": "Cessna Citation Sovereign",
+      "display_name": "Citation Sovereign",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 161,
+      "icao": "C68A",
+      "iata": "CNJ",
+      "model": "Cessna Citation Latitude",
+      "display_name": "Citation Latitude",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 162,
+      "icao": "C700",
+      "iata": "CNJ",
+      "model": "Cessna Citation Longitude",
+      "display_name": "Citation Longitude",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 163,
+      "icao": "C750",
+      "iata": "CNJ",
+      "model": "Cessna Citation X",
+      "display_name": "Citation X",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 164,
+      "icao": "C919",
+      "iata": "919",
+      "model": "Comac C919",
+      "display_name": "Comac C919",
+      "livery_name": "C919",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 165,
+      "icao": "CL2T",
+      "iata": "",
+      "model": "Bombardier 415",
+      "display_name": "Bombardier 415",
+      "livery_name": "Bomb415",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 166,
+      "icao": "CL30",
+      "iata": "CL3",
+      "model": "Bombardier BD-100 Challenger 300",
+      "display_name": "BD-100 Challenger 300",
+      "livery_name": "CL300",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 167,
+      "icao": "CL35",
+      "iata": "CL3",
+      "model": "Bombardier BD-100 Challenger 350",
+      "display_name": "BD-100 Challenger 350",
+      "livery_name": "CL300",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 168,
+      "icao": "CL60",
+      "iata": "CCJ",
+      "model": "Canadair Challenger 600",
+      "display_name": "Canadair Challenger 600",
+      "livery_name": "CL600",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 169,
+      "icao": "CLON",
+      "iata": "",
+      "model": "Cavalon",
+      "display_name": "Cavalon",
+      "livery_name": "Cavalon",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 170,
+      "icao": "CN35",
+      "iata": "CS5",
+      "model": "CASA/IPTN CN-235",
+      "display_name": "IPTN CN-235",
+      "livery_name": "CN-235",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 171,
+      "icao": "CRJ1",
+      "iata": "CR1",
+      "model": "Canadair Regional Jet 100",
+      "display_name": "Regional Jet 100",
+      "livery_name": "CRJ100",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 172,
+      "icao": "CRJ2",
+      "iata": "CR2",
+      "model": "Canadair Regional Jet 200",
+      "display_name": "Regional Jet 200",
+      "livery_name": "CRJ200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 173,
+      "icao": "CRJ7",
+      "iata": "CR7",
+      "model": "Canadair Regional Jet 700",
+      "display_name": "CRJ700",
+      "livery_name": "CRJ700",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 174,
+      "icao": "CRJ9",
+      "iata": "CR9",
+      "model": "Canadair Regional Jet 900",
+      "display_name": "Regional Jet 900",
+      "livery_name": "CRJ900",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 175,
+      "icao": "CRJX",
+      "iata": "CRK",
+      "model": "Canadair Regional Jet 1000",
+      "display_name": "Regional Jet 1000",
+      "livery_name": "CRJ1000",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 176,
+      "icao": "CVLT",
+      "iata": "CV5",
+      "model": "Convair CV-580, Convair CV-600, Convair CV-640",
+      "display_name": "Convair CV-640",
+      "livery_name": "CV-640",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 177,
+      "icao": "D228",
+      "iata": "D28",
+      "model": "Dornier 228",
+      "display_name": "Dornier 228",
+      "livery_name": "Dornier228",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 178,
+      "icao": "D328",
+      "iata": "D38",
+      "model": "Fairchild Dornier Do.328",
+      "display_name": "Dornier Do.328",
+      "livery_name": "Dorner328",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 179,
+      "icao": "DC10",
+      "iata": "D11",
+      "model": "Douglas DC-10-10 / -15 Passenger",
+      "display_name": "DC-10-10 / -15 Passenger",
+      "livery_name": "DC-10-10",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 180,
+      "icao": "DC10",
+      "iata": "D1X",
+      "model": "Douglas DC-10-10 Freighter",
+      "display_name": "DC-10-10 Freighter",
+      "livery_name": "DC-10-10F",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 181,
+      "icao": "DC10",
+      "iata": "D1Y",
+      "model": "Douglas DC-10-30 / -40 Freighter",
+      "display_name": "DC-10-30 / -40 Freighter",
+      "livery_name": "DC-10-30F",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 182,
+      "icao": "DC10",
+      "iata": "D1C",
+      "model": "Douglas DC-10-30 / -40 Passenger",
+      "display_name": "DC-10-30 / -40 Passenger",
+      "livery_name": "DC-10-30",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 183,
+      "icao": "DC10",
+      "iata": "D1M",
+      "model": "Douglas DC-10-30 Combi",
+      "display_name": "DC-10-30 Combi",
+      "livery_name": "DC10-30C",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 184,
+      "icao": "DC85",
+      "iata": "D8T",
+      "model": "Douglas DC-8-50",
+      "display_name": "Douglas DC-8-50",
+      "livery_name": "DC-8-50",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 185,
+      "icao": "DC86",
+      "iata": "D8L",
+      "model": "Douglas DC-8-62",
+      "display_name": "Douglas DC-8-62",
+      "livery_name": "DC-8-62",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 186,
+      "icao": "DC87",
+      "iata": "D8Q",
+      "model": "Douglas DC-8-72",
+      "display_name": "Douglas DC-8-72",
+      "livery_name": "DC-8-72",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 187,
+      "icao": "DC91",
+      "iata": "D91",
+      "model": "Douglas DC-9-10",
+      "display_name": "Douglas DC-9-10",
+      "livery_name": "DC-9-10",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 188,
+      "icao": "DC92",
+      "iata": "D92",
+      "model": "Douglas DC-9-20",
+      "display_name": "Douglas DC-9-20",
+      "livery_name": "DC-9-20",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 189,
+      "icao": "DC93",
+      "iata": "D93",
+      "model": "Douglas DC-9-30",
+      "display_name": "Douglas DC-9-30",
+      "livery_name": "DC-9-30",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 190,
+      "icao": "DC94",
+      "iata": "D94",
+      "model": "Douglas DC-9-40",
+      "display_name": "Douglas DC-9-40",
+      "livery_name": "DC-9-40",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 191,
+      "icao": "DC95",
+      "iata": "D95",
+      "model": "Douglas DC-9-50",
+      "display_name": "Douglas DC-9-50",
+      "livery_name": "DC-9-50",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 192,
+      "icao": "DH8A",
+      "iata": "DH1",
+      "model": "De Havilland Canada DHC-8-100 Dash 8 / 8Q",
+      "display_name": "DHC-8-100",
+      "livery_name": "DHC-8-100",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 193,
+      "icao": "DH8B",
+      "iata": "DH2",
+      "model": "De Havilland Canada DHC-8-200 Dash 8 / 8Q",
+      "display_name": "DHC-8-200",
+      "livery_name": "DHC-8-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 194,
+      "icao": "DH8C",
+      "iata": "DH3",
+      "model": "De Havilland Canada DHC-8-300 Dash 8 / 8Q",
+      "display_name": "DHC-8-300",
+      "livery_name": "DHC-8-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 195,
+      "icao": "DH8D",
+      "iata": "DH4",
+      "model": "De Havilland Canada DHC-8-400 Dash 8Q",
+      "display_name": "DHC-8-400",
+      "livery_name": "DHC-8-400",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 196,
+      "icao": "DHC5",
+      "iata": "DHC",
+      "model": "De Havilland Canada DHC-5 Buffalo",
+      "display_name": "Buffalo",
+      "livery_name": "Buffalo",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 197,
+      "icao": "DHC6",
+      "iata": "DHT",
+      "model": "De Havilland Canada DHC-6 Twin Otter",
+      "display_name": "Twin Otter",
+      "livery_name": "TwinOtter",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 198,
+      "icao": "DHC7",
+      "iata": "DH7",
+      "model": "De Havilland Canada DHC-7 Dash 7",
+      "display_name": "Dash 7",
+      "livery_name": "Dash7",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 199,
+      "icao": "E110",
+      "iata": "EMB",
+      "model": "Embraer EMB 110 Bandeirante",
+      "display_name": "EMB 110",
+      "livery_name": "EMB110",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 200,
+      "icao": "E120",
+      "iata": "EM2",
+      "model": "Embraer EMB 120 Brasilia",
+      "display_name": "EMB 120",
+      "livery_name": "EMB120",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 201,
+      "icao": "E135",
+      "iata": "ER3",
+      "model": "Embraer RJ135",
+      "display_name": "ERJ135",
+      "livery_name": "ERJ135",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 202,
+      "icao": "E135",
+      "iata": "ERD",
+      "model": "Embraer RJ140",
+      "display_name": "ERJ140",
+      "livery_name": "ERJ140",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 203,
+      "icao": "E145",
+      "iata": "ER4",
+      "model": "Embraer RJ145",
+      "display_name": "ERJ145",
+      "livery_name": "ERJ145",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 204,
+      "icao": "E145",
+      "iata": "",
+      "model": "Airbus Helicopters EC145",
+      "display_name": "Airbus Helicopters EC145",
+      "livery_name": "EC145",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 205,
+      "icao": "E170",
+      "iata": "E70",
+      "model": "Embraer 170",
+      "display_name": "E170",
+      "livery_name": "E170",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 206,
+      "icao": "E190",
+      "iata": "E90",
+      "model": "Embraer 190 / Lineage 1000",
+      "display_name": "E190",
+      "livery_name": "E190",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 207,
+      "icao": "E195",
+      "iata": "E95",
+      "model": "Embraer 195",
+      "display_name": "E195",
+      "livery_name": "E195",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 208,
+      "icao": "E290",
+      "iata": "290",
+      "model": "Embraer E190-E2",
+      "display_name": "E190-E2",
+      "livery_name": "E190-E2",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 209,
+      "icao": "E295",
+      "iata": "295",
+      "model": "Embraer E195-E2",
+      "display_name": "E195-E2",
+      "livery_name": "E195-E2",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 210,
+      "icao": "E35L",
+      "iata": "ER3",
+      "model": "Embraer Legacy 600 / Legacy 650",
+      "display_name": "Legacy 600 / Legacy 650",
+      "livery_name": "Legacy600",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 211,
+      "icao": "E50P",
+      "iata": "EP1",
+      "model": "Embraer Phenom 100",
+      "display_name": "Embraer Phenom 100",
+      "livery_name": "Phenom100",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 212,
+      "icao": "E545",
+      "iata": "E54",
+      "model": "Embraer Legacy 450 / Praetor 500",
+      "display_name": "Legacy 450 / Praetor 500",
+      "livery_name": "Legacy450",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 213,
+      "icao": "E550",
+      "iata": "E55",
+      "model": "Embraer Legacy 500 / Praetor 600",
+      "display_name": "Legacy 500 / Praetor 600",
+      "livery_name": "Legacy500",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 214,
+      "icao": "E55P",
+      "iata": "EP3",
+      "model": "Embraer Phenom 300",
+      "display_name": "Embraer Phenom 300",
+      "livery_name": "Phenom300",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 215,
+      "icao": "E75L",
+      "iata": "E7W",
+      "model": "Embraer 175 (long wing)",
+      "display_name": "E175",
+      "livery_name": "E175",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 216,
+      "icao": "E75S",
+      "iata": "E75",
+      "model": "Embraer 175 (short wing)",
+      "display_name": "E175",
+      "livery_name": "E175",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 217,
+      "icao": "EA50",
+      "iata": "EA5",
+      "model": "Eclipse 500",
+      "display_name": "Eclipse 500",
+      "livery_name": "Eclipse500",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 218,
+      "icao": "EC35",
+      "iata": "",
+      "model": "Airbus Helicopters EC135",
+      "display_name": "Airbus Helicopters EC135",
+      "livery_name": "EC135",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 219,
+      "icao": "F100",
+      "iata": "100",
+      "model": "Fokker 100",
+      "display_name": "Fokker 100",
+      "livery_name": "Fokker100",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 220,
+      "icao": "F27",
+      "iata": "F27",
+      "model": "Fokker F27 Friendship",
+      "display_name": "F27 Friendship",
+      "livery_name": "F27",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 221,
+      "icao": "F28",
+      "iata": "F21",
+      "model": "Fokker F28 Fellowship",
+      "display_name": "F28 Fellowship",
+      "livery_name": "F28",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 222,
+      "icao": "F2TH",
+      "iata": "D20",
+      "model": "Dassault Falcon 2000",
+      "display_name": "Falcon 2000",
+      "livery_name": "Falcon2000",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 223,
+      "icao": "F406",
+      "iata": "CNT",
+      "model": "Reims-Cessna F406 Caravan II",
+      "display_name": "Caravan II",
+      "livery_name": "CaravanII",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 224,
+      "icao": "F50",
+      "iata": "F50",
+      "model": "Fokker 50",
+      "display_name": "Fokker 50",
+      "livery_name": "Fokker50",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 225,
+      "icao": "F70",
+      "iata": "F70",
+      "model": "Fokker 70",
+      "display_name": "Fokker 70",
+      "livery_name": "Fokker70",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 226,
+      "icao": "F900",
+      "iata": "DF9",
+      "model": "Dassault Falcon 900",
+      "display_name": "Dassault Falcon 900",
+      "livery_name": "Falcon900",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 227,
+      "icao": "FA50",
+      "iata": "DF3",
+      "model": "Dassault Falcon 50",
+      "display_name": "Dassault Falcon 50",
+      "livery_name": "Falcon50",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 228,
+      "icao": "FA6X",
+      "iata": "DF6",
+      "model": "Dassault Falcon 6X",
+      "display_name": "Falcon 6X",
+      "livery_name": "Falcon6X",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 229,
+      "icao": "FA7X",
+      "iata": "DF7",
+      "model": "Dassault Falcon 7X",
+      "display_name": "Falcon 7X",
+      "livery_name": "Falcon7X",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 230,
+      "icao": "G159",
+      "iata": "GRS",
+      "model": "Gulfstream Aerospace G-159 Gulfstream I",
+      "display_name": "Gulfstream I",
+      "livery_name": "Gulf_I",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 231,
+      "icao": "G280",
+      "iata": "GR3",
+      "model": "Gulfstream G280",
+      "display_name": "Gulfstream G280",
+      "livery_name": "Gulf_G280",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 232,
+      "icao": "G73T",
+      "iata": "GRM",
+      "model": "Grumman G-73 Turbo Mallard",
+      "display_name": "G-73",
+      "livery_name": "G-73",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 233,
+      "icao": "GA5C",
+      "iata": "",
+      "model": "Gulfstream GVII-500",
+      "display_name": "Gulfstream G500",
+      "livery_name": "Gulf_G500",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 234,
+      "icao": "GA7C",
+      "iata": "GL7",
+      "model": "Gulfstream G700",
+      "display_name": "Gulfstream G700",
+      "livery_name": "Gulf_G700",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 235,
+      "icao": "GALX",
+      "iata": "",
+      "model": "Gulfstream G200",
+      "display_name": "Gulfstream G200",
+      "livery_name": "Gulf_G200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 236,
+      "icao": "GL5T",
+      "iata": "CCX",
+      "model": "Bombardier Global 5000",
+      "display_name": "Global 5000",
+      "livery_name": "Global 5000",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 237,
+      "icao": "GLEX",
+      "iata": "CCX",
+      "model": "Bombardier Global Express / Raytheon Sentinel",
+      "display_name": "Raytheon Sentinel",
+      "livery_name": "Sentinel",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 238,
+      "icao": "GLF4",
+      "iata": "GJ4",
+      "model": "Gulfstream IV",
+      "display_name": "Gulfstream IV",
+      "livery_name": "Gulf_IV",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 239,
+      "icao": "GLF5",
+      "iata": "GJ5",
+      "model": "Gulfstream V",
+      "display_name": "Gulfstream V",
+      "livery_name": "Gulf_V",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 240,
+      "icao": "GLF6",
+      "iata": "GJ6",
+      "model": "Gulfstream G650",
+      "display_name": "Gulfstream G650",
+      "livery_name": "Gulf_G650",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 241,
+      "icao": "H25B",
+      "iata": "H25",
+      "model": "British Aerospace 125 series / Hawker/Raytheon 700/800/800XP/850/900",
+      "display_name": "Hawker",
+      "livery_name": "Hawker",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 242,
+      "icao": "H25C",
+      "iata": "H25",
+      "model": "British Aerospace 125-1000 series / Hawker/Raytheon 1000",
+      "display_name": "Hawker 1000",
+      "livery_name": "Hawker1000",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 243,
+      "icao": "H500",
+      "iata": "",
+      "model": "MD Helicopters MD 500",
+      "display_name": "MD 500",
+      "livery_name": "MD500",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 244,
+      "icao": "HDJT",
+      "iata": "HHJ",
+      "model": "Honda HA-420",
+      "display_name": "Honda HA-420",
+      "livery_name": "HA-420",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 245,
+      "icao": "I114",
+      "iata": "I14",
+      "model": "Ilyushin Il-114",
+      "display_name": "Il-114",
+      "livery_name": "Il-114",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 246,
+      "icao": "IL18",
+      "iata": "IL8",
+      "model": "Ilyushin Il-18",
+      "display_name": "Il-18",
+      "livery_name": "Il-18",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 247,
+      "icao": "IL62",
+      "iata": "IL6",
+      "model": "Ilyushin Il-62",
+      "display_name": "Il-62",
+      "livery_name": "Il-62",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 248,
+      "icao": "IL76",
+      "iata": "IL7",
+      "model": "Ilyushin Il-76",
+      "display_name": "Il-76",
+      "livery_name": "Il-76",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 249,
+      "icao": "IL86",
+      "iata": "ILW",
+      "model": "Ilyushin Il-86",
+      "display_name": "Il-86",
+      "livery_name": "Il-86",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 250,
+      "icao": "IL96",
+      "iata": "I93",
+      "model": "Ilyushin Il-96",
+      "display_name": "Il-96",
+      "livery_name": "Il-96",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 251,
+      "icao": "IR23",
+      "iata": "",
+      "model": "Romanian IAR-823",
+      "display_name": "IAR-823",
+      "livery_name": "IAR823",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 252,
+      "icao": "J328",
+      "iata": "FRJ",
+      "model": "Fairchild Dornier 328JET",
+      "display_name": "Dornier 328JET",
+      "livery_name": "Dornier328Jet",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 253,
+      "icao": "JS31",
+      "iata": "J31",
+      "model": "British Aerospace Jetstream 31",
+      "display_name": "Jetstream 31",
+      "livery_name": "Jetstream31",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 254,
+      "icao": "JS32",
+      "iata": "J32",
+      "model": "British Aerospace Jetstream 32",
+      "display_name": "Jetstream 32",
+      "livery_name": "Jetstream32",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 255,
+      "icao": "JS41",
+      "iata": "J41",
+      "model": "British Aerospace Jetstream 41",
+      "display_name": "Jetstream 41",
+      "livery_name": "Jetstream41",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 256,
+      "icao": "K100",
+      "iata": "",
+      "model": "Daher Kodiak 100",
+      "display_name": "Kodiak 100",
+      "livery_name": "Kodiak100",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 257,
+      "icao": "K35R",
+      "iata": "K35",
+      "model": "Boeing KC-135 Stratotanker",
+      "display_name": "KC-135",
+      "livery_name": "KC-135",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 258,
+      "icao": "L101",
+      "iata": "L10",
+      "model": "Lockheed L-1011 Tristar",
+      "display_name": "L-1011",
+      "livery_name": "L-1011",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 259,
+      "icao": "L188",
+      "iata": "LOE",
+      "model": "Lockheed L-188 Electra",
+      "display_name": "L-188 Electra",
+      "livery_name": "L-188",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 260,
+      "icao": "L410",
+      "iata": "L4T",
+      "model": "Let 410 Turbolet",
+      "display_name": "Let 410 Turbolet",
+      "livery_name": "Let410",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 261,
+      "icao": "LJ35",
+      "iata": "LRJ",
+      "model": "Learjet 35 / 36 / C-21A",
+      "display_name": "C-21A",
+      "livery_name": "C-21A",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 262,
+      "icao": "LJ60",
+      "iata": "LRJ",
+      "model": "Learjet 60",
+      "display_name": "Learjet 60",
+      "livery_name": "Learjet60",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 263,
+      "icao": "M20P",
+      "iata": "",
+      "model": "Mooney M-20",
+      "display_name": "MooneyM-20",
+      "livery_name": "M-20",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 264,
+      "icao": "MD11",
+      "iata": "M11",
+      "model": "McDonnell Douglas MD-11",
+      "display_name": "Douglas MD-11",
+      "livery_name": "MD-11",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 265,
+      "icao": "MD11",
+      "iata": "M1M",
+      "model": "McDonnell Douglas MD-11C",
+      "display_name": "MD-11C",
+      "livery_name": "MD-11",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 266,
+      "icao": "MD11",
+      "iata": "M1F",
+      "model": "McDonnell Douglas MD-11F",
+      "display_name": "MD-11F",
+      "livery_name": "MD-11",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 267,
+      "icao": "MD81",
+      "iata": "M81",
+      "model": "McDonnell Douglas MD-81",
+      "display_name": "Douglas MD-81",
+      "livery_name": "MD-80",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 268,
+      "icao": "MD82",
+      "iata": "M82",
+      "model": "McDonnell Douglas MD-82",
+      "display_name": "Douglas MD-82",
+      "livery_name": "MD-80",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 269,
+      "icao": "MD83",
+      "iata": "M83",
+      "model": "McDonnell Douglas MD-83",
+      "display_name": "Douglas MD-83",
+      "livery_name": "MD-80",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 270,
+      "icao": "MD87",
+      "iata": "M87",
+      "model": "McDonnell Douglas MD-87",
+      "display_name": "Douglas MD-87",
+      "livery_name": "MD-87",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 271,
+      "icao": "MD88",
+      "iata": "M88",
+      "model": "McDonnell Douglas MD-88",
+      "display_name": "Douglas MD-88",
+      "livery_name": "MD-87",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 272,
+      "icao": "MD90",
+      "iata": "M90",
+      "model": "McDonnell Douglas MD-90",
+      "display_name": "Douglas MD-90",
+      "livery_name": "MD-87",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 273,
+      "icao": "MU2",
+      "iata": "MU2",
+      "model": "Mitsubishi Mu-2",
+      "display_name": "Mu-2",
+      "livery_name": "Mu-2",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 274,
+      "icao": "N262",
+      "iata": "ND2",
+      "model": "Aerospatiale (Nord) 262",
+      "display_name": "Aerosp. 262",
+      "livery_name": "Aero262",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 275,
+      "icao": "NOMA",
+      "iata": "CD2",
+      "model": "Government Aircraft Factories N22B / N24A Nomad",
+      "display_name": "GAF Nomad",
+      "livery_name": "Nomad",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 276,
+      "icao": "P180",
+      "iata": "P18",
+      "model": "Piaggio P.180 Avanti",
+      "display_name": "P.180 Avanti",
+      "livery_name": "P180",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 277,
+      "icao": "P28R",
+      "iata": "",
+      "model": "Piper PA-28R",
+      "display_name": "PA-28R",
+      "livery_name": "PA-28R",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 278,
+      "icao": "P8",
+      "iata": "",
+      "model": "Boeing P-8 Poseidon",
+      "display_name": "P-8 Poseidon",
+      "livery_name": "P-8",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 279,
+      "icao": "PA12",
+      "iata": "",
+      "model": "Piper PA-12",
+      "display_name": "Piper PA-12",
+      "livery_name": "PA-12",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 280,
+      "icao": "PA18",
+      "iata": "",
+      "model": "Piper PA-18",
+      "display_name": "Piper PA-18",
+      "livery_name": "PA-18",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 281,
+      "icao": "PAY2",
+      "iata": "PY2",
+      "model": "Piper Cheyenne 2",
+      "display_name": "Piper Cheyenne 2",
+      "livery_name": "Cheyenne",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 282,
+      "icao": "PC12",
+      "iata": "PL2",
+      "model": "Pilatus PC-12",
+      "display_name": "PC-12",
+      "livery_name": "PC-12",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 283,
+      "icao": "PC24",
+      "iata": "PL4",
+      "model": "Pilatus PC-24",
+      "display_name": "PC-24",
+      "livery_name": "PC-24",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 284,
+      "icao": "R22",
+      "iata": "",
+      "model": "Robinson R22",
+      "display_name": "Robinson R22",
+      "livery_name": "R22",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 285,
+      "icao": "R44",
+      "iata": "",
+      "model": "Robinson R44",
+      "display_name": "Robinson R44",
+      "livery_name": "R44",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 286,
+      "icao": "R66",
+      "iata": "",
+      "model": "Robinson R66",
+      "display_name": "Robinson R66",
+      "livery_name": "RA66",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 287,
+      "icao": "RJ1H",
+      "iata": "AR1",
+      "model": "Avro RJ100",
+      "display_name": "Avro RJ100",
+      "livery_name": "RJ100",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 288,
+      "icao": "RJ70",
+      "iata": "AR7",
+      "model": "Avro RJ70",
+      "display_name": "Avro RJ70",
+      "livery_name": "RJ70",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 289,
+      "icao": "RJ85",
+      "iata": "AR8",
+      "model": "Avro RJ85",
+      "display_name": "Avro RJ85",
+      "livery_name": "RJ85",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 290,
+      "icao": "S22T",
+      "iata": "",
+      "model": "Cirrus SR22T",
+      "display_name": "SR22T",
+      "livery_name": "SR22T",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 291,
+      "icao": "S601",
+      "iata": "NDC",
+      "model": "Aerospatiale SN.601 Corvette",
+      "display_name": "SN.601 Corvette",
+      "livery_name": "Corvette",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 292,
+      "icao": "SB20",
+      "iata": "S20",
+      "model": "Saab 2000",
+      "display_name": "Saab 2000",
+      "livery_name": "Saab2000",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 293,
+      "icao": "SC7",
+      "iata": "SHS",
+      "model": "Shorts SC-7 Skyvan",
+      "display_name": "SC-7 Skyvan",
+      "livery_name": "Skyvan",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 294,
+      "icao": "SF34",
+      "iata": "SF3",
+      "model": "Saab SF340A/B",
+      "display_name": "Saab 340",
+      "livery_name": "S340",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 295,
+      "icao": "SH33",
+      "iata": "SH3",
+      "model": "Shorts SD.330",
+      "display_name": "Shorts SD.330",
+      "livery_name": "Shorts330",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 296,
+      "icao": "SH36",
+      "iata": "SH6",
+      "model": "Shorts SD.360",
+      "display_name": "Shorts SD.360",
+      "livery_name": "Shorts360",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 297,
+      "icao": "SLG4",
+      "iata": "",
+      "model": "Sling 4",
+      "display_name": "Sling 4",
+      "livery_name": "Sling4",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 298,
+      "icao": "SR20",
+      "iata": "",
+      "model": "Cirrus SR20",
+      "display_name": "SR20",
+      "livery_name": "SR20",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 299,
+      "icao": "SR22",
+      "iata": "",
+      "model": "Cirrus SR22",
+      "display_name": "SR22",
+      "livery_name": "SR22",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 300,
+      "icao": "SU95",
+      "iata": "SU9",
+      "model": "Sukhoi Superjet 100-95",
+      "display_name": "Sukhoi Superjet 100-95",
+      "livery_name": "Superjet100",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 301,
+      "icao": "SW4",
+      "iata": "SW4",
+      "model": "Fairchild Swearingen Metroliner",
+      "display_name": "Swearingen Metroliner",
+      "livery_name": "Metroliner",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 302,
+      "icao": "T134",
+      "iata": "TU3",
+      "model": "Tupolev Tu-134",
+      "display_name": "Tupolev Tu-134",
+      "livery_name": "Tu-134",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 303,
+      "icao": "T154",
+      "iata": "TU5",
+      "model": "Tupolev Tu-154",
+      "display_name": "Tupolev Tu-154",
+      "livery_name": "Tu-154",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 304,
+      "icao": "T204",
+      "iata": "T20",
+      "model": "Tupolev Tu-204 / Tu-214",
+      "display_name": "Tu-204 / Tu-214",
+      "livery_name": "Tu-204",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 305,
+      "icao": "TOBA",
+      "iata": "",
+      "model": "TB-10 Tobago",
+      "display_name": "TB-10",
+      "livery_name": "TB-10",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 306,
+      "icao": "WW24",
+      "iata": "WWP",
+      "model": "Israel Aircraft Industries 1124 Westwind",
+      "display_name": "1124 Westwind",
+      "livery_name": "1124Westwind",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 307,
+      "icao": "Y12",
+      "iata": "YN2",
+      "model": "Harbin Y-12",
+      "display_name": "Harbin Y-12",
+      "livery_name": "Y-12",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 308,
+      "icao": "YK40",
+      "iata": "YK4",
+      "model": "Yakovlev Yak-40",
+      "display_name": "Yakovlev Yak-40",
+      "livery_name": "Yak-40",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 309,
+      "icao": "YK42",
+      "iata": "YK2",
+      "model": "Yakovlev Yak-42",
+      "display_name": "Yakovlev Yak-42",
+      "livery_name": "Yak-42",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 310,
+      "icao": "YS11",
+      "iata": "YS1",
+      "model": "NAMC YS-11",
+      "display_name": "NAMC YS-11",
+      "livery_name": "YS-11",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": 311,
+      "icao": "EC45",
+      "iata": "",
+      "model": "Airbus H145",
+      "display_name": "Airbus H145",
+      "livery_name": "EC45",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 312,
+      "icao": "C152",
+      "iata": "",
+      "model": "Cessna 152",
+      "display_name": "Cessna 152",
+      "livery_name": "C152",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    {
+      "row": 313,
+      "icao": "P28A",
+      "iata": "",
+      "model": "Piper PA-28R",
+      "display_name": "Piper PA-28",
+      "livery_name": "PA-28",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    {
+      "row": null,
+      "icao": "BALL",
+      "iata": "",
+      "model": "Hot Air Balloon",
+      "display_name": "Hot Air Balloon",
+      "livery_name": "BALL",
+      "master_model_available": null,
+      "unknown_livery_available": null
+    }
+  ],
+  "icao_map": {
+    "B190": {
+      "row": 63,
+      "icao": "B190",
+      "iata": "BEH",
+      "model": "Beechcraft 1900",
+      "display_name": "1900",
+      "livery_name": "1900D",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "WW24": {
+      "row": 306,
+      "icao": "WW24",
+      "iata": "WWP",
+      "model": "Israel Aircraft Industries 1124 Westwind",
+      "display_name": "1124 Westwind",
+      "livery_name": "1124Westwind",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "NOMA": {
+      "row": 275,
+      "icao": "NOMA",
+      "iata": "CD2",
+      "model": "Government Aircraft Factories N22B / N24A Nomad",
+      "display_name": "GAF Nomad",
+      "livery_name": "Nomad",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "BCS1": {
+      "row": 133,
+      "icao": "BCS1",
+      "iata": "221",
+      "model": "Bombardier CSeries CS100 / Airbus A220-100",
+      "display_name": "A220-100",
+      "livery_name": "A220-100",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "BCS3": {
+      "row": 134,
+      "icao": "BCS3",
+      "iata": "223",
+      "model": "Bombardier CSeries CS300 / Airbus A220-300",
+      "display_name": "A220-300",
+      "livery_name": "A220-300",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "A30B": {
+      "row": 15,
+      "icao": "A30B",
+      "iata": "AB4",
+      "model": "Airbus A300B2, A300B4 and A300C4",
+      "display_name": "A300",
+      "livery_name": "A300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A306": {
+      "row": 13,
+      "icao": "A306",
+      "iata": "AB6",
+      "model": "Airbus A300-600",
+      "display_name": "A300-600",
+      "livery_name": "A300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A310": {
+      "row": 16,
+      "icao": "A310",
+      "iata": "312",
+      "model": "Airbus A310-200",
+      "display_name": "A310-300",
+      "livery_name": "A310",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A318": {
+      "row": 18,
+      "icao": "A318",
+      "iata": "318",
+      "model": "Airbus A318",
+      "display_name": "A318",
+      "livery_name": "A318",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A319": {
+      "row": 20,
+      "icao": "A319",
+      "iata": "319",
+      "model": "Airbus A319",
+      "display_name": "A319",
+      "livery_name": "A319ceo",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A19N": {
+      "row": 9,
+      "icao": "A19N",
+      "iata": "31N",
+      "model": "Airbus A319neo",
+      "display_name": "A319neo",
+      "livery_name": "A319neo",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A320": {
+      "row": 22,
+      "icao": "A320",
+      "iata": "320",
+      "model": "Airbus A320",
+      "display_name": "A320",
+      "livery_name": "A320ceo",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A20N": {
+      "row": 10,
+      "icao": "A20N",
+      "iata": "32N",
+      "model": "Airbus A320neo",
+      "display_name": "A320neo",
+      "livery_name": "A320neo",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "A321": {
+      "row": 24,
+      "icao": "A321",
+      "iata": "321",
+      "model": "Airbus A321",
+      "display_name": "A321",
+      "livery_name": "A321ceo",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A21N": {
+      "row": 11,
+      "icao": "A21N",
+      "iata": "32Q",
+      "model": "Airbus A321neo/LR/XLR",
+      "display_name": "A321neo",
+      "livery_name": "A321neo",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A332": {
+      "row": 26,
+      "icao": "A332",
+      "iata": "332",
+      "model": "Airbus A330-200",
+      "display_name": "A330-200",
+      "livery_name": "A330-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A333": {
+      "row": 28,
+      "icao": "A333",
+      "iata": "333",
+      "model": "Airbus A330-300",
+      "display_name": "A330-300",
+      "livery_name": "A330-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A338": {
+      "row": 31,
+      "icao": "A338",
+      "iata": "338",
+      "model": "Airbus A330-800",
+      "display_name": "A330-800",
+      "livery_name": "A330-800",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A339": {
+      "row": 32,
+      "icao": "A339",
+      "iata": "339",
+      "model": "Airbus A330-900",
+      "display_name": "A330-900",
+      "livery_name": "A330-900",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A342": {
+      "row": 33,
+      "icao": "A342",
+      "iata": "342",
+      "model": "Airbus A340-200",
+      "display_name": "A340-200",
+      "livery_name": "A340-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A343": {
+      "row": 34,
+      "icao": "A343",
+      "iata": "343",
+      "model": "Airbus A340-300",
+      "display_name": "A340-300",
+      "livery_name": "A340-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A345": {
+      "row": 35,
+      "icao": "A345",
+      "iata": "345",
+      "model": "Airbus A340-500",
+      "display_name": "A340-500",
+      "livery_name": "A340-500",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A346": {
+      "row": 36,
+      "icao": "A346",
+      "iata": "346",
+      "model": "Airbus A340-600",
+      "display_name": "A340-600",
+      "livery_name": "A340-600",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A35K": {
+      "row": 38,
+      "icao": "A35K",
+      "iata": "351",
+      "model": "Airbus A350-1000",
+      "display_name": "A350-1000",
+      "livery_name": "A350-1000",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A359": {
+      "row": 37,
+      "icao": "A359",
+      "iata": "359",
+      "model": "Airbus A350-900",
+      "display_name": "A350-900",
+      "livery_name": "A350-900",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A388": {
+      "row": 39,
+      "icao": "A388",
+      "iata": "388",
+      "model": "Airbus A380-800",
+      "display_name": "A380-800",
+      "livery_name": "A380",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A400": {
+      "row": 41,
+      "icao": "A400",
+      "iata": "AI4",
+      "model": "Airbus A400M Atlas",
+      "display_name": "A400M",
+      "livery_name": "A400M",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "N262": {
+      "row": 274,
+      "icao": "N262",
+      "iata": "ND2",
+      "model": "Aerospatiale (Nord) 262",
+      "display_name": "Aerosp. 262",
+      "livery_name": "Aero262",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "EC35": {
+      "row": 218,
+      "icao": "EC35",
+      "iata": "",
+      "model": "Airbus Helicopters EC135",
+      "display_name": "Airbus Helicopters EC135",
+      "livery_name": "EC135",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "AN12": {
+      "row": 46,
+      "icao": "AN12",
+      "iata": "ANF",
+      "model": "Antonov An-12",
+      "display_name": "An-12",
+      "livery_name": "An-12",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "A124": {
+      "row": 3,
+      "icao": "A124",
+      "iata": "A4F",
+      "model": "Antonov An-124 Ruslan",
+      "display_name": "An-124",
+      "livery_name": "An-124",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "A140": {
+      "row": 5,
+      "icao": "A140",
+      "iata": "A40",
+      "model": "Antonov An-140",
+      "display_name": "An-140",
+      "livery_name": "An-140",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "A148": {
+      "row": 6,
+      "icao": "A148",
+      "iata": "A81",
+      "model": "Antonov An-148",
+      "display_name": "An-148",
+      "livery_name": "An-148",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "A158": {
+      "row": 7,
+      "icao": "A158",
+      "iata": "A58",
+      "model": "Antonov An-158",
+      "display_name": "An-158",
+      "livery_name": "An-158",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "A225": {
+      "row": 12,
+      "icao": "A225",
+      "iata": "A5F",
+      "model": "Antonov An-225 Mriya",
+      "display_name": "An-225",
+      "livery_name": "An-225",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "AN24": {
+      "row": 47,
+      "icao": "AN24",
+      "iata": "AN4",
+      "model": "Antonov An-24",
+      "display_name": "An-24",
+      "livery_name": "An-24",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "AN26": {
+      "row": 48,
+      "icao": "AN26",
+      "iata": "A26",
+      "model": "Antonov An-26",
+      "display_name": "An-26",
+      "livery_name": "An-26",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "AN28": {
+      "row": 49,
+      "icao": "AN28",
+      "iata": "A28",
+      "model": "Antonov An-28",
+      "display_name": "An-28",
+      "livery_name": "An-28",
+      "master_model_available": false,
+      "unknown_livery_available": true
+    },
+    "AN30": {
+      "row": 50,
+      "icao": "AN30",
+      "iata": "A30",
+      "model": "Antonov An-30",
+      "display_name": "An-30",
+      "livery_name": "An-30",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "AN32": {
+      "row": 51,
+      "icao": "AN32",
+      "iata": "A32",
+      "model": "Antonov An-32",
+      "display_name": "An-32",
+      "livery_name": "An-32",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "AN72": {
+      "row": 52,
+      "icao": "AN72",
+      "iata": "AN7",
+      "model": "Antonov An-72 / An-74",
+      "display_name": "An-72/74",
+      "livery_name": "An-72",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "AT43": {
+      "row": 55,
+      "icao": "AT43",
+      "iata": "AT4",
+      "model": "Aerospatiale/Alenia ATR 42-300 / 320",
+      "display_name": "ATR 42-300",
+      "livery_name": "ATR42",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "AT45": {
+      "row": 56,
+      "icao": "AT45",
+      "iata": "AT5",
+      "model": "Aerospatiale/Alenia ATR 42-500",
+      "display_name": "ATR 42-500",
+      "livery_name": "ATR42",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "AT46": {
+      "row": 57,
+      "icao": "AT46",
+      "iata": "ATR",
+      "model": "Aerospatiale/Alenia ATR 42-600",
+      "display_name": "ATR 42-600",
+      "livery_name": "ATR42",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "AT72": {
+      "row": 58,
+      "icao": "AT72",
+      "iata": "AT7",
+      "model": "Aerospatiale/Alenia ATR 72-201/-202",
+      "display_name": "ATR 72-201",
+      "livery_name": "ATR72",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "AT73": {
+      "row": 59,
+      "icao": "AT73",
+      "iata": "ATR",
+      "model": "Aerospatiale/Alenia ATR 72-211/-212",
+      "display_name": "ATR 72-212",
+      "livery_name": "ATR72",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "AT75": {
+      "row": 60,
+      "icao": "AT75",
+      "iata": "ATR",
+      "model": "Aerospatiale/Alenia ATR 72-212A (500)",
+      "display_name": "ATR 72-212A",
+      "livery_name": "ATR72",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "AT76": {
+      "row": 61,
+      "icao": "AT76",
+      "iata": "ATR",
+      "model": "Aerospatiale/Alenia ATR 72-212A (600)",
+      "display_name": "ATR 72-214A",
+      "livery_name": "ATR72",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "C212": {
+      "row": 145,
+      "icao": "C212",
+      "iata": "CS2",
+      "model": "CASA / IPTN 212 Aviocar",
+      "display_name": "Aviocar",
+      "livery_name": "Aviocar",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "RJ1H": {
+      "row": 287,
+      "icao": "RJ1H",
+      "iata": "AR1",
+      "model": "Avro RJ100",
+      "display_name": "Avro RJ100",
+      "livery_name": "RJ100",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "RJ70": {
+      "row": 288,
+      "icao": "RJ70",
+      "iata": "AR7",
+      "model": "Avro RJ70",
+      "display_name": "Avro RJ70",
+      "livery_name": "RJ70",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "RJ85": {
+      "row": 289,
+      "icao": "RJ85",
+      "iata": "AR8",
+      "model": "Avro RJ85",
+      "display_name": "Avro RJ85",
+      "livery_name": "RJ85",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "A139": {
+      "row": 4,
+      "icao": "A139",
+      "iata": "",
+      "model": "Agusta Westland AW139",
+      "display_name": "AW139",
+      "livery_name": "AW139",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "B52": {
+      "row": 72,
+      "icao": "B52",
+      "iata": "—N/a",
+      "model": "Boeing B-52 Stratofortress",
+      "display_name": "B52",
+      "livery_name": "B52",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B703": {
+      "row": 73,
+      "icao": "B703",
+      "iata": "703",
+      "model": "Boeing 707",
+      "display_name": "B707",
+      "livery_name": "B707",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B712": {
+      "row": 74,
+      "icao": "B712",
+      "iata": "717",
+      "model": "Boeing 717",
+      "display_name": "B717",
+      "livery_name": "B717",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B720": {
+      "row": 75,
+      "icao": "B720",
+      "iata": "B72",
+      "model": "Boeing 720B",
+      "display_name": "B720B",
+      "livery_name": "B720B",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B721": {
+      "row": 76,
+      "icao": "B721",
+      "iata": "721",
+      "model": "Boeing 727-100",
+      "display_name": "B727-100",
+      "livery_name": "B727-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B722": {
+      "row": 77,
+      "icao": "B722",
+      "iata": "722",
+      "model": "Boeing 727-200",
+      "display_name": "B727-200",
+      "livery_name": "B727-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B3XM": {
+      "row": 67,
+      "icao": "B3XM",
+      "iata": "7MJ",
+      "model": "Boeing 737 MAX 10",
+      "display_name": "B737 MAX 10",
+      "livery_name": "B737Max10",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B37M": {
+      "row": 64,
+      "icao": "B37M",
+      "iata": "7M7",
+      "model": "Boeing 737 MAX 7",
+      "display_name": "B737 MAX 7",
+      "livery_name": "B737Max7",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B38M": {
+      "row": 65,
+      "icao": "B38M",
+      "iata": "7M8",
+      "model": "Boeing 737 MAX 8",
+      "display_name": "B737 MAX 8",
+      "livery_name": "B737Max8",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B39M": {
+      "row": 66,
+      "icao": "B39M",
+      "iata": "7M9",
+      "model": "Boeing 737 MAX 9",
+      "display_name": "B737 MAX 9",
+      "livery_name": "B737Max10",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B732": {
+      "row": 78,
+      "icao": "B732",
+      "iata": "732",
+      "model": "Boeing 737-200",
+      "display_name": "B737-200",
+      "livery_name": "B737-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B733": {
+      "row": 81,
+      "icao": "B733",
+      "iata": "733",
+      "model": "Boeing 737-300",
+      "display_name": "B737-300",
+      "livery_name": "B737-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B734": {
+      "row": 84,
+      "icao": "B734",
+      "iata": "734",
+      "model": "Boeing 737-400",
+      "display_name": "B737-400",
+      "livery_name": "B737-400",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B735": {
+      "row": 86,
+      "icao": "B735",
+      "iata": "735",
+      "model": "Boeing 737-500",
+      "display_name": "B737-500",
+      "livery_name": "B737-500",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B736": {
+      "row": 88,
+      "icao": "B736",
+      "iata": "736",
+      "model": "Boeing 737-600",
+      "display_name": "B737-600",
+      "livery_name": "B737-600",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B737": {
+      "row": 89,
+      "icao": "B737",
+      "iata": "73G",
+      "model": "Boeing 737-700 / Boeing 737-700ER",
+      "display_name": "B737-700",
+      "livery_name": "B737-700",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B738": {
+      "row": 91,
+      "icao": "B738",
+      "iata": "738",
+      "model": "Boeing 737-800",
+      "display_name": "B737-800",
+      "livery_name": "B737-800",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "B739": {
+      "row": 95,
+      "icao": "B739",
+      "iata": "739",
+      "model": "Boeing 737-900 / Boeing 737-900ER",
+      "display_name": "B737-900",
+      "livery_name": "B737-900",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "BLCF": {
+      "row": 140,
+      "icao": "BLCF",
+      "iata": "74B",
+      "model": "Boeing 747-400 LCF Dreamlifter",
+      "display_name": "B747 LCF",
+      "livery_name": "B747 LCF",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B741": {
+      "row": 97,
+      "icao": "B741",
+      "iata": "741",
+      "model": "Boeing 747-100",
+      "display_name": "B747-100",
+      "livery_name": "B747-100",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B742": {
+      "row": 99,
+      "icao": "B742",
+      "iata": "742",
+      "model": "Boeing 747-200",
+      "display_name": "B747-200",
+      "livery_name": "B747-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B743": {
+      "row": 102,
+      "icao": "B743",
+      "iata": "743",
+      "model": "Boeing 747-300",
+      "display_name": "B747-300",
+      "livery_name": "B747-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B744": {
+      "row": 104,
+      "icao": "B744",
+      "iata": "744",
+      "model": "Boeing 747-400 / Boeing 747-400ER",
+      "display_name": "B747-400",
+      "livery_name": "B747-400",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B748": {
+      "row": 107,
+      "icao": "B748",
+      "iata": "74N",
+      "model": "Boeing 747-8F",
+      "display_name": "B747-8F",
+      "livery_name": "B747-8F",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B74S": {
+      "row": 111,
+      "icao": "B74S",
+      "iata": "74L",
+      "model": "Boeing 747SP",
+      "display_name": "B747SP",
+      "livery_name": "B747SP",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B74R": {
+      "row": 109,
+      "icao": "B74R",
+      "iata": "74R",
+      "model": "Boeing 747SR",
+      "display_name": "B747SR",
+      "livery_name": "B747SR",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B752": {
+      "row": 112,
+      "icao": "B752",
+      "iata": "752",
+      "model": "Boeing 757-200",
+      "display_name": "B757-200",
+      "livery_name": "B757-200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B753": {
+      "row": 115,
+      "icao": "B753",
+      "iata": "753",
+      "model": "Boeing 757-300",
+      "display_name": "B757-300",
+      "livery_name": "B757-300",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B762": {
+      "row": 116,
+      "icao": "B762",
+      "iata": "762",
+      "model": "Boeing 767-200 / Boeing 767-200ER",
+      "display_name": "B767-200",
+      "livery_name": "B767-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B763": {
+      "row": 118,
+      "icao": "B763",
+      "iata": "763",
+      "model": "Boeing 767-300 / Boeing 767-300ER",
+      "display_name": "B767-300",
+      "livery_name": "B767-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B764": {
+      "row": 121,
+      "icao": "B764",
+      "iata": "764",
+      "model": "Boeing 767-400ER",
+      "display_name": "B767-400ER",
+      "livery_name": "B767-400",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B772": {
+      "row": 122,
+      "icao": "B772",
+      "iata": "772",
+      "model": "Boeing 777-200 / Boeing 777-200ER",
+      "display_name": "B777-200",
+      "livery_name": "B777-200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B77L": {
+      "row": 126,
+      "icao": "B77L",
+      "iata": "77X",
+      "model": "Boeing 777-200 Freighter",
+      "display_name": "B777-200F",
+      "livery_name": "B777-200F",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B773": {
+      "row": 123,
+      "icao": "B773",
+      "iata": "773",
+      "model": "Boeing 777-300",
+      "display_name": "B777-300",
+      "livery_name": "B777-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B77W": {
+      "row": 128,
+      "icao": "B77W",
+      "iata": "77W",
+      "model": "Boeing 777-300ER",
+      "display_name": "B777-300ER",
+      "livery_name": "B777-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B778": {
+      "row": 124,
+      "icao": "B778",
+      "iata": "778",
+      "model": "Boeing 777-8",
+      "display_name": "B777-8",
+      "livery_name": "B777-8",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B779": {
+      "row": 125,
+      "icao": "B779",
+      "iata": "779",
+      "model": "Boeing 777-9",
+      "display_name": "B777-9",
+      "livery_name": "B777-9",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B78X": {
+      "row": 131,
+      "icao": "B78X",
+      "iata": "781",
+      "model": "Boeing 787-10",
+      "display_name": "B787-10",
+      "livery_name": "B787",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B788": {
+      "row": 129,
+      "icao": "B788",
+      "iata": "788",
+      "model": "Boeing 787-8",
+      "display_name": "B787-8",
+      "livery_name": "B787",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B789": {
+      "row": 130,
+      "icao": "B789",
+      "iata": "789",
+      "model": "Boeing 787-9",
+      "display_name": "B787-9",
+      "livery_name": "B787",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "B461": {
+      "row": 69,
+      "icao": "B461",
+      "iata": "141",
+      "model": "BAe 146-100",
+      "display_name": "Bae 146-100",
+      "livery_name": "Bae146-200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B462": {
+      "row": 70,
+      "icao": "B462",
+      "iata": "142",
+      "model": "BAe 146-200",
+      "display_name": "Bae 146-200",
+      "livery_name": "Bae146-200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B463": {
+      "row": 71,
+      "icao": "B463",
+      "iata": "143",
+      "model": "BAe 146-300",
+      "display_name": "Bae 146-300",
+      "livery_name": "Bae 146-300",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "ATP": {
+      "row": 62,
+      "icao": "ATP",
+      "iata": "ATP",
+      "model": "British Aerospace ATP",
+      "display_name": "Bae ATP",
+      "livery_name": "ATP",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "CL30": {
+      "row": 166,
+      "icao": "CL30",
+      "iata": "CL3",
+      "model": "Bombardier BD-100 Challenger 300",
+      "display_name": "BD-100 Challenger 300",
+      "livery_name": "CL300",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "CL35": {
+      "row": 167,
+      "icao": "CL35",
+      "iata": "CL3",
+      "model": "Bombardier BD-100 Challenger 350",
+      "display_name": "BD-100 Challenger 350",
+      "livery_name": "CL300",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "BER2": {
+      "row": 139,
+      "icao": "BER2",
+      "iata": "—N/a",
+      "model": "Beriev Be-200 Altair",
+      "display_name": "Be-200",
+      "livery_name": "Be-200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "B407": {
+      "row": 68,
+      "icao": "B407",
+      "iata": "",
+      "model": "Bell 407",
+      "display_name": "Bell 407",
+      "livery_name": "B407",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "A3ST": {
+      "row": 40,
+      "icao": "A3ST",
+      "iata": "ABB",
+      "model": "Airbus A300-600ST \"Super Transporter\" / \"Beluga\"",
+      "display_name": "Beluga",
+      "livery_name": "Beluga",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "A337": {
+      "row": 30,
+      "icao": "A337",
+      "iata": "33B",
+      "model": "Airbus A330-700 \"BelugaXL\"",
+      "display_name": "BelugaXL",
+      "livery_name": "BelugaXL",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "CL2T": {
+      "row": 165,
+      "icao": "CL2T",
+      "iata": "",
+      "model": "Bombardier 415",
+      "display_name": "Bombardier 415",
+      "livery_name": "Bomb415",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "DHC5": {
+      "row": 196,
+      "icao": "DHC5",
+      "iata": "DHC",
+      "model": "De Havilland Canada DHC-5 Buffalo",
+      "display_name": "Buffalo",
+      "livery_name": "Buffalo",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C30J": {
+      "row": 150,
+      "icao": "C30J",
+      "iata": "LOH",
+      "model": "Lockheed Martin C-130J Hercules",
+      "display_name": "C-130J",
+      "livery_name": "C-130J",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C17": {
+      "row": 142,
+      "icao": "C17",
+      "iata": "C17",
+      "model": "Boeing C-17 Globemaster III",
+      "display_name": "C-17",
+      "livery_name": "C-17",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "LJ35": {
+      "row": 261,
+      "icao": "LJ35",
+      "iata": "LRJ",
+      "model": "Learjet 35 / 36 / C-21A",
+      "display_name": "C-21A",
+      "livery_name": "C-21A",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "AC90": {
+      "row": 44,
+      "icao": "AC90",
+      "iata": "ACT",
+      "model": "Gulfstream/Rockwell (Aero) Turbo Commander 690",
+      "display_name": "C690",
+      "livery_name": "C690",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "AJ27": {
+      "row": 45,
+      "icao": "AJ27",
+      "iata": "C27",
+      "model": "Comac ARJ21-700 / C909",
+      "display_name": "C909",
+      "livery_name": "C909",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "CL60": {
+      "row": 168,
+      "icao": "CL60",
+      "iata": "CCJ",
+      "model": "Canadair Challenger 600",
+      "display_name": "Canadair Challenger 600",
+      "livery_name": "CL600",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "F406": {
+      "row": 223,
+      "icao": "F406",
+      "iata": "CNT",
+      "model": "Reims-Cessna F406 Caravan II",
+      "display_name": "Caravan II",
+      "livery_name": "CaravanII",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "CLON": {
+      "row": 169,
+      "icao": "CLON",
+      "iata": "",
+      "model": "Cavalon",
+      "display_name": "Cavalon",
+      "livery_name": "Cavalon",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C208": {
+      "row": 144,
+      "icao": "C208",
+      "iata": "C08",
+      "model": "Cessna 208 Caravan",
+      "display_name": "Cessna 208",
+      "livery_name": "Cessna208",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "C25A": {
+      "row": 146,
+      "icao": "C25A",
+      "iata": "CNJ",
+      "model": "Cessna Citation CJ2",
+      "display_name": "Citation CJ2",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C25B": {
+      "row": 147,
+      "icao": "C25B",
+      "iata": "CNJ",
+      "model": "Cessna Citation CJ3",
+      "display_name": "Citation CJ2",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C25C": {
+      "row": 148,
+      "icao": "C25C",
+      "iata": "CNJ",
+      "model": "Cessna Citation CJ4",
+      "display_name": "Citation CJ2",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C56X": {
+      "row": 157,
+      "icao": "C56X",
+      "iata": "CNJ",
+      "model": "Cessna Citation Excel",
+      "display_name": "Citation Excel",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C500": {
+      "row": 152,
+      "icao": "C500",
+      "iata": "CNJ",
+      "model": "Cessna Citation I",
+      "display_name": "Citation I",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C550": {
+      "row": 155,
+      "icao": "C550",
+      "iata": "CNJ",
+      "model": "Cessna Citation II",
+      "display_name": "Citation II",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C68A": {
+      "row": 161,
+      "icao": "C68A",
+      "iata": "CNJ",
+      "model": "Cessna Citation Latitude",
+      "display_name": "Citation Latitude",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C700": {
+      "row": 162,
+      "icao": "C700",
+      "iata": "CNJ",
+      "model": "Cessna Citation Longitude",
+      "display_name": "Citation Longitude",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C510": {
+      "row": 153,
+      "icao": "C510",
+      "iata": "CNJ",
+      "model": "Cessna Citation Mustang",
+      "display_name": "Citation Mustang",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C680": {
+      "row": 160,
+      "icao": "C680",
+      "iata": "CNJ",
+      "model": "Cessna Citation Sovereign",
+      "display_name": "Citation Sovereign",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C560": {
+      "row": 156,
+      "icao": "C560",
+      "iata": "CNJ",
+      "model": "Cessna Citation V",
+      "display_name": "Citation V",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C750": {
+      "row": 163,
+      "icao": "C750",
+      "iata": "CNJ",
+      "model": "Cessna Citation X",
+      "display_name": "Citation X",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C525": {
+      "row": 154,
+      "icao": "C525",
+      "iata": "CNJ",
+      "model": "Cessna CitationJet",
+      "display_name": "CitationJet",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C919": {
+      "row": 164,
+      "icao": "C919",
+      "iata": "919",
+      "model": "Comac C919",
+      "display_name": "Comac C919",
+      "livery_name": "C919",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "CVLT": {
+      "row": 176,
+      "icao": "CVLT",
+      "iata": "CV5",
+      "model": "Convair CV-580, Convair CV-600, Convair CV-640",
+      "display_name": "Convair CV-640",
+      "livery_name": "CV-640",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "CRJ7": {
+      "row": 173,
+      "icao": "CRJ7",
+      "iata": "CR7",
+      "model": "Canadair Regional Jet 700",
+      "display_name": "CRJ700",
+      "livery_name": "CRJ700",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "DHC7": {
+      "row": 198,
+      "icao": "DHC7",
+      "iata": "DH7",
+      "model": "De Havilland Canada DHC-7 Dash 7",
+      "display_name": "Dash 7",
+      "livery_name": "Dash7",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "FA50": {
+      "row": 227,
+      "icao": "FA50",
+      "iata": "DF3",
+      "model": "Dassault Falcon 50",
+      "display_name": "Dassault Falcon 50",
+      "livery_name": "Falcon50",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "F900": {
+      "row": 226,
+      "icao": "F900",
+      "iata": "DF9",
+      "model": "Dassault Falcon 900",
+      "display_name": "Dassault Falcon 900",
+      "livery_name": "Falcon900",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "DC10": {
+      "row": 179,
+      "icao": "DC10",
+      "iata": "D11",
+      "model": "Douglas DC-10-10 / -15 Passenger",
+      "display_name": "DC-10-10 / -15 Passenger",
+      "livery_name": "DC-10-10",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "DH8A": {
+      "row": 192,
+      "icao": "DH8A",
+      "iata": "DH1",
+      "model": "De Havilland Canada DHC-8-100 Dash 8 / 8Q",
+      "display_name": "DHC-8-100",
+      "livery_name": "DHC-8-100",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "DH8B": {
+      "row": 193,
+      "icao": "DH8B",
+      "iata": "DH2",
+      "model": "De Havilland Canada DHC-8-200 Dash 8 / 8Q",
+      "display_name": "DHC-8-200",
+      "livery_name": "DHC-8-200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "DH8C": {
+      "row": 194,
+      "icao": "DH8C",
+      "iata": "DH3",
+      "model": "De Havilland Canada DHC-8-300 Dash 8 / 8Q",
+      "display_name": "DHC-8-300",
+      "livery_name": "DHC-8-300",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "DH8D": {
+      "row": 195,
+      "icao": "DH8D",
+      "iata": "DH4",
+      "model": "De Havilland Canada DHC-8-400 Dash 8Q",
+      "display_name": "DHC-8-400",
+      "livery_name": "DHC-8-400",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "D228": {
+      "row": 177,
+      "icao": "D228",
+      "iata": "D28",
+      "model": "Dornier 228",
+      "display_name": "Dornier 228",
+      "livery_name": "Dornier228",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "J328": {
+      "row": 252,
+      "icao": "J328",
+      "iata": "FRJ",
+      "model": "Fairchild Dornier 328JET",
+      "display_name": "Dornier 328JET",
+      "livery_name": "Dornier328Jet",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "D328": {
+      "row": 178,
+      "icao": "D328",
+      "iata": "D38",
+      "model": "Fairchild Dornier Do.328",
+      "display_name": "Dornier Do.328",
+      "livery_name": "Dorner328",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "DC85": {
+      "row": 184,
+      "icao": "DC85",
+      "iata": "D8T",
+      "model": "Douglas DC-8-50",
+      "display_name": "Douglas DC-8-50",
+      "livery_name": "DC-8-50",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "DC86": {
+      "row": 185,
+      "icao": "DC86",
+      "iata": "D8L",
+      "model": "Douglas DC-8-62",
+      "display_name": "Douglas DC-8-62",
+      "livery_name": "DC-8-62",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "DC87": {
+      "row": 186,
+      "icao": "DC87",
+      "iata": "D8Q",
+      "model": "Douglas DC-8-72",
+      "display_name": "Douglas DC-8-72",
+      "livery_name": "DC-8-72",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "DC91": {
+      "row": 187,
+      "icao": "DC91",
+      "iata": "D91",
+      "model": "Douglas DC-9-10",
+      "display_name": "Douglas DC-9-10",
+      "livery_name": "DC-9-10",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "DC92": {
+      "row": 188,
+      "icao": "DC92",
+      "iata": "D92",
+      "model": "Douglas DC-9-20",
+      "display_name": "Douglas DC-9-20",
+      "livery_name": "DC-9-20",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "DC93": {
+      "row": 189,
+      "icao": "DC93",
+      "iata": "D93",
+      "model": "Douglas DC-9-30",
+      "display_name": "Douglas DC-9-30",
+      "livery_name": "DC-9-30",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "DC94": {
+      "row": 190,
+      "icao": "DC94",
+      "iata": "D94",
+      "model": "Douglas DC-9-40",
+      "display_name": "Douglas DC-9-40",
+      "livery_name": "DC-9-40",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "DC95": {
+      "row": 191,
+      "icao": "DC95",
+      "iata": "D95",
+      "model": "Douglas DC-9-50",
+      "display_name": "Douglas DC-9-50",
+      "livery_name": "DC-9-50",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "MD11": {
+      "row": 264,
+      "icao": "MD11",
+      "iata": "M11",
+      "model": "McDonnell Douglas MD-11",
+      "display_name": "Douglas MD-11",
+      "livery_name": "MD-11",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "MD81": {
+      "row": 267,
+      "icao": "MD81",
+      "iata": "M81",
+      "model": "McDonnell Douglas MD-81",
+      "display_name": "Douglas MD-81",
+      "livery_name": "MD-80",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "MD82": {
+      "row": 268,
+      "icao": "MD82",
+      "iata": "M82",
+      "model": "McDonnell Douglas MD-82",
+      "display_name": "Douglas MD-82",
+      "livery_name": "MD-80",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "MD83": {
+      "row": 269,
+      "icao": "MD83",
+      "iata": "M83",
+      "model": "McDonnell Douglas MD-83",
+      "display_name": "Douglas MD-83",
+      "livery_name": "MD-80",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "MD87": {
+      "row": 270,
+      "icao": "MD87",
+      "iata": "M87",
+      "model": "McDonnell Douglas MD-87",
+      "display_name": "Douglas MD-87",
+      "livery_name": "MD-87",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "MD88": {
+      "row": 271,
+      "icao": "MD88",
+      "iata": "M88",
+      "model": "McDonnell Douglas MD-88",
+      "display_name": "Douglas MD-88",
+      "livery_name": "MD-87",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "MD90": {
+      "row": 272,
+      "icao": "MD90",
+      "iata": "M90",
+      "model": "McDonnell Douglas MD-90",
+      "display_name": "Douglas MD-90",
+      "livery_name": "MD-87",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "E170": {
+      "row": 205,
+      "icao": "E170",
+      "iata": "E70",
+      "model": "Embraer 170",
+      "display_name": "E170",
+      "livery_name": "E170",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "E75L": {
+      "row": 215,
+      "icao": "E75L",
+      "iata": "E7W",
+      "model": "Embraer 175 (long wing)",
+      "display_name": "E175",
+      "livery_name": "E175",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "E75S": {
+      "row": 216,
+      "icao": "E75S",
+      "iata": "E75",
+      "model": "Embraer 175 (short wing)",
+      "display_name": "E175",
+      "livery_name": "E175",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "E190": {
+      "row": 206,
+      "icao": "E190",
+      "iata": "E90",
+      "model": "Embraer 190 / Lineage 1000",
+      "display_name": "E190",
+      "livery_name": "E190",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "E290": {
+      "row": 208,
+      "icao": "E290",
+      "iata": "290",
+      "model": "Embraer E190-E2",
+      "display_name": "E190-E2",
+      "livery_name": "E190-E2",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "E195": {
+      "row": 207,
+      "icao": "E195",
+      "iata": "E95",
+      "model": "Embraer 195",
+      "display_name": "E195",
+      "livery_name": "E195",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "E295": {
+      "row": 209,
+      "icao": "E295",
+      "iata": "295",
+      "model": "Embraer E195-E2",
+      "display_name": "E195-E2",
+      "livery_name": "E195-E2",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "EA50": {
+      "row": 217,
+      "icao": "EA50",
+      "iata": "EA5",
+      "model": "Eclipse 500",
+      "display_name": "Eclipse 500",
+      "livery_name": "Eclipse500",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "E110": {
+      "row": 199,
+      "icao": "E110",
+      "iata": "EMB",
+      "model": "Embraer EMB 110 Bandeirante",
+      "display_name": "EMB 110",
+      "livery_name": "EMB110",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "E120": {
+      "row": 200,
+      "icao": "E120",
+      "iata": "EM2",
+      "model": "Embraer EMB 120 Brasilia",
+      "display_name": "EMB 120",
+      "livery_name": "EMB120",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "E50P": {
+      "row": 211,
+      "icao": "E50P",
+      "iata": "EP1",
+      "model": "Embraer Phenom 100",
+      "display_name": "Embraer Phenom 100",
+      "livery_name": "Phenom100",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "E55P": {
+      "row": 214,
+      "icao": "E55P",
+      "iata": "EP3",
+      "model": "Embraer Phenom 300",
+      "display_name": "Embraer Phenom 300",
+      "livery_name": "Phenom300",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "E135": {
+      "row": 201,
+      "icao": "E135",
+      "iata": "ER3",
+      "model": "Embraer RJ135",
+      "display_name": "ERJ135",
+      "livery_name": "ERJ135",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "E145": {
+      "row": 203,
+      "icao": "E145",
+      "iata": "ER4",
+      "model": "Embraer RJ145",
+      "display_name": "ERJ145",
+      "livery_name": "ERJ145",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "F27": {
+      "row": 220,
+      "icao": "F27",
+      "iata": "F27",
+      "model": "Fokker F27 Friendship",
+      "display_name": "F27 Friendship",
+      "livery_name": "F27",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "F28": {
+      "row": 221,
+      "icao": "F28",
+      "iata": "F21",
+      "model": "Fokker F28 Fellowship",
+      "display_name": "F28 Fellowship",
+      "livery_name": "F28",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "F2TH": {
+      "row": 222,
+      "icao": "F2TH",
+      "iata": "D20",
+      "model": "Dassault Falcon 2000",
+      "display_name": "Falcon 2000",
+      "livery_name": "Falcon2000",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "FA6X": {
+      "row": 228,
+      "icao": "FA6X",
+      "iata": "DF6",
+      "model": "Dassault Falcon 6X",
+      "display_name": "Falcon 6X",
+      "livery_name": "Falcon6X",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "FA7X": {
+      "row": 229,
+      "icao": "FA7X",
+      "iata": "DF7",
+      "model": "Dassault Falcon 7X",
+      "display_name": "Falcon 7X",
+      "livery_name": "Falcon7X",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "F100": {
+      "row": 219,
+      "icao": "F100",
+      "iata": "100",
+      "model": "Fokker 100",
+      "display_name": "Fokker 100",
+      "livery_name": "Fokker100",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "F50": {
+      "row": 224,
+      "icao": "F50",
+      "iata": "F50",
+      "model": "Fokker 50",
+      "display_name": "Fokker 50",
+      "livery_name": "Fokker50",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "F70": {
+      "row": 225,
+      "icao": "F70",
+      "iata": "F70",
+      "model": "Fokker 70",
+      "display_name": "Fokker 70",
+      "livery_name": "Fokker70",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "G73T": {
+      "row": 232,
+      "icao": "G73T",
+      "iata": "GRM",
+      "model": "Grumman G-73 Turbo Mallard",
+      "display_name": "G-73",
+      "livery_name": "G-73",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "GL5T": {
+      "row": 236,
+      "icao": "GL5T",
+      "iata": "CCX",
+      "model": "Bombardier Global 5000",
+      "display_name": "Global 5000",
+      "livery_name": "Global 5000",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "AA5": {
+      "row": 43,
+      "icao": "AA5",
+      "iata": "",
+      "model": "Grumman AA-5",
+      "display_name": "Grumman AA-5",
+      "livery_name": "AA5",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "G280": {
+      "row": 231,
+      "icao": "G280",
+      "iata": "GR3",
+      "model": "Gulfstream G280",
+      "display_name": "Gulfstream G280",
+      "livery_name": "Gulf_G280",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "GLF6": {
+      "row": 240,
+      "icao": "GLF6",
+      "iata": "GJ6",
+      "model": "Gulfstream G650",
+      "display_name": "Gulfstream G650",
+      "livery_name": "Gulf_G650",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "GA7C": {
+      "row": 234,
+      "icao": "GA7C",
+      "iata": "GL7",
+      "model": "Gulfstream G700",
+      "display_name": "Gulfstream G700",
+      "livery_name": "Gulf_G700",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "G159": {
+      "row": 230,
+      "icao": "G159",
+      "iata": "GRS",
+      "model": "Gulfstream Aerospace G-159 Gulfstream I",
+      "display_name": "Gulfstream I",
+      "livery_name": "Gulf_I",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "GLF4": {
+      "row": 238,
+      "icao": "GLF4",
+      "iata": "GJ4",
+      "model": "Gulfstream IV",
+      "display_name": "Gulfstream IV",
+      "livery_name": "Gulf_IV",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "GLF5": {
+      "row": 239,
+      "icao": "GLF5",
+      "iata": "GJ5",
+      "model": "Gulfstream V",
+      "display_name": "Gulfstream V",
+      "livery_name": "Gulf_V",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "Y12": {
+      "row": 307,
+      "icao": "Y12",
+      "iata": "YN2",
+      "model": "Harbin Y-12",
+      "display_name": "Harbin Y-12",
+      "livery_name": "Y-12",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "H25B": {
+      "row": 241,
+      "icao": "H25B",
+      "iata": "H25",
+      "model": "British Aerospace 125 series / Hawker/Raytheon 700/800/800XP/850/900",
+      "display_name": "Hawker",
+      "livery_name": "Hawker",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "A748": {
+      "row": 42,
+      "icao": "A748",
+      "iata": "HS7",
+      "model": "Hawker Siddeley HS 748",
+      "display_name": "Hawker",
+      "livery_name": "HS748",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "H25C": {
+      "row": 242,
+      "icao": "H25C",
+      "iata": "H25",
+      "model": "British Aerospace 125-1000 series / Hawker/Raytheon 1000",
+      "display_name": "Hawker 1000",
+      "livery_name": "Hawker1000",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "BE40": {
+      "row": 136,
+      "icao": "BE40",
+      "iata": "BE4",
+      "model": "Hawker 400",
+      "display_name": "Hawker 400",
+      "livery_name": "Hawker400",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C130": {
+      "row": 141,
+      "icao": "C130",
+      "iata": "LOH",
+      "model": "Lockheed L-182 / 282 / 382 (L-100) Hercules",
+      "display_name": "Hercules",
+      "livery_name": "Hercules",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "HDJT": {
+      "row": 244,
+      "icao": "HDJT",
+      "iata": "HHJ",
+      "model": "Honda HA-420",
+      "display_name": "Honda HA-420",
+      "livery_name": "HA-420",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "I114": {
+      "row": 245,
+      "icao": "I114",
+      "iata": "I14",
+      "model": "Ilyushin Il-114",
+      "display_name": "Il-114",
+      "livery_name": "Il-114",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "IL18": {
+      "row": 246,
+      "icao": "IL18",
+      "iata": "IL8",
+      "model": "Ilyushin Il-18",
+      "display_name": "Il-18",
+      "livery_name": "Il-18",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "IL62": {
+      "row": 247,
+      "icao": "IL62",
+      "iata": "IL6",
+      "model": "Ilyushin Il-62",
+      "display_name": "Il-62",
+      "livery_name": "Il-62",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "IL76": {
+      "row": 248,
+      "icao": "IL76",
+      "iata": "IL7",
+      "model": "Ilyushin Il-76",
+      "display_name": "Il-76",
+      "livery_name": "Il-76",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "IL86": {
+      "row": 249,
+      "icao": "IL86",
+      "iata": "ILW",
+      "model": "Ilyushin Il-86",
+      "display_name": "Il-86",
+      "livery_name": "Il-86",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "IL96": {
+      "row": 250,
+      "icao": "IL96",
+      "iata": "I93",
+      "model": "Ilyushin Il-96",
+      "display_name": "Il-96",
+      "livery_name": "Il-96",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "CN35": {
+      "row": 170,
+      "icao": "CN35",
+      "iata": "CS5",
+      "model": "CASA/IPTN CN-235",
+      "display_name": "IPTN CN-235",
+      "livery_name": "CN-235",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "JS31": {
+      "row": 253,
+      "icao": "JS31",
+      "iata": "J31",
+      "model": "British Aerospace Jetstream 31",
+      "display_name": "Jetstream 31",
+      "livery_name": "Jetstream31",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "JS32": {
+      "row": 254,
+      "icao": "JS32",
+      "iata": "J32",
+      "model": "British Aerospace Jetstream 32",
+      "display_name": "Jetstream 32",
+      "livery_name": "Jetstream32",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "JS41": {
+      "row": 255,
+      "icao": "JS41",
+      "iata": "J41",
+      "model": "British Aerospace Jetstream 41",
+      "display_name": "Jetstream 41",
+      "livery_name": "Jetstream41",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "K35R": {
+      "row": 257,
+      "icao": "K35R",
+      "iata": "K35",
+      "model": "Boeing KC-135 Stratotanker",
+      "display_name": "KC-135",
+      "livery_name": "KC-135",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "BE20": {
+      "row": 135,
+      "icao": "BE20",
+      "iata": "B20",
+      "model": "Beechcraft (Super) King Air 200",
+      "display_name": "King Air 200",
+      "livery_name": "KingAir200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "L101": {
+      "row": 258,
+      "icao": "L101",
+      "iata": "L10",
+      "model": "Lockheed L-1011 Tristar",
+      "display_name": "L-1011",
+      "livery_name": "L-1011",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "L188": {
+      "row": 259,
+      "icao": "L188",
+      "iata": "LOE",
+      "model": "Lockheed L-188 Electra",
+      "display_name": "L-188 Electra",
+      "livery_name": "L-188",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "LJ60": {
+      "row": 262,
+      "icao": "LJ60",
+      "iata": "LRJ",
+      "model": "Learjet 60",
+      "display_name": "Learjet 60",
+      "livery_name": "Learjet60",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "E545": {
+      "row": 212,
+      "icao": "E545",
+      "iata": "E54",
+      "model": "Embraer Legacy 450 / Praetor 500",
+      "display_name": "Legacy 450 / Praetor 500",
+      "livery_name": "Legacy450",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "E550": {
+      "row": 213,
+      "icao": "E550",
+      "iata": "E55",
+      "model": "Embraer Legacy 500 / Praetor 600",
+      "display_name": "Legacy 500 / Praetor 600",
+      "livery_name": "Legacy500",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "E35L": {
+      "row": 210,
+      "icao": "E35L",
+      "iata": "ER3",
+      "model": "Embraer Legacy 600 / Legacy 650",
+      "display_name": "Legacy 600 / Legacy 650",
+      "livery_name": "Legacy600",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "L410": {
+      "row": 260,
+      "icao": "L410",
+      "iata": "L4T",
+      "model": "Let 410 Turbolet",
+      "display_name": "Let 410 Turbolet",
+      "livery_name": "Let410",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "BE99": {
+      "row": 137,
+      "icao": "BE99",
+      "iata": "B99",
+      "model": "Beechcraft Model 99",
+      "display_name": "Model 99",
+      "livery_name": "Model99",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "M20P": {
+      "row": 263,
+      "icao": "M20P",
+      "iata": "",
+      "model": "Mooney M-20",
+      "display_name": "MooneyM-20",
+      "livery_name": "M-20",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "MU2": {
+      "row": 273,
+      "icao": "MU2",
+      "iata": "MU2",
+      "model": "Mitsubishi Mu-2",
+      "display_name": "Mu-2",
+      "livery_name": "Mu-2",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "YS11": {
+      "row": 310,
+      "icao": "YS11",
+      "iata": "YS1",
+      "model": "NAMC YS-11",
+      "display_name": "NAMC YS-11",
+      "livery_name": "YS-11",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "BA11": {
+      "row": 132,
+      "icao": "BA11",
+      "iata": "B11",
+      "model": "British Aerospace (BAC) One Eleven",
+      "display_name": "OneEleven",
+      "livery_name": "OneEleven",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "P180": {
+      "row": 276,
+      "icao": "P180",
+      "iata": "P18",
+      "model": "Piaggio P.180 Avanti",
+      "display_name": "P.180 Avanti",
+      "livery_name": "P180",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "P8": {
+      "row": 278,
+      "icao": "P8",
+      "iata": "",
+      "model": "Boeing P-8 Poseidon",
+      "display_name": "P-8 Poseidon",
+      "livery_name": "P-8",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "PC12": {
+      "row": 282,
+      "icao": "PC12",
+      "iata": "PL2",
+      "model": "Pilatus PC-12",
+      "display_name": "PC-12",
+      "livery_name": "PC-12",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "PC24": {
+      "row": 283,
+      "icao": "PC24",
+      "iata": "PL4",
+      "model": "Pilatus PC-24",
+      "display_name": "PC-24",
+      "livery_name": "PC-24",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "PAY2": {
+      "row": 281,
+      "icao": "PAY2",
+      "iata": "PY2",
+      "model": "Piper Cheyenne 2",
+      "display_name": "Piper Cheyenne 2",
+      "livery_name": "Cheyenne",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "PA12": {
+      "row": 279,
+      "icao": "PA12",
+      "iata": "",
+      "model": "Piper PA-12",
+      "display_name": "Piper PA-12",
+      "livery_name": "PA-12",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "PA18": {
+      "row": 280,
+      "icao": "PA18",
+      "iata": "",
+      "model": "Piper PA-18",
+      "display_name": "Piper PA-18",
+      "livery_name": "PA-18",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "GLEX": {
+      "row": 237,
+      "icao": "GLEX",
+      "iata": "CCX",
+      "model": "Bombardier Global Express / Raytheon Sentinel",
+      "display_name": "Raytheon Sentinel",
+      "livery_name": "Sentinel",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "CRJ1": {
+      "row": 171,
+      "icao": "CRJ1",
+      "iata": "CR1",
+      "model": "Canadair Regional Jet 100",
+      "display_name": "Regional Jet 100",
+      "livery_name": "CRJ100",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "CRJX": {
+      "row": 175,
+      "icao": "CRJX",
+      "iata": "CRK",
+      "model": "Canadair Regional Jet 1000",
+      "display_name": "Regional Jet 1000",
+      "livery_name": "CRJ1000",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "CRJ2": {
+      "row": 172,
+      "icao": "CRJ2",
+      "iata": "CR2",
+      "model": "Canadair Regional Jet 200",
+      "display_name": "Regional Jet 200",
+      "livery_name": "CRJ200",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "CRJ9": {
+      "row": 174,
+      "icao": "CRJ9",
+      "iata": "CR9",
+      "model": "Canadair Regional Jet 900",
+      "display_name": "Regional Jet 900",
+      "livery_name": "CRJ900",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "R22": {
+      "row": 284,
+      "icao": "R22",
+      "iata": "",
+      "model": "Robinson R22",
+      "display_name": "Robinson R22",
+      "livery_name": "R22",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "R44": {
+      "row": 285,
+      "icao": "R44",
+      "iata": "",
+      "model": "Robinson R44",
+      "display_name": "Robinson R44",
+      "livery_name": "R44",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "R66": {
+      "row": 286,
+      "icao": "R66",
+      "iata": "",
+      "model": "Robinson R66",
+      "display_name": "Robinson R66",
+      "livery_name": "RA66",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "SB20": {
+      "row": 292,
+      "icao": "SB20",
+      "iata": "S20",
+      "model": "Saab 2000",
+      "display_name": "Saab 2000",
+      "livery_name": "Saab2000",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "SF34": {
+      "row": 294,
+      "icao": "SF34",
+      "iata": "SF3",
+      "model": "Saab SF340A/B",
+      "display_name": "Saab 340",
+      "livery_name": "S340",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "SC7": {
+      "row": 293,
+      "icao": "SC7",
+      "iata": "SHS",
+      "model": "Shorts SC-7 Skyvan",
+      "display_name": "SC-7 Skyvan",
+      "livery_name": "Skyvan",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "BELF": {
+      "row": 138,
+      "icao": "BELF",
+      "iata": "SHB",
+      "model": "Shorts SC-5 Belfast",
+      "display_name": "Shorts SC-5",
+      "livery_name": "ShortsSC-5",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "SH33": {
+      "row": 295,
+      "icao": "SH33",
+      "iata": "SH3",
+      "model": "Shorts SD.330",
+      "display_name": "Shorts SD.330",
+      "livery_name": "Shorts330",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "SH36": {
+      "row": 296,
+      "icao": "SH36",
+      "iata": "SH6",
+      "model": "Shorts SD.360",
+      "display_name": "Shorts SD.360",
+      "livery_name": "Shorts360",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C408": {
+      "row": 151,
+      "icao": "C408",
+      "iata": "CS4",
+      "model": "Cessna 408 SkyCourier",
+      "display_name": "SkyCourier",
+      "livery_name": "SkyCourier",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "SLG4": {
+      "row": 297,
+      "icao": "SLG4",
+      "iata": "",
+      "model": "Sling 4",
+      "display_name": "Sling 4",
+      "livery_name": "Sling4",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "S601": {
+      "row": 291,
+      "icao": "S601",
+      "iata": "NDC",
+      "model": "Aerospatiale SN.601 Corvette",
+      "display_name": "SN.601 Corvette",
+      "livery_name": "Corvette",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "SR20": {
+      "row": 298,
+      "icao": "SR20",
+      "iata": "",
+      "model": "Cirrus SR20",
+      "display_name": "SR20",
+      "livery_name": "SR20",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "S22T": {
+      "row": 290,
+      "icao": "S22T",
+      "iata": "",
+      "model": "Cirrus SR22T",
+      "display_name": "SR22T",
+      "livery_name": "SR22T",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "SU95": {
+      "row": 300,
+      "icao": "SU95",
+      "iata": "SU9",
+      "model": "Sukhoi Superjet 100-95",
+      "display_name": "Sukhoi Superjet 100-95",
+      "livery_name": "Superjet100",
+      "master_model_available": true,
+      "unknown_livery_available": false
+    },
+    "C5M": {
+      "row": 158,
+      "icao": "C5M",
+      "iata": "",
+      "model": "Lockheed C-5M Super Galaxy",
+      "display_name": "Super Galaxy",
+      "livery_name": "SuperGalaxy",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "SW4": {
+      "row": 301,
+      "icao": "SW4",
+      "iata": "SW4",
+      "model": "Fairchild Swearingen Metroliner",
+      "display_name": "Swearingen Metroliner",
+      "livery_name": "Metroliner",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "TOBA": {
+      "row": 305,
+      "icao": "TOBA",
+      "iata": "",
+      "model": "TB-10 Tobago",
+      "display_name": "TB-10",
+      "livery_name": "TB-10",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "T204": {
+      "row": 304,
+      "icao": "T204",
+      "iata": "T20",
+      "model": "Tupolev Tu-204 / Tu-214",
+      "display_name": "Tu-204 / Tu-214",
+      "livery_name": "Tu-204",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "T134": {
+      "row": 302,
+      "icao": "T134",
+      "iata": "TU3",
+      "model": "Tupolev Tu-134",
+      "display_name": "Tupolev Tu-134",
+      "livery_name": "Tu-134",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "T154": {
+      "row": 303,
+      "icao": "T154",
+      "iata": "TU5",
+      "model": "Tupolev Tu-154",
+      "display_name": "Tupolev Tu-154",
+      "livery_name": "Tu-154",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "DHC6": {
+      "row": 197,
+      "icao": "DHC6",
+      "iata": "DHT",
+      "model": "De Havilland Canada DHC-6 Twin Otter",
+      "display_name": "Twin Otter",
+      "livery_name": "TwinOtter",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C650": {
+      "row": 159,
+      "icao": "C650",
+      "iata": "CNJ",
+      "model": "Cessna Citation III, VI, VII",
+      "display_name": "VI, VII",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "YK40": {
+      "row": 308,
+      "icao": "YK40",
+      "iata": "YK4",
+      "model": "Yakovlev Yak-40",
+      "display_name": "Yakovlev Yak-40",
+      "livery_name": "Yak-40",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "YK42": {
+      "row": 309,
+      "icao": "YK42",
+      "iata": "YK2",
+      "model": "Yakovlev Yak-42",
+      "display_name": "Yakovlev Yak-42",
+      "livery_name": "Yak-42",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "A109": {
+      "row": 2,
+      "icao": "A109",
+      "iata": "",
+      "model": "Agusta A109/AW109",
+      "display_name": "Agusta A109",
+      "livery_name": "AW109",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "IR23": {
+      "row": 251,
+      "icao": "IR23",
+      "iata": "",
+      "model": "Romanian IAR-823",
+      "display_name": "IAR-823",
+      "livery_name": "IAR823",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "P28R": {
+      "row": 277,
+      "icao": "P28R",
+      "iata": "",
+      "model": "Piper PA-28R",
+      "display_name": "PA-28R",
+      "livery_name": "PA-28R",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "H500": {
+      "row": 243,
+      "icao": "H500",
+      "iata": "",
+      "model": "MD Helicopters MD 500",
+      "display_name": "MD 500",
+      "livery_name": "MD500",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "K100": {
+      "row": 256,
+      "icao": "K100",
+      "iata": "",
+      "model": "Daher Kodiak 100",
+      "display_name": "Kodiak 100",
+      "livery_name": "Kodiak100",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "C25M": {
+      "row": 149,
+      "icao": "C25M",
+      "iata": "",
+      "model": "Cessna 525 Citation M2",
+      "display_name": "Citation M2",
+      "livery_name": "Citation",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "SR22": {
+      "row": 299,
+      "icao": "SR22",
+      "iata": "",
+      "model": "Cirrus SR22",
+      "display_name": "SR22",
+      "livery_name": "SR22",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "GA5C": {
+      "row": 233,
+      "icao": "GA5C",
+      "iata": "",
+      "model": "Gulfstream GVII-500",
+      "display_name": "Gulfstream G500",
+      "livery_name": "Gulf_G500",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "A169": {
+      "row": 8,
+      "icao": "A169",
+      "iata": "",
+      "model": "Leonardo AW169",
+      "display_name": "Leonardo AW169",
+      "livery_name": "AW169",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "GALX": {
+      "row": 235,
+      "icao": "GALX",
+      "iata": "",
+      "model": "Gulfstream G200",
+      "display_name": "Gulfstream G200",
+      "livery_name": "Gulf_G200",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "ASTR": {
+      "row": 54,
+      "icao": "ASTR",
+      "iata": "",
+      "model": "Gulfstream G100",
+      "display_name": "Gulfstream G100",
+      "livery_name": "Gulf_G100",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "C185": {
+      "row": 143,
+      "icao": "C185",
+      "iata": "",
+      "model": "Cessna 185",
+      "display_name": "Cessna 185",
+      "livery_name": "Cessna185",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "EC45": {
+      "row": 311,
+      "icao": "EC45",
+      "iata": "",
+      "model": "Airbus H145",
+      "display_name": "Airbus H145",
+      "livery_name": "EC45",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "P28A": {
+      "row": 313,
+      "icao": "P28A",
+      "iata": "",
+      "model": "Piper PA-28R",
+      "display_name": "Piper PA-28",
+      "livery_name": "PA-28",
+      "master_model_available": false,
+      "unknown_livery_available": false
+    },
+    "AS50": {
+      "row": 53,
+      "icao": "AS50",
+      "iata": "",
+      "model": "Airbus Helicopters AS350",
+      "display_name": "Airbus Helicopters AS350",
+      "livery_name": "AS350",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "C152": {
+      "row": 312,
+      "icao": "C152",
+      "iata": "",
+      "model": "Cessna 152",
+      "display_name": "Cessna 152",
+      "livery_name": "C152",
+      "master_model_available": true,
+      "unknown_livery_available": true
+    },
+    "BALL": {
+      "row": null,
+      "icao": "BALL",
+      "iata": "",
+      "model": "Hot Air Balloon",
+      "display_name": "Hot Air Balloon",
+      "livery_name": "BALL",
+      "master_model_available": null,
+      "unknown_livery_available": null
+    }
+  },
+  "manual_updates": [
+    "2026-09-13: PA-28/P28A added separately from PA-28R/P28R; user confirmed.",
+    "2026-09-20: BALL / Hot Air Balloon / livery key BALL added from user-provided row; IATA blank, artwork availability unspecified."
+  ]
+}

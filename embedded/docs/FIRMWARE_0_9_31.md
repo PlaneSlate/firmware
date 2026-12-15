@@ -1,0 +1,21 @@
+# Firmware 0.9.31 — Micro content finalization
+
+Sequence 23; exactly `mini_800` and `micro_360`. Release publication and final release flash receipts are recorded after completion.
+
+Published: https://github.com/PlaneSlate/firmware/releases/tag/firmware-0.9.31 (release 410973044; all ten assets verified). Micro release USB flash verified all segments and preserved NVS; application read-back confirmed Content 1.0.20, sequence 5. Receipt: `work/sd-transfer/micro-flash-result-0.9.31.json`.
+
+Mini OTA acceptance is not complete: its 0.9.30 updater received all 9,873,056 bytes of the published 0.9.31 image but returned `Firmware verification/download failed. Previous firmware retained.` The failure does not identify whether the stream hash, ESP image sealing, inactive-partition read-back or boot activation failed. Mini remains on 0.9.30 pending USB diagnosis; do not claim both devices run 0.9.31. Evidence: `work/sd-transfer/mini-ota-result-0.9.31.json`.
+
+USB diagnosis before recovery: the verified app1 partition read-back contained all 9,873,056 bytes with zero differences from the published image, matching SHA-256 `f1574435dc1058549104c42fa29afce446444fe49bf0fc51943802cb299fa885` and the compiled `mini_800:0.9.31:23` marker. Esptool independently accepted the image footer checksum and validation hash. This excludes a corrupted stored download; it does not prove the device's own streaming hash, ESP image sealing, read-back validation or boot activation succeeded. Preserve this unresolved OTA defect in the stability backlog. Evidence: `work/sd-transfer/mini-failed-ota-check-0.9.31.json`. USB recovery acceptance is recorded separately below when complete.
+
+Mini USB recovery completed: ESP32-P4 revision 302 / 32 MB; all flash segments verified, NVS preserved and application read-back confirmed Content 1.0.20. Receipt: `work/sd-transfer/mini-flash-result-0.9.31.json`. Both Mini and Micro subsequently reported firmware 0.9.31 over WLAN. Micro had current traffic data and all four expected OSM tiles loaded. Mini boot data/map acceptance is recorded after its startup jobs complete. This confirms USB recovery; it does not resolve the OTA finalization defect.
+
+Mini post-start sample: SD mounted, 16 aircraft, traffic 41 seconds old, Voyager active with retained CARTO key and no fallback/error; tiles were still loading (2/16). Physical screen and two-device endurance acceptance remain user observations. Final native checks were run on the corrected behavior before the release identity bump; the requested extra metadata-only repeat was declined and was not rerun. Both final production builds and hardware version read-backs validate the 0.9.31 identity.
+
+Micro Content 1.0.20 failed during catalog activation on firmware 0.9.30. A diagnostic retry identified `airlines.idx`; all eight staged catalog files subsequently passed their existing-file checksum checks over USB. The published package passed its release SHA-256, component hashes and 7,460 checks through the real native decoder.
+
+The final catalog component is now validated by `ContentUpdate::finish`, after the caller can release its transport. The Wi-Fi caller closes HTTPS/TLS and releases its download buffer before finalization. The outer checksum is checked before final catalog validation, and common activation still validates both components. No checksum or structure check is bypassed. Specific catalog errors distinguish schema, file metadata, open/read/length/hash and index-row failures.
+
+A local candidate containing this correction successfully installed Content 1.0.20, sequence 5, on the Micro in 348,394 ms. This was a retry using verified staged files; it does not measure a fresh SD installation. Both production builds passed; 25,738 native checks, 48 host/package/installer tests plus two subtests passed. Tests corrupt a staged airline index after receiving the stream and confirm rejection during finalization without activating shared content. Evidence: `work/sd-transfer/micro-wifi-retry-memory-fix/status.json`, `micro-staged-catalog-check.json`, `native-results-0.9.31.json`.
+
+Pending requirement retained separately: with a 30-second refresh, Last Seen and Last Update warnings must only appear at 90 seconds. This release does not implement that timing change. The two-device endurance run remains pending.

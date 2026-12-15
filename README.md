@@ -46,18 +46,45 @@ There is no PlaneSlate account or activation requirement.
 Coverage, aircraft identities and routes depend on upstream sources. Unknown
 values remain unknown. PlaneSlate is a hobby display, not a navigation tool.
 
-## Source and licenses
+## Released source code
 
-The original PlaneSlate firmware is licensed for private, noncommercial use only. Read the [PlaneSlate Firmware License](https://planeslate.com/firmware-license.txt) before downloading. A copy is included in each firmware ZIP.
+The released firmware source is available in this repository for **private,
+noncommercial use only**, including private builds and modifications. This is
+**source available, not OSI open source**. Read [LICENSE](LICENSE). Third-party
+software and data retain their own licenses and permissions.
 
-This repository hosts PlaneSlate firmware downloads and release documentation.
-The project is developed in the private
-[PlaneSlate/planeslate](https://github.com/PlaneSlate/planeslate) repository.
+| Product | Released version | Exact source tag | Build environment |
+| --- | --- | --- | --- |
+| Micro 1.85-inch | 1.1.9 | [`source-micro-1.1.9`](https://github.com/PlaneSlate/firmware/tree/source-micro-1.1.9) | `micro_360` |
+| Mini 3.4-inch | 1.1.10 | [`source-mini-1.1.10`](https://github.com/PlaneSlate/firmware/tree/source-mini-1.1.10) | `mini_800` / `mini_800_v13` |
+| Plus 5-inch | 1.0.6 | [`source-plus-1.0.6`](https://github.com/PlaneSlate/firmware/tree/source-plus-1.0.6) | `plus_1280` / `plus_1280_v13` |
 
-Third-party components keep their original licenses. See [CREDITS.md](CREDITS.md)
-and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), including the preserved
-GPL-3.0 aircraft-shape notices, framework licenses and font licenses. These files
-assign no blanket license to airline artwork or trademarks.
+Micro and Plus share a release-source snapshot. Mini's newer release has its
+own snapshot. **Use the matching tag before building.** `main` contains the
+Mini 1.1.10 snapshot; it is not the exact source snapshot for the Micro/Plus
+releases above. Preview board configurations present in the historical source
+do not imply current hardware acceptance or a new preview release.
+
+Build instructions: [English](BUILDING.md) · [Deutsch](BUILDING_DE.md).
+The release pages also provide source ZIPs and source checksums. Published
+firmware binaries and device update feeds are unchanged by this source release.
+
+**Excluded:** livery artwork, master PNGs, airline/alliance logos, community
+uploads, SD content packs, private device settings, credentials and the private
+website/Admin backend. Install permitted content separately through the Web
+Installer. Radar silhouettes, UI icons, fonts and the PlaneSlate UI logo needed
+by the firmware retain their documented licenses; they are not livery packs.
+
+The source includes the on-device WebUI, board definitions, partition tables,
+vendored firmware libraries, prepared offline search data, generated headers,
+build tools and native tests. `SOURCE_PROVENANCE.json` records the original
+released source hashes and official binary hashes. Older implementation notes
+under `embedded/docs` may predate these releases; use the root build guides and
+the current online User Guide for installation.
+
+Third-party licenses and attributions: [CREDITS.md](CREDITS.md) and
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This source publication grants
+no license to airline artwork or trademarks.
 
 ## Help and contributions
 

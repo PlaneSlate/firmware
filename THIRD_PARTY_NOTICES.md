@@ -51,6 +51,13 @@ included. Do not replace those notices with the SDK's top-level license.
 
 ## Artwork and release sources
 
+The optional Waveshare LCD-7B experimental port uses EK79007 initialization
+data from [Waveshare's LCD-7B example](https://github.com/waveshareteam/ESP32-P4-WIFI6-Touch-LCD-7B/blob/452e998af0fdf200f9ce154efb1f5509854b8b6b/examples/arduino/libraries/displays/displays_config.h),
+commit `452e998af0fdf200f9ce154efb1f5509854b8b6b`, under Apache-2.0.
+The adapted register table is `embedded/include/plus_7b_init.hpp`;
+its provenance is recorded alongside it. License:
+`third_party/licenses/WAVESHARE-LCD-7B-APACHE-2.0.txt`.
+
 Airline logos, livery designs, photographs, manufacturer images and trademarks
 are not granted an open-source license by this document. Preserve individual
 source, photographer, modification and rights records.

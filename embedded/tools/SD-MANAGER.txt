@@ -1,0 +1,40 @@
+PlaneSlate USB SD-Manager (Firmware 0.9.0 oder neuer)
+
+1. PlaneSlate-SD-Manager.exe starten.
+2. Mini oder Micro per Daten-USB-Kabel anschliessen. Die SD-Karte bleibt im Board.
+3. USB-Port auswaehlen; SD-Status zeigt die installierten Paketversionen.
+4. Ein vorhandenes PlaneSlate ZIP-Paket auswaehlen:
+   manual-recovery.zip fuer Liveries, manual-map-recovery.zip fuer Karten.
+5. Paket installieren. Erst bei Fertig das USB-Kabel trennen.
+
+Keine Python-Installation, kein WLAN und kein Account erforderlich.
+Die EXE ist nicht digital signiert. SD und Einstellungen werden nicht formatiert.
+Diese Version installiert gepruefte Pakete; sie ist kein allgemeiner Datei-Explorer.
+
+Das Werkzeug prueft vorab alle Referenzen, Bilder und Pruefsummen.
+Das Board prueft geschriebene Dateien erneut. Bereits identische Dateien werden
+uebersprungen. Eine bestehende Generation wird nie mit anderem Inhalt ersetzt:
+fuer geaenderte Dateien muss das Paket eine neue Versionskennung besitzen.
+Waehrend der Uebertragung pausieren Flugdatenverarbeitung und SD-Zugriffe.
+Abbrechen behaelt die bisher aktive Bibliothek. Nach Kabelverlust endet der
+Uebertragungsmodus nach etwa einer Minute. Ein erneuter Upload kann bereits
+gepruefte Dateien wiederverwenden. Fertige, noch nicht aktivierte Dateien bleiben
+auf SD; diese Version entfernt alte Generationen nicht automatisch.
+
+USB-Aktivierung verwendet die geprueften Wechseldateien usb-library.a/.b bzw.
+usb-maps.a/.b im SD-Hauptverzeichnis. Das manuelle manifest.json bleibt erhalten.
+Ein anderes manuell kopiertes Manifest hat Vorrang. Fuer vollstaendige manuelle
+SD-Wiederherstellung bei gleicher Version die entsprechenden usb-*.a/.b-Dateien
+auf der SD entfernen und das komplette Wiederherstellungspaket kopieren.
+
+Entwicklung:
+  Python: pyserial, Pillow, PyInstaller installieren.
+  Start: python embedded/tools/sd_manager.py
+  Paket pruefen: python embedded/tools/sd_manager.py --validate PAKET.zip
+  Status: python embedded/tools/sd_manager.py --port COM7
+  Upload: python embedded/tools/sd_manager.py --port COM7 --package PAKET.zip
+  Windows EXE: python -m PyInstaller --onefile --windowed --name PlaneSlate-SD-Manager embedded/tools/sd_manager.py
+
+Hardwarevalidierung: Mini erfolgreich getestet: echte USB-Schreibvorgaenge, Abbruch,
+1.503 Livery-Dateien und 1.802 Kartendateien geprueft und aktiviert.
+Micro ist gebaut und gemeinsam getestet; physischer Micro-Test steht noch aus.

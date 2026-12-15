@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200">
+<title>E190 — simplified PlaneSlate radar contour</title>
+<desc>GPL-3.0. Derived family geometry: E195.svg. Dimensions and limitations: derived-contours.json. Prepared 2026-10-21; not manufacturer CAD.</desc>
+<path fill="#ffffff" d="M 0.0,-98.0 L 4.4768,-92.12 L 8.1396,-80.36 L 8.1396,-31.36 L 18.7942,-24.5 L 18.7942,-42.14 L 27.1772,-42.14 L 27.1772,-20.58 L 77.6645,12.74 L 76.1112,20.58 L 9.3606,8.82 L 5.0466,71.54 L 29.2053,87.22 L 29.2053,94.08 L 2.4419,88.2 L 0.0,98.0 L -2.4419,88.2 L -29.2053,94.08 L -29.2053,87.22 L -5.0466,71.54 L -9.3606,8.82 L -76.1112,20.58 L -77.6645,12.74 L -27.1772,-20.58 L -27.1772,-42.14 L -18.7942,-42.14 L -18.7942,-24.5 L -8.1396,-31.36 L -8.1396,-80.36 L -4.4768,-92.12 Z"/>
+</svg>

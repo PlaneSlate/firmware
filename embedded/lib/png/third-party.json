@@ -1,0 +1,82 @@
+{
+  "src/PNGdec.cpp": {
+    "sha256": "010b10a9aad38a35b1b1de5fcc681944dd389c8ebc62e07a9764072869be5d5e",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/PNGdec.cpp"
+  },
+  "src/PNGdec.h": {
+    "sha256": "c8113a5e72fca68727ecac48e49e0ff0281a4069eb62098642cdf7d70b03b587",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/PNGdec.h"
+  },
+  "src/adler32.c": {
+    "sha256": "463a73a32f6cbe74f23ff30bfe67271fa9f8dcd86ef16fd0dd91836e77cbe5e7",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/adler32.c"
+  },
+  "src/crc32.c": {
+    "sha256": "aa8966ce429fe601eb9c021d6c346c573a82fb900bcc3a511e31f9f18ec5a4ee",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/crc32.c"
+  },
+  "src/crc32.h": {
+    "sha256": "407af59d0abfea84a6507c603eb29809411797f98249614fe76a661def783ce1",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/crc32.h"
+  },
+  "src/infback.c": {
+    "sha256": "76fa68f3b340a35cf9dbbe5a7bed3e17c971aaad90fa452e6352eabef04b327a",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/infback.c"
+  },
+  "src/inffast.c": {
+    "sha256": "3054c82fc21a5e65d3521cdecf6a7a4691fbe07b4a5fd9e5ac7e30c3677644bd",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/inffast.c"
+  },
+  "src/inffast.h": {
+    "sha256": "7d8c1c873ce9bc346ad6005bb9d75cce5c6352aaf7395385be216a9452a34908",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/inffast.h"
+  },
+  "src/inffixed.h": {
+    "sha256": "237ba710f090e432b62ebf963bee8b302867e9691406b2d3f8ee89ee7bfef9b0",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/inffixed.h"
+  },
+  "src/inflate.c": {
+    "sha256": "b1c30be59fcb0e789bc00496bb32ac81d27d7ccfe23044d5f64a54c15ec905f6",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/inflate.c"
+  },
+  "src/inflate.h": {
+    "sha256": "404aadc74cf05deb7624532e4b6fd01e51b579ce9d22773207fb584502dcf575",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/inflate.h"
+  },
+  "src/inftrees.c": {
+    "sha256": "85fb848bad9d145fc11ccd1822049999c9e23c6e0d36994cfcde199a1e69ed5c",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/inftrees.c"
+  },
+  "src/inftrees.h": {
+    "sha256": "ab1b06284c832accb6b57f811fedfc4aec238d832299218bb8eb5ab5688090c1",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/inftrees.h"
+  },
+  "src/png.inl": {
+    "sha256": "7ccc47b4be956b476ae820ba7505915a329834468344e03016321a97cd755e69",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/png.inl"
+  },
+  "src/s3_simd_rgb565.S": {
+    "sha256": "4f3dbdc9c5b12212304e92da30330dde7fdb3f681a9daa10382624aa14e2e548",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/s3_simd_rgb565.S"
+  },
+  "src/zconf.h": {
+    "sha256": "bd7258a81ef8152bfe9f732e08edb3e0eb1cffeb1c07b9d3d52cf3775902fc87",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/zconf.h"
+  },
+  "src/zlib.h": {
+    "sha256": "c579bce35b3a4e92559cef15f2af88573d8bc59f18146f6c052887accc6790e4",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/zlib.h"
+  },
+  "src/zutil.c": {
+    "sha256": "78ab2048b346ea6fe257a24b28a22ec4c8aad22adcdeb010fd356e90817a9f8c",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/zutil.c"
+  },
+  "src/zutil.h": {
+    "sha256": "46121c1b514dfda273a605d194eb681f0e405f8995df1c626caebcb1fa59bc5d",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/src/zutil.h"
+  },
+  "LICENSE": {
+    "sha256": "63fefff6dd199d109389e0f413579387e9ca9cfdeeae961ecdbcb120d08432e0",
+    "source": "https://github.com/bitbank2/PNGdec/blob/b862a89409962366fd704ed0445b983a710f034c/LICENSE"
+  }
+}

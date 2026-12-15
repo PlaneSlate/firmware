@@ -1,0 +1,9 @@
+{
+  "shared/catalog/airlines.py": "d81c90bfcbe0c01dacd3702b2ca38714d0f73bafb30fb2cbb047346e918f1d1d",
+  "shared/catalog/aircraft_types.py": "026d1868abefa7127b1261aa87a4d41255cbe58d4fcb08b73d5b11d0083b95e4",
+  "shared/catalog/geometry.py": "485f5352d1b60daaed29e2b9c6a519f4cc0c83c8fa7c192fb2be3c91c4ff5455",
+  "shared/catalog/flights.py": "9e66dee2917b627644d7de96a2720a2e4aabd9ff9c5be78d5fa308bba8158417",
+  "assets/mappings/aircraft_catalog.json": "e3af8cb5810b802d1781fed97023a2ef3259d25473632557b0200ef4b1bf1051",
+  "assets/mappings/aircraft_workbook.json": "497b3706bbbb64c2c1580609e4c4823f34f41feb83274a962957b13806d917e7",
+  "assets/mappings/airlines_workbook.json": "41132bfddf32923c850ad4da3a37e72605e02d41ce845693453d4e6837d92604"
+}

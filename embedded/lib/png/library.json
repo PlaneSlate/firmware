@@ -1,0 +1,1 @@
+{"name": "PlaneSlatePNG", "version": "1.0.0", "build": {"includeDir": "src", "srcDir": "src", "flags": ["-DPNG_MAX_BUFFERED_PIXELS=16386"]}}
